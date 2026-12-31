@@ -1,0 +1,40 @@
+{
+  "portable": {
+    "verify_rc34": 13,
+    "verify_rc29": 40,
+    "verify_rc28": 10,
+    "verify_rc27": 45,
+    "verify_rc26": 15,
+    "verify_rc25": 21,
+    "verify_rc24": 38,
+    "verify_motion23": 19,
+    "verify_rc22": 50,
+    "verify_rc21": 27,
+    "verify84_10": 32,
+    "verify_rc20": 36,
+    "verify_rc19": 16,
+    "verify_flow10": 26,
+    "verify_rc14": 56,
+    "verify_optional10": 6,
+    "verify_rc13": 59,
+    "verify_judge10": 5,
+    "verify_learn12": 11,
+    "verify8_10": 8,
+    "verify_vision7": 37,
+    "verify_arm30": 9,
+    "verify_shade30": 8,
+    "verify_rc33": 13,
+    "verify_rc35": 30,
+    "verify_rc36": 32
+  },
+  "additional": [
+    "verify_krea4",
+    "verify_rc15",
+    "verify_rc16",
+    "verify_rc17",
+    "verify_rc18",
+    "verify_rc3",
+    "verify_rc5",
+    "verify_swap84_10"
+  ]
+}

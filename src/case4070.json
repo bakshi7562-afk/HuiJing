@@ -1,0 +1,155 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "waiIllustriousSDXL_v170.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "text": "1girl, solo, (pale blonde hair:1.2), long hair, blue eyes, dark blue dress, bare shoulders, (warm candlelight from below:1.25), (dim room:1.15), deep cast shadows, (open eyes:1.15), three-quarter view, (head tilted left:1.15), hands lightly touching cake, bending forward toward the cake, Hands on table, palms down, fingers spread, both hands visible, Eyes slightly downcast, lips parted, slight smile, indoor, digital illustration, soft contrast, anime style, light falloff smooth, soft shading"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "text": "closed eyes, squinting, sleeping, daylight, bright room, hair flower, flower hair ornament, lilies in hair, pink hair, purple hair, disconnected arms, extra arms, extra hands"
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "pose28.png"
+    }
+  },
+  "6": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "5",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1536,
+      "height": 864,
+      "crop": "center"
+    }
+  },
+  "7": {
+    "class_type": "Canny",
+    "inputs": {
+      "image": [
+        "6",
+        0
+      ],
+      "low_threshold": 0.35,
+      "high_threshold": 0.75
+    }
+  },
+  "8": {
+    "class_type": "ControlNetLoader",
+    "inputs": {
+      "control_net_name": "controlnet-canny-sdxl-1.0-fp16.safetensors"
+    }
+  },
+  "9": {
+    "class_type": "ControlNetApplyAdvanced",
+    "inputs": {
+      "positive": [
+        "3",
+        0
+      ],
+      "negative": [
+        "4",
+        0
+      ],
+      "control_net": [
+        "8",
+        0
+      ],
+      "image": [
+        "7",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ],
+      "strength": 0.65,
+      "start_percent": 0.0,
+      "end_percent": 0.72
+    }
+  },
+  "10": {
+    "class_type": "SetLatentNoiseMask",
+    "inputs": {
+      "samples": [
+        "33",
+        0
+      ],
+      "mask": [
+        "32",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "9",
+        0
+      ],
+      "negative": [
+        "9",
+        1
+      ],
+      "latent_image": [
+        "10",
+        0
+      ],
+      "seed": 179276034779703,
+      "steps": 30,
+      "cfg": 4.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 0.82
+    }
+  },
+  "12": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "11",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "13": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "12",
+        0
+      ],
+      "filename_prefix": "Huijing_Draft"
+    }
+  }
+}

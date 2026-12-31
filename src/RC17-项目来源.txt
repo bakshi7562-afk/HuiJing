@@ -1,0 +1,53 @@
+﻿绘境 1.0 RC17   /   项目来源与边界
+2026 年 12 月 26 日
+
+本次在绘境原有代码上增加本机节点调用、模型适配器与文件读写。压缩包不附第三方仓库源码、二进制插件、模型权重、第三方完整词表或个人作品。各组件、词表与模型有各自许可，个人创作也请查看对应说明。没有修改 ComfyUI、克隆第三方仓库或为第三方项目改变许可证。
+
+一、直接调用本机组件
+
+ComfyUI
+https://github.com/Comfy-Org/ComfyUI
+本机 API 工作流新增 ConditioningSetMask、ConditioningCombine 等。LoRA 与主提示词链保留，分区提示共享角色 CLIP。
+
+Impact Pack 与 Subpack
+https://github.com/ltdrdata/ComfyUI-Impact-Pack
+https://github.com/ltdrdata/ComfyUI-Impact-Subpack
+使用 UltralyticsDetectorProvider 与 FaceDetailer 节点。插件安装和维护由原 ComfyUI 管理。分别使用已有手部或面部检测权重，缺失时不提交。
+
+Real-ESRGAN
+https://github.com/xinntao/Real-ESRGAN/blob/master/docs/anime_model.md
+通过本机 UpscaleModelLoader 和 ImageUpscaleWithModel 节点加载已有 RealESRGAN_x4plus_anime_6B.pth。
+
+二、模型与文件格式兼容
+
+WD14 模型与预处理
+https://github.com/onlye2099/wd14-tagger-cn
+https://github.com/Comfy-Org/comfyui-wd14-tagger
+https://huggingface.co/spaces/SmilingWolf/wd-tagger
+绘境独立实现 ONNX Runtime CPU 推理、透明底合白、补方、BGR 输入和普通标签过滤。未加载第三方打标插件的网页或服务。
+可选下载源  https://huggingface.co/SmilingWolf/wd-vit-tagger-v3/tree/7f6b584d0bd3f55c4531f14ba3d4761b2bccdc0f
+文件  model.onnx 与 selected_tags.csv
+模型 SHA-256  35f23693620b668f4d53fd3c62bf65e40af739bc52c7eb0fbc49258b58d065b6
+模型页面所列许可为 Apache-2.0。自行选择其他权重时，以相应提供方声明为准。
+
+ComfyUI-Lora-Manager
+https://github.com/willmiao/ComfyUI-Lora-Manager/blob/main/.specs/metadata.schema.json
+同名档案部分字段只读兼容。未接入模型下载、在线同步或完整管理数据库。
+
+TagGUI
+https://github.com/jhc13/taggui
+支持其常见的同名 TXT 标签文件交换。无须安装 TagGUI，未包含其界面和推理后端。
+
+Tag Autocomplete
+https://github.com/DominikDoom/a1111-sd-webui-tagcomplete
+支持常用普通类补全 CSV 与双列翻译表格式。未复制网页扩展程序、自动更新器和 Danbooru 数据库。
+
+三、参考交互方式，在绘境独立实现
+
+Krita AI Diffusion
+https://github.com/Acly/krita-ai-diffusion/blob/main/docs/src/content/docs/regions.mdx
+参考区域提示的操作思路，使用绘境自身定位和保留区。未安装 Krita 插件，不提供 Krita 图层联动。
+
+ComfyUI-Prompt-Assistant
+https://github.com/yawiii/ComfyUI-Prompt-Assistant
+参考手动保存、检索和复用提示的思路。继续使用绘境原有中文词库和本机 Qwen。未启用该项目服务端、外部翻译 API 或第三方云模型。

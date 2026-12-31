@@ -1,0 +1,5000 @@
+人物|成年女性 adult woman
+人物|成年男性 adult man
+人物|单人 solo
+人物|双人 two people
+人物|精灵 elf
+人物|龙族 dragonkin
+人物|骑士 knight
+人物|旅行者 traveler
+人物|法师 mage
+人物|天使 angel
+人物|兽耳 animal ears
+人物|龙角 dragon horns
+人物|尖耳 pointy ears
+人物|翅膀 wings
+人物|高挑 tall
+人物|健壮 muscular
+人物|雀斑 freckles
+人物|一位女性 1girl
+人物|一位男性 1boy
+人物|两位女性 2girls
+人物|两位男性 2boys
+人物|群像 group portrait
+人物|情侣 couple
+人物|朋友 friends
+人物|姐妹 sisters
+人物|兄弟 brothers
+人物|成年人物 adult character
+人物|中年女性 middle-aged woman
+人物|中年男性 middle-aged man
+人物|老年女性 elderly woman
+人物|老年男性 elderly man
+人物|运动员 athlete
+人物|摄影师 photographer
+人物|画家 painter
+人物|作家 writer
+人物|钢琴家 pianist
+人物|小提琴家 violinist
+人物|歌手 singer
+人物|舞者 dancer
+人物|芭蕾舞者 ballerina
+人物|指挥家 orchestra conductor
+人物|侦探 detective
+人物|咖啡师 barista
+人物|面包师 baker
+人物|厨师 chef
+人物|花艺师 florist
+人物|图书管理员 librarian
+人物|教师 teacher
+人物|医生 doctor
+人物|护士 nurse
+人物|科学家 scientist
+人物|工程师 engineer
+人物|飞行员 pilot
+人物|宇航员 astronaut
+人物|水手 sailor
+人物|船长 ship captain
+人物|探险家 explorer
+人物|登山者 mountaineer
+人物|园丁 gardener
+人物|裁缝 tailor
+人物|管家 butler
+人物|设计师 designer
+人物|修理师 mechanic
+人物|赛车手 racing driver
+人物|弓箭手 archer
+人物|剑士 swordsman
+人物|武士 samurai
+人物|忍者 ninja
+人物|游侠 ranger
+人物|女巫 witch
+人物|魔术师 magician
+人物|炼金术士 alchemist
+人物|吟游诗人 bard
+人物|祭司 priest
+人物|巫女 shrine maiden
+人物|女王 queen
+人物|国王 king
+人物|公主 princess
+人物|王子 prince
+人物|女神 goddess
+人物|人鱼 mermaid
+人物|仙女 fairy
+人物|吸血鬼 vampire
+人物|龙女 dragon girl
+人物|猫娘 catgirl
+人物|狐娘 fox girl
+人物|仿生人 android
+人物|机甲驾驶员 mecha pilot
+人物|纤细 slender build
+人物|匀称 balanced proportions
+人物|运动体型 athletic build
+人物|宽肩 broad shoulders
+人物|圆脸 round face
+人物|鹅蛋脸 oval face
+人物|高颧骨 high cheekbones
+人物|酒窝 dimples
+人物|美人痣 beauty mark
+人物|浅肤色 fair skin
+人物|深肤色 dark skin
+人物|小麦肤色 tan skin
+人物|纹身 tattoo
+人物|面部彩绘 face paint
+人物|兽角 horns
+人物|鹿角 antlers
+人物|东方式龙角 eastern dragon horns
+人物|猫耳 cat ears
+人物|狐耳 fox ears
+人物|兔耳 rabbit ears
+人物|狼耳 wolf ears
+人物|尾巴 tail
+人物|龙尾 dragon tail
+人物|猫尾 cat tail
+人物|狐狸尾巴 fox tail
+人物|九尾 nine tails
+人物|双翼一对 pair of wings
+人物|羽翼 feathered wings
+人物|天使翅膀 angel wings
+人物|蝴蝶翅膀 butterfly wings
+人物|龙翼 dragon wings
+人物|鳞片 scales
+人物|四肢异色 colored extremities
+人物|精灵耳 elf ears
+人物|机械关节 mechanical joints
+头发|银发 silver hair
+头发|白发 white hair
+头发|黑发 black hair
+头发|金发 blonde hair
+头发|蓝发 blue hair
+头发|棕发 brown hair
+头发|粉发 pink hair
+头发|红发 red hair
+头发|紫发 purple hair
+头发|渐变发色 gradient hair
+头发|长发 long hair
+头发|短发 short hair
+头发|及腰长发 waist-length hair
+头发|卷发 curly hair
+头发|直发 straight hair
+头发|双马尾 twintails
+头发|高马尾 high ponytail
+头发|公主切 hime cut
+头发|编发 braid
+头发|齐刘海 blunt bangs
+头发|发丝飞扬 windblown hair
+头发|双辫 twin braids
+头发|低马尾 low ponytail
+头发|侧马尾 side ponytail
+头发|单马尾 ponytail
+头发|双丸子头 double bun
+头发|丸子头 hair bun
+头发|中长发 medium hair
+头发|超长发 very long hair
+头发|波浪发 wavy hair
+头发|遮眼刘海 hair over one eye
+头发|斜刘海 swept bangs
+头发|刘海 bangs
+头发|呆毛 ahoge
+头发|双色头发 two-tone hair
+头发|绿发 green hair
+头发|灰发 grey hair
+头发|橙发 orange hair
+头发|浅蓝发 light blue hair
+头发|青发 aqua hair
+头发|单辫 single braid
+头发|麻花辫 braided hair
+头发|侧编发 side braid
+头发|鱼骨辫 fishtail braid
+头发|法式编发 french braid
+头发|环形编发 crown braid
+头发|低发髻 low bun
+头发|高发髻 high bun
+头发|半扎发 half updo
+头发|松散发髻 messy bun
+头发|双发髻 hair buns
+头发|侧发髻 side bun
+头发|低双马尾 low twintails
+头发|高双马尾 high twintails
+头发|单侧马尾 one side up
+头发|双侧扎发 two side up
+头发|波波头 bob cut
+头发|精灵短发 pixie cut
+头发|狼尾发 wolf cut
+头发|层次发 layered hair
+头发|蓬松头发 fluffy hair
+头发|凌乱头发 messy hair
+头发|湿发 wet hair
+头发|顺滑长发 silky long hair
+头发|及肩发 shoulder-length hair
+头发|及膝长发 knee-length hair
+头发|落地长发 floor-length hair
+头发|碎刘海 wispy bangs
+头发|空气刘海 airy bangs
+头发|中分 center part
+头发|侧分 side part
+头发|分开刘海 parted bangs
+头发|侧发 sidelocks
+头发|发梢内卷 curled ends
+头发|外翘发梢 flipped hair ends
+头发|挑染 streaked hair
+头发|内层染色 colored inner hair
+头发|异色发梢 colored tips
+头发|头发挽到耳后 hair tucked behind ear
+头发|头发披肩 hair over shoulders
+头发|散发 loose hair
+头发|银白发 silver-white hair
+头发|深蓝发 dark blue hair
+头发|藏青发 navy blue hair
+头发|浅粉发 light pink hair
+头发|薄荷绿发 mint green hair
+头发|淡紫发 lavender hair
+头发|栗色发 chestnut hair
+头发|铂金发 platinum blonde hair
+头发|亚麻发 flaxen hair
+头发|青绿色发 teal hair
+头发|多色发 multicolored hair
+五官|蓝瞳 blue eyes
+五官|红瞳 red eyes
+五官|绿瞳 green eyes
+五官|金瞳 golden eyes
+五官|紫瞳 purple eyes
+五官|黑瞳 black eyes
+五官|异色瞳 heterochromia
+五官|长睫毛 long eyelashes
+五官|泪痣 mole under eye
+五官|淡妆 light makeup
+五官|脸红 blush
+五官|瞳孔发光 glowing eyes
+五官|棕瞳 brown eyes
+五官|灰瞳 grey eyes
+五官|黄瞳 yellow eyes
+五官|粉瞳 pink eyes
+五官|青瞳 aqua eyes
+五官|橙瞳 orange eyes
+五官|星形瞳孔 star-shaped pupils
+五官|竖瞳 slit pupils
+五官|尖牙 fang
+五官|琥珀瞳 amber eyes
+五官|银瞳 silver eyes
+五官|白瞳 white eyes
+五官|灰蓝瞳 blue-gray eyes
+五官|碧绿瞳 emerald eyes
+五官|深蓝瞳 dark blue eyes
+五官|淡紫瞳 lavender eyes
+五官|双色眼睛 multicolored eyes
+五官|渐变瞳 gradient eyes
+五官|大眼 large eyes
+五官|杏眼 almond-shaped eyes
+五官|上挑眼 upturned eyes
+五官|下垂眼 drooping eyes
+五官|半睁眼 half-closed eyes
+五官|瞳孔收缩 constricted pupils
+五官|圆瞳 round pupils
+五官|十字瞳 cross-shaped pupils
+五官|爱心瞳 heart-shaped pupils
+五官|眼中高光 eye highlights
+五官|虹膜细节 detailed iris
+五官|眼中倒影 reflections in eyes
+五官|眼线 eyeliner
+五官|眼影 eyeshadow
+五官|细眉 thin eyebrows
+五官|浓眉 thick eyebrows
+五官|弯眉 arched eyebrows
+五官|自然唇色 natural lips
+五官|唇彩 lip gloss
+五官|口红 lipstick
+五官|闭嘴 closed mouth
+五官|张嘴 open mouth
+五官|露齿 visible teeth
+五官|鼻梁高光 nose highlight
+五官|眼下阴影 under-eye shadows
+五官|眼角泪珠 tear at corner of eye
+表情|微笑 smile
+表情|大笑 laughing
+表情|浅笑 slight smile
+表情|害羞 shy
+表情|冷漠 expressionless
+表情|严肃 serious
+表情|忧郁 melancholy
+表情|流泪 crying
+表情|惊讶 surprised
+表情|自信 confident
+表情|闭眼 closed eyes
+表情|眨眼 wink
+表情|微张嘴 parted lips
+表情|平静 calm expression
+表情|放松 relaxed expression
+表情|温柔 gentle expression
+表情|专注 focused expression
+表情|若有所思 thoughtful expression
+表情|困惑 confused expression
+表情|好奇 curious expression
+表情|期待 expectant look
+表情|得意 smug smile
+表情|坏笑 mischievous grin
+表情|苦笑 wry smile
+表情|含泪微笑 smiling through tears
+表情|露齿笑 toothy smile
+表情|抿嘴笑 closed-mouth smile
+表情|眼睛笑弯 smiling eyes
+表情|咧嘴笑 grin
+表情|偷笑 giggling
+表情|尴尬 embarrassed
+表情|脸颊泛红 rosy cheeks
+表情|惊喜 delighted surprise
+表情|震惊 shocked
+表情|紧张 nervous
+表情|担忧 worried
+表情|失落 disappointed
+表情|悲伤 sad expression
+表情|泪眼 watery eyes
+表情|生气 angry expression
+表情|皱眉 frown
+表情|挑眉 raised eyebrow
+表情|鼓腮 puffed cheeks
+表情|嘟嘴 pout
+表情|抿嘴 pursed lips
+表情|疲倦 tired expression
+表情|困倦 sleepy
+表情|打哈欠 yawning
+表情|坚定 determined expression
+表情|警觉 alert expression
+表情|无奈 resigned expression
+表情|怀疑 skeptical look
+表情|沉思 pensive expression
+表情|欣慰 relieved smile
+视线|看向左侧 looking left
+视线|看向右侧 looking right
+视线|看向画外 looking off-screen
+视线|移开视线 looking away
+视线|垂眸 downcast eyes
+视线|向上看 looking upward
+视线|斜眼看 glancing sideways
+视线|望向窗外 looking out the window
+视线|看向天空 looking at the sky
+视线|对视 eye contact
+视线|彼此注视 looking at each other
+视线|望向地平线 looking at the horizon
+视线|凝视水面 gazing at the water
+视线|看向镜子 looking into a mirror
+视线|注视手心 looking at own palm
+视线|注视书页 eyes on the page
+视线|注视琴键 eyes on piano keys
+视线|看向糕点 looking at pastries
+视线|注视手机 looking at phone
+视线|看向观众 looking at audience
+视线|目光柔和 soft gaze
+视线|目光锐利 sharp gaze
+视线|双眼可见 both eyes visible
+视线|单眼可见 one eye visible
+视线|一眼闭合 one eye closed
+视线|眼睛微眯 narrowed eyes
+姿态|面向镜头 facing camera
+姿态|面向左侧 facing left
+姿态|面向右侧 facing right
+姿态|侧身站立 standing sideways
+姿态|背对镜头 back to camera
+姿态|直立 standing upright
+姿态|立正 standing at attention
+姿态|单腿站立 standing on one leg
+姿态|重心偏侧 contrapposto
+姿态|双脚分开 feet apart
+姿态|双腿交叉 crossed legs
+姿态|并腿 legs together
+姿态|弯膝 bent knees
+姿态|单膝跪地 kneeling on one knee
+姿态|双膝跪地 kneeling
+姿态|蹲下 squatting
+姿态|俯身 bending forward
+姿态|后仰 leaning back
+姿态|侧倾 leaning sideways
+姿态|扭腰 twisting torso
+姿态|弯腰弓背 hunched posture
+姿态|挺胸 shoulders back
+姿态|放松双肩 relaxed shoulders
+姿态|耸肩 shrugging
+姿态|抬头 head raised
+姿态|歪头 head tilt
+姿态|向左歪头 head tilted left
+姿态|向右歪头 head tilted right
+姿态|低头浅笑 smiling with head bowed
+姿态|微抬下巴 chin slightly raised
+姿态|回头看过肩 looking over shoulder
+姿态|坐姿 seated
+姿态|侧坐 sitting sideways
+姿态|并腿坐 sitting with legs together
+姿态|翘腿坐 sitting cross-legged on a chair
+姿态|抱膝 sitting hugging knees
+姿态|跪坐脚跟 sitting on heels
+姿态|席地而坐 sitting on floor
+姿态|坐在床边 sitting on bed edge
+姿态|坐在窗台 sitting on windowsill
+姿态|靠在床头 leaning against headboard
+姿态|靠着枕头 reclining on pillows
+姿态|躺卧 lying down
+姿态|仰卧 lying on back
+姿态|俯卧 lying on stomach
+姿态|向左侧卧 lying on left side
+姿态|向右侧卧 lying on right side
+姿态|斜躺 reclining diagonally
+姿态|半躺 semi-reclining
+姿态|双腿伸展 legs extended
+姿态|双腿弯曲 legs bent
+姿态|单膝抬起 one knee raised
+姿态|双脚悬空 feet dangling
+姿态|趴在桌上 head resting on desk
+姿态|双手枕头 hands behind head
+姿态|枕着手臂 head resting on arm
+姿态|蜷缩 curled up
+姿态|漂浮 floating
+姿态|悬空 levitating
+姿态|落地 landing
+姿态|腾空 midair
+姿态|向前跨步 stepping forward
+手势|手掌托脸 cheek resting on palm
+手势|拳头托腮 chin resting on fist
+手势|手托下巴 hand under chin
+手势|手靠脸颊 hand on cheek
+手势|手扶额头 hand on forehead
+手势|手触嘴唇 fingers touching lips
+手势|食指贴唇 index finger on lips
+手势|手指贴脸 finger on cheek
+手势|手扶眼镜 adjusting glasses
+手势|手搭肩膀 hand on shoulder
+手势|手放胸前 hand over heart
+手势|手放膝上 hand on knee
+手势|手放腿上 hand on thigh
+手势|双手放膝头 hands in lap
+手势|双手交叠 folded hands
+手势|十指交扣 interlaced fingers
+手势|双手相握 clasped hands
+手势|双手插兜 hands in pockets
+手势|单手插兜 one hand in pocket
+手势|双手可见 both hands in frame
+手势|一只手可见 one hand visible
+手势|双手在画外 hands out of frame
+手势|画外手 foreground hand entering frame
+手势|伸出食指 extended index finger
+手势|指向左侧 pointing left
+手势|指向右侧 pointing right
+手势|手指向下 pointing down
+手势|指向镜头 pointing at viewer
+手势|手指放松 relaxed fingers
+手势|手指微曲 slightly curled fingers
+手势|张开手指 spread fingers
+手势|握拳 clenched fist
+手势|掌心向上 palm facing up
+手势|掌心向下 palm facing down
+手势|手掌朝外 palm facing viewer
+手势|比心 heart hands
+手势|剪刀手 peace sign
+手势|竖起拇指 thumbs up
+手势|敬礼 saluting
+手势|拍手 clapping
+手势|招手 beckoning
+手势|捂嘴 covering mouth
+手势|遮眼 covering eyes
+手势|挡住阳光 shielding eyes from sunlight
+手势|牵手 holding hands
+手势|握手 handshake
+手势|击掌 high five
+动作|倚靠栏杆 leaning on a railing
+动作|回眸 looking back
+动作|望向远方 gazing into the distance
+动作|直视镜头 looking at viewer
+动作|仰望 looking up
+动作|低头 looking down
+动作|站立 standing
+动作|坐下 sitting
+动作|跪坐 seiza
+动作|侧卧 lying on side
+动作|漫步 walking
+动作|奔跑 running
+动作|跳跃 jumping
+动作|旋转 spinning
+动作|舞蹈 dancing
+动作|挥手 waving
+动作|托腮 resting chin on hand
+动作|抱臂 crossed arms
+动作|整理头发 adjusting hair
+动作|靠墙 leaning against wall
+动作|看书 reading a book
+动作|撑伞 holding an umbrella
+动作|手捧鲜花 holding flowers
+动作|喝咖啡 drinking coffee
+动作|裙摆飘动 fluttering skirt
+动作|双手背后 hands behind back
+动作|双手叉腰 hands on hips
+动作|单手叉腰 hand on hip
+动作|向前伸手 reaching out
+动作|手指向上 pointing up
+动作|张开双臂 outstretched arms
+动作|双手合十 hands together
+动作|盘腿坐 sitting cross-legged
+动作|靠窗而坐 sitting by a window
+动作|坐在台阶上 sitting on steps
+动作|躺在草地上 lying on grass
+动作|踮起脚尖 standing on tiptoe
+动作|鞠躬 bowing
+动作|伸懒腰 stretching
+动作|向前倾 leaning forward
+动作|侧身转头 turning head
+动作|吹泡泡 blowing bubbles
+动作|弹钢琴 playing piano
+动作|拉小提琴 playing violin
+动作|弹吉他 playing guitar
+动作|绘画 painting on canvas
+动作|写字 writing
+动作|拍照 taking a photo
+动作|骑行 cycling
+动作|踢足球 playing soccer
+动作|放风筝 flying a kite
+动作|抱猫 holding a cat
+动作|提灯 holding a lantern
+动作|双手捧书 holding a book with both hands
+动作|低头阅读 looking down at the pages
+动作|坐在桌前 sitting at a table
+动作|书放桌上 open book on the table
+动作|双手捧杯 holding a cup with both hands
+动作|翻页 turning a page
+动作|单手捧书 holding a book in one hand
+动作|起身 getting up
+动作|转身 turning around
+动作|走下楼梯 walking downstairs
+动作|走上楼梯 walking upstairs
+动作|推门 pushing open a door
+动作|拉开窗帘 opening curtains
+动作|打开窗户 opening a window
+动作|穿外套 putting on a coat
+动作|系鞋带 tying shoelaces
+动作|梳头 brushing hair
+动作|扎头发 tying hair
+动作|戴耳机 putting on headphones
+动作|听音乐 listening to music
+动作|看手机 checking phone
+动作|打电话 talking on phone
+动作|打字 typing
+动作|画画写生 sketching from life
+动作|写信 writing a letter
+动作|写日记 journaling
+动作|拆礼物 unwrapping a gift
+动作|浇花 watering flowers
+动作|插花 arranging flowers
+动作|采花 picking flowers
+动作|喝茶 drinking tea
+动作|倒茶 pouring tea
+动作|搅拌咖啡 stirring coffee
+动作|切蛋糕 slicing cake
+动作|揉面 kneading dough
+动作|烘焙 baking
+动作|烹饪 cooking
+动作|品尝甜点 tasting dessert
+动作|挑选糕点 choosing pastries
+动作|指向草莓挞 pointing at a strawberry tart
+动作|扶着托盘 steadying a tray
+动作|用夹子夹面包 picking up bread with tongs
+动作|喂猫 feeding a cat
+动作|遛狗 walking a dog
+动作|喂鸽子 feeding pigeons
+动作|看烟花 watching fireworks
+动作|观星 stargazing
+动作|赏花 flower viewing
+动作|赏雪 watching snow fall
+动作|听雨 listening to rain
+动作|垂钓 fishing
+手持动作|左手拿咖啡杯 holding a coffee cup in left hand
+手持动作|右手拿咖啡杯 holding a coffee cup in right hand
+手持动作|向前递出咖啡杯 offering a coffee cup to viewer
+手持动作|从桌上拿起咖啡杯 picking up a coffee cup from the table
+手持动作|低头看手中咖啡杯 looking down at a coffee cup in hand
+手持动作|左手拿马克杯 holding a mug in left hand
+手持动作|右手拿马克杯 holding a mug in right hand
+手持动作|向前递出马克杯 offering a mug to viewer
+手持动作|从桌上拿起马克杯 picking up a mug from the table
+手持动作|低头看手中马克杯 looking down at a mug in hand
+手持动作|左手拿玻璃杯 holding a drinking glass in left hand
+手持动作|右手拿玻璃杯 holding a drinking glass in right hand
+手持动作|向前递出玻璃杯 offering a drinking glass to viewer
+手持动作|从桌上拿起玻璃杯 picking up a drinking glass from the table
+手持动作|低头看手中玻璃杯 looking down at a drinking glass in hand
+手持动作|左手拿茶杯 holding a teacup in left hand
+手持动作|右手拿茶杯 holding a teacup in right hand
+手持动作|向前递出茶杯 offering a teacup to viewer
+手持动作|从桌上拿起茶杯 picking up a teacup from the table
+手持动作|低头看手中茶杯 looking down at a teacup in hand
+手持动作|左手拿茶壶 holding a teapot in left hand
+手持动作|右手拿茶壶 holding a teapot in right hand
+手持动作|向前递出茶壶 offering a teapot to viewer
+手持动作|从桌上拿起茶壶 picking up a teapot from the table
+手持动作|低头看手中茶壶 looking down at a teapot in hand
+手持动作|左手拿瓷盘 holding a porcelain plate in left hand
+手持动作|右手拿瓷盘 holding a porcelain plate in right hand
+手持动作|向前递出瓷盘 offering a porcelain plate to viewer
+手持动作|从桌上拿起瓷盘 picking up a porcelain plate from the table
+手持动作|低头看手中瓷盘 looking down at a porcelain plate in hand
+手持动作|左手拿书签 holding a bookmark in left hand
+手持动作|右手拿书签 holding a bookmark in right hand
+手持动作|向前递出书签 offering a bookmark to viewer
+手持动作|从桌上拿起书签 picking up a bookmark from the table
+手持动作|低头看手中书签 looking down at a bookmark in hand
+手持动作|左手拿信封 holding an envelope in left hand
+手持动作|右手拿信封 holding an envelope in right hand
+手持动作|向前递出信封 offering an envelope to viewer
+手持动作|从桌上拿起信封 picking up an envelope from the table
+手持动作|低头看手中信封 looking down at an envelope in hand
+手持动作|左手拿钥匙 holding a key in left hand
+手持动作|右手拿钥匙 holding a key in right hand
+手持动作|向前递出钥匙 offering a key to viewer
+手持动作|从桌上拿起钥匙 picking up a key from the table
+手持动作|低头看手中钥匙 looking down at a key in hand
+手持动作|左手拿怀表 holding a pocket watch in left hand
+手持动作|右手拿怀表 holding a pocket watch in right hand
+手持动作|向前递出怀表 offering a pocket watch to viewer
+手持动作|从桌上拿起怀表 picking up a pocket watch from the table
+手持动作|低头看手中怀表 looking down at a pocket watch in hand
+手持动作|左手拿手机 holding a smartphone in left hand
+手持动作|右手拿手机 holding a smartphone in right hand
+手持动作|向前递出手机 offering a smartphone to viewer
+手持动作|从桌上拿起手机 picking up a smartphone from the table
+手持动作|低头看手中手机 looking down at a smartphone in hand
+手持动作|左手拿相机 holding a camera in left hand
+手持动作|右手拿相机 holding a camera in right hand
+手持动作|向前递出相机 offering a camera to viewer
+手持动作|从桌上拿起相机 picking up a camera from the table
+手持动作|低头看手中相机 looking down at a camera in hand
+手持动作|左手拿麦克风 holding a microphone in left hand
+手持动作|右手拿麦克风 holding a microphone in right hand
+手持动作|向前递出麦克风 offering a microphone to viewer
+手持动作|从桌上拿起麦克风 picking up a microphone from the table
+手持动作|低头看手中麦克风 looking down at a microphone in hand
+手持动作|左手拿花束 holding a bouquet in left hand
+手持动作|右手拿花束 holding a bouquet in right hand
+手持动作|向前递出花束 offering a bouquet to viewer
+手持动作|从桌上拿起花束 picking up a bouquet from the table
+手持动作|低头看手中花束 looking down at a bouquet in hand
+手持动作|左手拿折扇 holding a folding fan in left hand
+手持动作|右手拿折扇 holding a folding fan in right hand
+手持动作|向前递出折扇 offering a folding fan to viewer
+手持动作|从桌上拿起折扇 picking up a folding fan from the table
+手持动作|低头看手中折扇 looking down at a folding fan in hand
+手持动作|左手拿雨伞 holding an umbrella in left hand
+手持动作|右手拿雨伞 holding an umbrella in right hand
+手持动作|向前递出雨伞 offering an umbrella to viewer
+手持动作|从桌上拿起雨伞 picking up an umbrella from the table
+手持动作|低头看手中雨伞 looking down at an umbrella in hand
+手持动作|左手拿油灯 holding an oil lamp in left hand
+手持动作|右手拿油灯 holding an oil lamp in right hand
+手持动作|向前递出油灯 offering an oil lamp to viewer
+手持动作|从桌上拿起油灯 picking up an oil lamp from the table
+手持动作|低头看手中油灯 looking down at an oil lamp in hand
+手持动作|左手拿钢笔 holding a fountain pen in left hand
+手持动作|右手拿钢笔 holding a fountain pen in right hand
+手持动作|向前递出钢笔 offering a fountain pen to viewer
+手持动作|从桌上拿起钢笔 picking up a fountain pen from the table
+手持动作|低头看手中钢笔 looking down at a fountain pen in hand
+手持动作|左手拿羽毛笔 holding a quill pen in left hand
+手持动作|右手拿羽毛笔 holding a quill pen in right hand
+手持动作|向前递出羽毛笔 offering a quill pen to viewer
+手持动作|从桌上拿起羽毛笔 picking up a quill pen from the table
+手持动作|低头看手中羽毛笔 looking down at a quill pen in hand
+手持动作|左手拿画笔 holding a paintbrush in left hand
+手持动作|右手拿画笔 holding a paintbrush in right hand
+手持动作|向前递出画笔 offering a paintbrush to viewer
+手持动作|从桌上拿起画笔 picking up a paintbrush from the table
+手持动作|低头看手中画笔 looking down at a paintbrush in hand
+手持动作|左手拿纸鹤 holding an origami crane in left hand
+手持动作|右手拿纸鹤 holding an origami crane in right hand
+手持动作|向前递出纸鹤 offering an origami crane to viewer
+手持动作|从桌上拿起纸鹤 picking up an origami crane from the table
+手持动作|低头看手中纸鹤 looking down at an origami crane in hand
+手持动作|左手拿礼物盒 holding a gift box in left hand
+手持动作|右手拿礼物盒 holding a gift box in right hand
+手持动作|向前递出礼物盒 offering a gift box to viewer
+手持动作|从桌上拿起礼物盒 picking up a gift box from the table
+手持动作|低头看手中礼物盒 looking down at a gift box in hand
+手持动作|左手拿油纸伞 holding an oil-paper umbrella in left hand
+手持动作|右手拿油纸伞 holding an oil-paper umbrella in right hand
+手持动作|向前递出油纸伞 offering an oil-paper umbrella to viewer
+手持动作|从桌上拿起油纸伞 picking up an oil-paper umbrella from the table
+手持动作|低头看手中油纸伞 looking down at an oil-paper umbrella in hand
+手持动作|左手拿透明伞 holding a transparent umbrella in left hand
+手持动作|右手拿透明伞 holding a transparent umbrella in right hand
+手持动作|向前递出透明伞 offering a transparent umbrella to viewer
+手持动作|从桌上拿起透明伞 picking up a transparent umbrella from the table
+手持动作|低头看手中透明伞 looking down at a transparent umbrella in hand
+手持动作|左手拿合上的书 holding a closed book in left hand
+手持动作|右手拿合上的书 holding a closed book in right hand
+手持动作|向前递出合上的书 offering a closed book to viewer
+手持动作|从桌上拿起合上的书 picking up a closed book from the table
+手持动作|低头看手中合上的书 looking down at a closed book in hand
+手持动作|左手拿魔法书 holding a spellbook in left hand
+手持动作|右手拿魔法书 holding a spellbook in right hand
+手持动作|向前递出魔法书 offering a spellbook to viewer
+手持动作|从桌上拿起魔法书 picking up a spellbook from the table
+手持动作|低头看手中魔法书 looking down at a spellbook in hand
+手持动作|左手拿地图 holding a map in left hand
+手持动作|右手拿地图 holding a map in right hand
+手持动作|向前递出地图 offering a map to viewer
+手持动作|从桌上拿起地图 picking up a map from the table
+手持动作|低头看手中地图 looking down at a map in hand
+手持动作|左手拿画板 holding a drawing board in left hand
+手持动作|右手拿画板 holding a drawing board in right hand
+手持动作|向前递出画板 offering a drawing board to viewer
+手持动作|从桌上拿起画板 picking up a drawing board from the table
+手持动作|低头看手中画板 looking down at a drawing board in hand
+手持动作|左手拿速写本 holding a sketchbook in left hand
+手持动作|右手拿速写本 holding a sketchbook in right hand
+手持动作|向前递出速写本 offering a sketchbook to viewer
+手持动作|从桌上拿起速写本 picking up a sketchbook from the table
+手持动作|低头看手中速写本 looking down at a sketchbook in hand
+手持动作|左手拿铅笔 holding a pencil in left hand
+手持动作|右手拿铅笔 holding a pencil in right hand
+手持动作|向前递出铅笔 offering a pencil to viewer
+手持动作|从桌上拿起铅笔 picking up a pencil from the table
+手持动作|低头看手中铅笔 looking down at a pencil in hand
+手持动作|左手拿耳机 holding headphones in left hand
+手持动作|右手拿耳机 holding headphones in right hand
+手持动作|向前递出耳机 offering headphones to viewer
+手持动作|从桌上拿起耳机 picking up headphones from the table
+手持动作|低头看手中耳机 looking down at headphones in hand
+手持动作|左手拿小提琴 holding a violin in left hand
+手持动作|右手拿小提琴 holding a violin in right hand
+手持动作|向前递出小提琴 offering a violin to viewer
+手持动作|从桌上拿起小提琴 picking up a violin from the table
+手持动作|低头看手中小提琴 looking down at a violin in hand
+手持动作|左手拿望远镜 holding binoculars in left hand
+手持动作|右手拿望远镜 holding binoculars in right hand
+手持动作|向前递出望远镜 offering binoculars to viewer
+手持动作|从桌上拿起望远镜 picking up binoculars from the table
+手持动作|低头看手中望远镜 looking down at binoculars in hand
+手持动作|左手拿照片 holding a photograph in left hand
+手持动作|右手拿照片 holding a photograph in right hand
+手持动作|向前递出照片 offering a photograph to viewer
+手持动作|从桌上拿起照片 picking up a photograph from the table
+手持动作|低头看手中照片 looking down at a photograph in hand
+手持动作|左手拿汤碗 holding a soup bowl in left hand
+手持动作|右手拿汤碗 holding a soup bowl in right hand
+手持动作|向前递出汤碗 offering a soup bowl to viewer
+手持动作|从桌上拿起汤碗 picking up a soup bowl from the table
+手持动作|低头看手中汤碗 looking down at a soup bowl in hand
+手持动作|左手拿拍立得 holding an instant camera in left hand
+手持动作|右手拿拍立得 holding an instant camera in right hand
+手持动作|向前递出拍立得 offering an instant camera to viewer
+手持动作|从桌上拿起拍立得 picking up an instant camera from the table
+手持动作|低头看手中拍立得 looking down at an instant camera in hand
+手持动作|左手拿眼镜 holding glasses in left hand
+手持动作|右手拿眼镜 holding glasses in right hand
+手持动作|向前递出眼镜 offering glasses to viewer
+手持动作|从桌上拿起眼镜 picking up glasses from the table
+手持动作|低头看手中眼镜 looking down at glasses in hand
+手持动作|左手拿苹果 holding an apple in left hand
+手持动作|右手拿苹果 holding an apple in right hand
+手持动作|向前递出苹果 offering an apple to viewer
+手持动作|从桌上拿起苹果 picking up an apple from the table
+手持动作|低头看手中苹果 looking down at an apple in hand
+手持动作|左手拿草莓 holding a strawberry in left hand
+手持动作|右手拿草莓 holding a strawberry in right hand
+手持动作|向前递出草莓 offering a strawberry to viewer
+手持动作|从桌上拿起草莓 picking up a strawberry from the table
+手持动作|低头看手中草莓 looking down at a strawberry in hand
+手持动作|左手拿冰淇淋 holding ice cream in left hand
+手持动作|右手拿冰淇淋 holding ice cream in right hand
+手持动作|向前递出冰淇淋 offering ice cream to viewer
+手持动作|从桌上拿起冰淇淋 picking up ice cream from the table
+手持动作|低头看手中冰淇淋 looking down at ice cream in hand
+手持动作|左手拿木托盘 holding a wooden tray in left hand
+手持动作|右手拿木托盘 holding a wooden tray in right hand
+手持动作|向前递出木托盘 offering a wooden tray to viewer
+手持动作|从桌上拿起木托盘 picking up a wooden tray from the table
+手持动作|低头看手中木托盘 looking down at a wooden tray in hand
+手持动作|左手拿金属夹 holding metal tongs in left hand
+手持动作|右手拿金属夹 holding metal tongs in right hand
+手持动作|向前递出金属夹 offering metal tongs to viewer
+手持动作|从桌上拿起金属夹 picking up metal tongs from the table
+手持动作|低头看手中金属夹 looking down at metal tongs in hand
+手持动作|双手捧着花束 holding a bouquet with both hands
+手持动作|小心托起花束 carefully lifting a bouquet
+手持动作|低头端详花束 looking closely at a bouquet
+手持动作|将花束递向左侧 passing a bouquet to the left
+手持动作|将花束递向右侧 passing a bouquet to the right
+手持动作|双手捧着小猫 holding a kitten with both hands
+手持动作|小心托起小猫 carefully lifting a kitten
+手持动作|低头端详小猫 looking closely at a kitten
+手持动作|将小猫递向左侧 passing a kitten to the left
+手持动作|将小猫递向右侧 passing a kitten to the right
+手持动作|双手捧着小狗 holding a puppy with both hands
+手持动作|小心托起小狗 carefully lifting a puppy
+手持动作|低头端详小狗 looking closely at a puppy
+手持动作|将小狗递向左侧 passing a puppy to the left
+手持动作|将小狗递向右侧 passing a puppy to the right
+手持动作|双手捧着白兔 holding a white rabbit with both hands
+手持动作|小心托起白兔 carefully lifting a white rabbit
+手持动作|低头端详白兔 looking closely at a white rabbit
+手持动作|将白兔递向左侧 passing a white rabbit to the left
+手持动作|将白兔递向右侧 passing a white rabbit to the right
+手持动作|双手捧着泰迪熊 holding a teddy bear with both hands
+手持动作|小心托起泰迪熊 carefully lifting a teddy bear
+手持动作|低头端详泰迪熊 looking closely at a teddy bear
+手持动作|将泰迪熊递向左侧 passing a teddy bear to the left
+手持动作|将泰迪熊递向右侧 passing a teddy bear to the right
+手持动作|双手捧着水晶球 holding a crystal ball with both hands
+手持动作|小心托起水晶球 carefully lifting a crystal ball
+手持动作|低头端详水晶球 looking closely at a crystal ball
+手持动作|将水晶球递向左侧 passing a crystal ball to the left
+手持动作|将水晶球递向右侧 passing a crystal ball to the right
+手持动作|双手捧着魔法书 holding a spellbook with both hands
+手持动作|小心托起魔法书 carefully lifting a spellbook
+手持动作|低头端详魔法书 looking closely at a spellbook
+手持动作|将魔法书递向左侧 passing a spellbook to the left
+手持动作|将魔法书递向右侧 passing a spellbook to the right
+手持动作|双手捧着速写本 holding a sketchbook with both hands
+手持动作|小心托起速写本 carefully lifting a sketchbook
+手持动作|低头端详速写本 looking closely at a sketchbook
+手持动作|将速写本递向左侧 passing a sketchbook to the left
+手持动作|将速写本递向右侧 passing a sketchbook to the right
+手持动作|双手捧着日记本 holding a diary with both hands
+手持动作|小心托起日记本 carefully lifting a diary
+手持动作|低头端详日记本 looking closely at a diary
+手持动作|将日记本递向左侧 passing a diary to the left
+手持动作|将日记本递向右侧 passing a diary to the right
+手持动作|双手捧着翻开的书 holding an open book with both hands
+手持动作|小心托起翻开的书 carefully lifting an open book
+手持动作|低头端详翻开的书 looking closely at an open book
+手持动作|将翻开的书递向左侧 passing an open book to the left
+手持动作|将翻开的书递向右侧 passing an open book to the right
+手持动作|双手捧着信封 holding an envelope with both hands
+手持动作|小心托起信封 carefully lifting an envelope
+手持动作|低头端详信封 looking closely at an envelope
+手持动作|将信封递向左侧 passing an envelope to the left
+手持动作|将信封递向右侧 passing an envelope to the right
+手持动作|双手捧着礼物盒 holding a gift box with both hands
+手持动作|小心托起礼物盒 carefully lifting a gift box
+手持动作|低头端详礼物盒 looking closely at a gift box
+手持动作|将礼物盒递向左侧 passing a gift box to the left
+手持动作|将礼物盒递向右侧 passing a gift box to the right
+手持动作|双手捧着马克杯 holding a mug with both hands
+手持动作|小心托起马克杯 carefully lifting a mug
+手持动作|低头端详马克杯 looking closely at a mug
+手持动作|将马克杯递向左侧 passing a mug to the left
+手持动作|将马克杯递向右侧 passing a mug to the right
+手持动作|双手捧着茶杯 holding a teacup with both hands
+手持动作|小心托起茶杯 carefully lifting a teacup
+手持动作|低头端详茶杯 looking closely at a teacup
+手持动作|将茶杯递向左侧 passing a teacup to the left
+手持动作|将茶杯递向右侧 passing a teacup to the right
+手持动作|双手捧着汤碗 holding a soup bowl with both hands
+手持动作|小心托起汤碗 carefully lifting a soup bowl
+手持动作|低头端详汤碗 looking closely at a soup bowl
+手持动作|将汤碗递向左侧 passing a soup bowl to the left
+手持动作|将汤碗递向右侧 passing a soup bowl to the right
+手持动作|双手捧着瓷盘 holding a porcelain plate with both hands
+手持动作|小心托起瓷盘 carefully lifting a porcelain plate
+手持动作|低头端详瓷盘 looking closely at a porcelain plate
+手持动作|将瓷盘递向左侧 passing a porcelain plate to the left
+手持动作|将瓷盘递向右侧 passing a porcelain plate to the right
+手持动作|双手捧着木托盘 holding a wooden tray with both hands
+手持动作|小心托起木托盘 carefully lifting a wooden tray
+手持动作|低头端详木托盘 looking closely at a wooden tray
+手持动作|将木托盘递向左侧 passing a wooden tray to the left
+手持动作|将木托盘递向右侧 passing a wooden tray to the right
+手持动作|双手捧着相机 holding a camera with both hands
+手持动作|小心托起相机 carefully lifting a camera
+手持动作|低头端详相机 looking closely at a camera
+手持动作|将相机递向左侧 passing a camera to the left
+手持动作|将相机递向右侧 passing a camera to the right
+手持动作|双手捧着玻璃杯 holding a drinking glass with both hands
+手持动作|小心托起玻璃杯 carefully lifting a drinking glass
+手持动作|低头端详玻璃杯 looking closely at a drinking glass
+手持动作|将玻璃杯递向左侧 passing a drinking glass to the left
+手持动作|将玻璃杯递向右侧 passing a drinking glass to the right
+手持动作|双手捧着纸灯笼 holding a paper lantern with both hands
+手持动作|小心托起纸灯笼 carefully lifting a paper lantern
+手持动作|低头端详纸灯笼 looking closely at a paper lantern
+手持动作|将纸灯笼递向左侧 passing a paper lantern to the left
+手持动作|将纸灯笼递向右侧 passing a paper lantern to the right
+手持动作|双手捧着陶瓷杯 holding a ceramic coffee cup with both hands
+手持动作|小心托起陶瓷杯 carefully lifting a ceramic coffee cup
+手持动作|低头端详陶瓷杯 looking closely at a ceramic coffee cup
+手持动作|将陶瓷杯递向左侧 passing a ceramic coffee cup to the left
+手持动作|将陶瓷杯递向右侧 passing a ceramic coffee cup to the right
+手持动作|双手捧着平板电脑 holding a tablet computer with both hands
+手持动作|小心托起平板电脑 carefully lifting a tablet computer
+手持动作|低头端详平板电脑 looking closely at a tablet computer
+手持动作|将平板电脑递向左侧 passing a tablet computer to the left
+手持动作|将平板电脑递向右侧 passing a tablet computer to the right
+手持动作|双手捧着手机 holding a smartphone with both hands
+手持动作|小心托起手机 carefully lifting a smartphone
+手持动作|低头端详手机 looking closely at a smartphone
+手持动作|将手机递向左侧 passing a smartphone to the left
+手持动作|将手机递向右侧 passing a smartphone to the right
+动作组合|看书时浅笑 reading a book with a slight smile
+动作组合|看书时若有所思 reading a book with a thoughtful expression
+动作组合|看书时神情专注 reading a book with a focused expression
+动作组合|看书时略显害羞 reading a book with a shy expression
+动作组合|弹钢琴时浅笑 playing piano with a slight smile
+动作组合|弹钢琴时若有所思 playing piano with a thoughtful expression
+动作组合|弹钢琴时神情专注 playing piano with a focused expression
+动作组合|弹钢琴时略显害羞 playing piano with a shy expression
+动作组合|拉小提琴时浅笑 playing violin with a slight smile
+动作组合|拉小提琴时若有所思 playing violin with a thoughtful expression
+动作组合|拉小提琴时神情专注 playing violin with a focused expression
+动作组合|拉小提琴时略显害羞 playing violin with a shy expression
+动作组合|弹吉他时浅笑 playing guitar with a slight smile
+动作组合|弹吉他时若有所思 playing guitar with a thoughtful expression
+动作组合|弹吉他时神情专注 playing guitar with a focused expression
+动作组合|弹吉他时略显害羞 playing guitar with a shy expression
+动作组合|画画写生时浅笑 sketching from life with a slight smile
+动作组合|画画写生时若有所思 sketching from life with a thoughtful expression
+动作组合|画画写生时神情专注 sketching from life with a focused expression
+动作组合|画画写生时略显害羞 sketching from life with a shy expression
+动作组合|浇花时浅笑 watering flowers with a slight smile
+动作组合|浇花时若有所思 watering flowers with a thoughtful expression
+动作组合|浇花时神情专注 watering flowers with a focused expression
+动作组合|浇花时略显害羞 watering flowers with a shy expression
+动作组合|写信时浅笑 writing a letter with a slight smile
+动作组合|写信时若有所思 writing a letter with a thoughtful expression
+动作组合|写信时神情专注 writing a letter with a focused expression
+动作组合|写信时略显害羞 writing a letter with a shy expression
+动作组合|拍照时浅笑 taking a photo with a slight smile
+动作组合|拍照时若有所思 taking a photo with a thoughtful expression
+动作组合|拍照时神情专注 taking a photo with a focused expression
+动作组合|拍照时略显害羞 taking a photo with a shy expression
+动作组合|踢足球时浅笑 playing soccer with a slight smile
+动作组合|踢足球时若有所思 playing soccer with a thoughtful expression
+动作组合|踢足球时神情专注 playing soccer with a focused expression
+动作组合|踢足球时略显害羞 playing soccer with a shy expression
+动作组合|漫步时浅笑 walking with a slight smile
+动作组合|漫步时若有所思 walking with a thoughtful expression
+动作组合|漫步时神情专注 walking with a focused expression
+动作组合|漫步时略显害羞 walking with a shy expression
+动作组合|骑行时浅笑 cycling with a slight smile
+动作组合|骑行时若有所思 cycling with a thoughtful expression
+动作组合|骑行时神情专注 cycling with a focused expression
+动作组合|骑行时略显害羞 cycling with a shy expression
+动作组合|抱猫时浅笑 holding a cat with a slight smile
+动作组合|抱猫时若有所思 holding a cat with a thoughtful expression
+动作组合|抱猫时神情专注 holding a cat with a focused expression
+动作组合|抱猫时略显害羞 holding a cat with a shy expression
+动作组合|牵手时浅笑 holding hands with a slight smile
+动作组合|牵手时若有所思 holding hands with a thoughtful expression
+动作组合|牵手时神情专注 holding hands with a focused expression
+动作组合|牵手时略显害羞 holding hands with a shy expression
+动作组合|挥手时浅笑 waving with a slight smile
+动作组合|挥手时若有所思 waving with a thoughtful expression
+动作组合|挥手时神情专注 waving with a focused expression
+动作组合|挥手时略显害羞 waving with a shy expression
+动作组合|托腮时浅笑 resting chin on hand with a slight smile
+动作组合|托腮时若有所思 resting chin on hand with a thoughtful expression
+动作组合|托腮时神情专注 resting chin on hand with a focused expression
+动作组合|托腮时略显害羞 resting chin on hand with a shy expression
+动作组合|整理头发时浅笑 adjusting hair with a slight smile
+动作组合|整理头发时若有所思 adjusting hair with a thoughtful expression
+动作组合|整理头发时神情专注 adjusting hair with a focused expression
+动作组合|整理头发时略显害羞 adjusting hair with a shy expression
+动作组合|撑伞时浅笑 holding an umbrella with a slight smile
+动作组合|撑伞时若有所思 holding an umbrella with a thoughtful expression
+动作组合|撑伞时神情专注 holding an umbrella with a focused expression
+动作组合|撑伞时略显害羞 holding an umbrella with a shy expression
+动作组合|站立时浅笑 standing with a slight smile
+动作组合|站立时若有所思 standing with a thoughtful expression
+动作组合|站立时神情专注 standing with a focused expression
+动作组合|站立时略显害羞 standing with a shy expression
+动作组合|坐在窗台时浅笑 sitting on windowsill with a slight smile
+动作组合|坐在窗台时若有所思 sitting on windowsill with a thoughtful expression
+动作组合|坐在窗台时神情专注 sitting on windowsill with a focused expression
+动作组合|坐在窗台时略显害羞 sitting on windowsill with a shy expression
+动作组合|坐在床边时浅笑 sitting on bed edge with a slight smile
+动作组合|坐在床边时若有所思 sitting on bed edge with a thoughtful expression
+动作组合|坐在床边时神情专注 sitting on bed edge with a focused expression
+动作组合|坐在床边时略显害羞 sitting on bed edge with a shy expression
+动作组合|侧卧时浅笑 lying on side with a slight smile
+动作组合|侧卧时若有所思 lying on side with a thoughtful expression
+动作组合|侧卧时神情专注 lying on side with a focused expression
+动作组合|侧卧时略显害羞 lying on side with a shy expression
+动作组合|靠着枕头时浅笑 reclining on pillows with a slight smile
+动作组合|靠着枕头时若有所思 reclining on pillows with a thoughtful expression
+动作组合|靠着枕头时神情专注 reclining on pillows with a focused expression
+动作组合|靠着枕头时略显害羞 reclining on pillows with a shy expression
+动作组合|向前倾时浅笑 leaning forward with a slight smile
+动作组合|向前倾时若有所思 leaning forward with a thoughtful expression
+动作组合|向前倾时神情专注 leaning forward with a focused expression
+动作组合|向前倾时略显害羞 leaning forward with a shy expression
+动作组合|靠墙时浅笑 leaning against wall with a slight smile
+动作组合|靠墙时若有所思 leaning against wall with a thoughtful expression
+动作组合|靠墙时神情专注 leaning against wall with a focused expression
+动作组合|靠墙时略显害羞 leaning against wall with a shy expression
+动作组合|双手合十时浅笑 hands together with a slight smile
+动作组合|双手合十时若有所思 hands together with a thoughtful expression
+动作组合|双手合十时神情专注 hands together with a focused expression
+动作组合|双手合十时略显害羞 hands together with a shy expression
+动作组合|翻页时浅笑 turning a page with a slight smile
+动作组合|翻页时若有所思 turning a page with a thoughtful expression
+动作组合|翻页时神情专注 turning a page with a focused expression
+动作组合|翻页时略显害羞 turning a page with a shy expression
+动作组合|观星时浅笑 stargazing with a slight smile
+动作组合|观星时若有所思 stargazing with a thoughtful expression
+动作组合|观星时神情专注 stargazing with a focused expression
+动作组合|观星时略显害羞 stargazing with a shy expression
+动作组合|听音乐时浅笑 listening to music with a slight smile
+动作组合|听音乐时若有所思 listening to music with a thoughtful expression
+动作组合|听音乐时神情专注 listening to music with a focused expression
+动作组合|听音乐时略显害羞 listening to music with a shy expression
+动作组合|喂猫时浅笑 feeding a cat with a slight smile
+动作组合|喂猫时若有所思 feeding a cat with a thoughtful expression
+动作组合|喂猫时神情专注 feeding a cat with a focused expression
+动作组合|喂猫时略显害羞 feeding a cat with a shy expression
+动作组合|吹泡泡时浅笑 blowing bubbles with a slight smile
+动作组合|吹泡泡时若有所思 blowing bubbles with a thoughtful expression
+动作组合|吹泡泡时神情专注 blowing bubbles with a focused expression
+动作组合|吹泡泡时略显害羞 blowing bubbles with a shy expression
+动作组合|侧拍奔跑 side view of a person running
+动作组合|俯拍奔跑 high angle shot of a person running
+动作组合|背面拍摄奔跑 rear view of a person running
+动作组合|远景拍摄奔跑 long shot of a person running
+动作组合|侧拍跳跃 side view of a person jumping
+动作组合|俯拍跳跃 high angle shot of a person jumping
+动作组合|背面拍摄跳跃 rear view of a person jumping
+动作组合|远景拍摄跳跃 long shot of a person jumping
+动作组合|侧拍舞蹈 side view of a person dancing
+动作组合|俯拍舞蹈 high angle shot of a person dancing
+动作组合|背面拍摄舞蹈 rear view of a person dancing
+动作组合|远景拍摄舞蹈 long shot of a person dancing
+动作组合|侧拍弹钢琴 side view of a person playing piano
+动作组合|俯拍弹钢琴 high angle shot of a person playing piano
+动作组合|背面拍摄弹钢琴 rear view of a person playing piano
+动作组合|远景拍摄弹钢琴 long shot of a person playing piano
+动作组合|侧拍拉小提琴 side view of a person playing violin
+动作组合|俯拍拉小提琴 high angle shot of a person playing violin
+动作组合|背面拍摄拉小提琴 rear view of a person playing violin
+动作组合|远景拍摄拉小提琴 long shot of a person playing violin
+动作组合|侧拍弹吉他 side view of a person playing guitar
+动作组合|俯拍弹吉他 high angle shot of a person playing guitar
+动作组合|背面拍摄弹吉他 rear view of a person playing guitar
+动作组合|远景拍摄弹吉他 long shot of a person playing guitar
+动作组合|侧拍写字 side view of a person writing
+动作组合|俯拍写字 high angle shot of a person writing
+动作组合|背面拍摄写字 rear view of a person writing
+动作组合|远景拍摄写字 long shot of a person writing
+动作组合|侧拍伸懒腰 side view of a person stretching
+动作组合|俯拍伸懒腰 high angle shot of a person stretching
+动作组合|背面拍摄伸懒腰 rear view of a person stretching
+动作组合|远景拍摄伸懒腰 long shot of a person stretching
+动作组合|侧拍俯身 side view of a person bending forward
+动作组合|俯拍俯身 high angle shot of a person bending forward
+动作组合|背面拍摄俯身 rear view of a person bending forward
+动作组合|远景拍摄俯身 long shot of a person bending forward
+动作组合|侧拍走上楼梯 side view of a person walking upstairs
+动作组合|俯拍走上楼梯 high angle shot of a person walking upstairs
+动作组合|背面拍摄走上楼梯 rear view of a person walking upstairs
+动作组合|远景拍摄走上楼梯 long shot of a person walking upstairs
+动作组合|侧拍走下楼梯 side view of a person walking downstairs
+动作组合|俯拍走下楼梯 high angle shot of a person walking downstairs
+动作组合|背面拍摄走下楼梯 rear view of a person walking downstairs
+动作组合|远景拍摄走下楼梯 long shot of a person walking downstairs
+动作组合|侧拍撑伞 side view of a person holding an umbrella
+动作组合|俯拍撑伞 high angle shot of a person holding an umbrella
+动作组合|背面拍摄撑伞 rear view of a person holding an umbrella
+动作组合|远景拍摄撑伞 long shot of a person holding an umbrella
+动作组合|侧拍低头阅读 side view of a person reading with head bowed
+动作组合|俯拍低头阅读 high angle shot of a person reading with head bowed
+动作组合|背面拍摄低头阅读 rear view of a person reading with head bowed
+动作组合|远景拍摄低头阅读 long shot of a person reading with head bowed
+动作组合|侧拍倚靠栏杆 side view of a person leaning on a railing
+动作组合|俯拍倚靠栏杆 high angle shot of a person leaning on a railing
+动作组合|背面拍摄倚靠栏杆 rear view of a person leaning on a railing
+动作组合|远景拍摄倚靠栏杆 long shot of a person leaning on a railing
+动作组合|侧拍牵手 side view of a person holding hands with someone
+动作组合|俯拍牵手 high angle shot of a person holding hands with someone
+动作组合|背面拍摄牵手 rear view of a person holding hands with someone
+动作组合|远景拍摄牵手 long shot of a person holding hands with someone
+动作组合|侧拍浇花 side view of a person watering flowers
+动作组合|俯拍浇花 high angle shot of a person watering flowers
+动作组合|背面拍摄浇花 rear view of a person watering flowers
+动作组合|远景拍摄浇花 long shot of a person watering flowers
+动作组合|侧面拍摄摄影者 side view of a person taking a photo
+动作组合|俯拍拍照 high angle shot of a person taking a photo
+动作组合|背面拍摄拍照 rear view of a person taking a photo
+动作组合|远景拍摄拍照 long shot of a person taking a photo
+动作组合|侧拍冲浪 side view of a person surfing
+动作组合|俯拍冲浪 high angle shot of a person surfing
+动作组合|背面拍摄冲浪 rear view of a person surfing
+动作组合|远景拍摄冲浪 long shot of a person surfing
+动作组合|侧拍滑雪 side view of a person skiing
+动作组合|俯拍滑雪 high angle shot of a person skiing
+动作组合|背面拍摄滑雪 rear view of a person skiing
+动作组合|远景拍摄滑雪 long shot of a person skiing
+动作组合|侧拍骑行 side view of a person cycling
+动作组合|俯拍骑行 high angle shot of a person cycling
+动作组合|背面拍摄骑行 rear view of a person cycling
+动作组合|远景拍摄骑行 long shot of a person cycling
+动作组合|侧拍射箭 side view of an archer shooting an arrow
+动作组合|俯拍射箭 high angle shot of an archer shooting an arrow
+动作组合|背面拍摄射箭 rear view of an archer shooting an arrow
+动作组合|远景拍摄射箭 long shot of an archer shooting an arrow
+动作组合|侧拍击剑 side view of a person fencing
+动作组合|俯拍击剑 high angle shot of a person fencing
+动作组合|背面拍摄击剑 rear view of a person fencing
+动作组合|远景拍摄击剑 long shot of a person fencing
+动作组合|侧拍骑马 side view of a person horseback riding
+动作组合|俯拍骑马 high angle shot of a person horseback riding
+动作组合|背面拍摄骑马 rear view of a person horseback riding
+动作组合|远景拍摄骑马 long shot of a person horseback riding
+动作组合|侧拍盘腿坐 side view of a person sitting cross-legged
+动作组合|俯拍盘腿坐 high angle shot of a person sitting cross-legged
+动作组合|背面拍摄盘腿坐 rear view of a person sitting cross-legged
+动作组合|远景拍摄盘腿坐 long shot of a person sitting cross-legged
+动作组合|侧拍单膝跪地 side view of a person kneeling on one knee
+动作组合|俯拍单膝跪地 high angle shot of a person kneeling on one knee
+动作组合|背面拍摄单膝跪地 rear view of a person kneeling on one knee
+动作组合|远景拍摄单膝跪地 long shot of a person kneeling on one knee
+动作组合|侧拍起身 side view of a person getting up
+动作组合|俯拍起身 high angle shot of a person getting up
+动作组合|背面拍摄起身 rear view of a person getting up
+动作组合|远景拍摄起身 long shot of a person getting up
+动作组合|侧拍仰卧 side view of a person lying on their back
+动作组合|俯拍仰卧 high angle shot of a person lying on their back
+动作组合|背面拍摄仰卧 rear view of a person lying on their back
+动作组合|远景拍摄仰卧 long shot of a person lying on their back
+动作组合|侧拍侧卧 side view of a person lying on their side
+动作组合|俯拍侧卧 high angle shot of a person lying on their side
+动作组合|背面拍摄侧卧 rear view of a person lying on their side
+动作组合|远景拍摄侧卧 long shot of a person lying on their side
+动作组合|侧拍趴在桌上 side view of a person resting their head on a desk
+动作组合|俯拍趴在桌上 high angle shot of a person resting their head on a desk
+动作组合|背面拍摄趴在桌上 rear view of a person resting their head on a desk
+动作组合|远景拍摄趴在桌上 long shot of a person resting their head on a desk
+动作组合|侧拍望向窗外 side view of a person looking out the window
+动作组合|俯拍望向窗外 high angle shot of a person looking out the window
+动作组合|背面拍摄望向窗外 rear view of a person looking out the window
+动作组合|远景拍摄望向窗外 long shot of a person looking out the window
+环境互动|在咖啡馆看书 reading a book in the cafe
+环境互动|在咖啡馆写生 sketching in the cafe
+环境互动|在咖啡馆喝茶 drinking tea in the cafe
+环境互动|在咖啡馆听音乐 listening to music in the cafe
+环境互动|在咖啡馆等人 waiting for someone in the cafe
+环境互动|在咖啡馆打电话 talking on the phone in the cafe
+环境互动|在图书馆看书 reading a book in the library
+环境互动|在图书馆写生 sketching in the library
+环境互动|在图书馆喝茶 drinking tea in the library
+环境互动|在图书馆听音乐 listening to music in the library
+环境互动|在图书馆等人 waiting for someone in the library
+环境互动|在图书馆打电话 talking on the phone in the library
+环境互动|在花园看书 reading a book in the flower garden
+环境互动|在花园写生 sketching in the flower garden
+环境互动|在花园喝茶 drinking tea in the flower garden
+环境互动|在花园听音乐 listening to music in the flower garden
+环境互动|在花园等人 waiting for someone in the flower garden
+环境互动|在花园打电话 talking on the phone in the flower garden
+环境互动|在书房看书 reading a book in the study room
+环境互动|在书房写生 sketching in the study room
+环境互动|在书房喝茶 drinking tea in the study room
+环境互动|在书房听音乐 listening to music in the study room
+环境互动|在书房等人 waiting for someone in the study room
+环境互动|在书房打电话 talking on the phone in the study room
+环境互动|在音乐教室看书 reading a book in the music room
+环境互动|在音乐教室写生 sketching in the music room
+环境互动|在音乐教室喝茶 drinking tea in the music room
+环境互动|在音乐教室听音乐 listening to music in the music room
+环境互动|在音乐教室等人 waiting for someone in the music room
+环境互动|在音乐教室打电话 talking on the phone in the music room
+环境互动|在花店看书 reading a book in the flower shop
+环境互动|在花店写生 sketching in the flower shop
+环境互动|在花店喝茶 drinking tea in the flower shop
+环境互动|在花店听音乐 listening to music in the flower shop
+环境互动|在花店等人 waiting for someone in the flower shop
+环境互动|在花店打电话 talking on the phone in the flower shop
+环境互动|在卧室看书 reading a book in the bedroom
+环境互动|在卧室写生 sketching in the bedroom
+环境互动|在卧室喝茶 drinking tea in the bedroom
+环境互动|在卧室听音乐 listening to music in the bedroom
+环境互动|在卧室等人 waiting for someone in the bedroom
+环境互动|在卧室打电话 talking on the phone in the bedroom
+环境互动|在客厅看书 reading a book in the living room
+环境互动|在客厅写生 sketching in the living room
+环境互动|在客厅喝茶 drinking tea in the living room
+环境互动|在客厅听音乐 listening to music in the living room
+环境互动|在客厅等人 waiting for someone in the living room
+环境互动|在客厅打电话 talking on the phone in the living room
+环境互动|在阁楼看书 reading a book in the attic
+环境互动|在阁楼写生 sketching in the attic
+环境互动|在阁楼喝茶 drinking tea in the attic
+环境互动|在阁楼听音乐 listening to music in the attic
+环境互动|在阁楼等人 waiting for someone in the attic
+环境互动|在阁楼打电话 talking on the phone in the attic
+环境互动|在公园看书 reading a book in the park
+环境互动|在公园写生 sketching in the park
+环境互动|在公园喝茶 drinking tea in the park
+环境互动|在公园听音乐 listening to music in the park
+环境互动|在公园等人 waiting for someone in the park
+环境互动|在公园打电话 talking on the phone in the park
+环境互动|在餐厅看书 reading a book in the dining room
+环境互动|在餐厅写生 sketching in the dining room
+环境互动|在餐厅喝茶 drinking tea in the dining room
+环境互动|在餐厅听音乐 listening to music in the dining room
+环境互动|在餐厅等人 waiting for someone in the dining room
+环境互动|在餐厅打电话 talking on the phone in the dining room
+环境互动|在画室看书 reading a book in the artist's studio
+环境互动|在画室写生 sketching in the artist's studio
+环境互动|在画室喝茶 drinking tea in the artist's studio
+环境互动|在画室听音乐 listening to music in the artist's studio
+环境互动|在画室等人 waiting for someone in the artist's studio
+环境互动|在画室打电话 talking on the phone in the artist's studio
+环境互动|在樱花庭院看书 reading a book in the cherry blossom garden
+环境互动|在樱花庭院写生 sketching in the cherry blossom garden
+环境互动|在樱花庭院喝茶 drinking tea in the cherry blossom garden
+环境互动|在樱花庭院听音乐 listening to music in the cherry blossom garden
+环境互动|在樱花庭院等人 waiting for someone in the cherry blossom garden
+环境互动|在樱花庭院打电话 talking on the phone in the cherry blossom garden
+环境互动|在车站站台看书 reading a book on the railway platform
+环境互动|在车站站台写生 sketching on the railway platform
+环境互动|在车站站台喝茶 drinking tea on the railway platform
+环境互动|在车站站台听音乐 listening to music on the railway platform
+环境互动|在车站站台等人 waiting for someone on the railway platform
+环境互动|在车站站台打电话 talking on the phone on the railway platform
+环境互动|在录音棚看书 reading a book in the recording studio
+环境互动|在录音棚写生 sketching in the recording studio
+环境互动|在录音棚喝茶 drinking tea in the recording studio
+环境互动|在录音棚听音乐 listening to music in the recording studio
+环境互动|在录音棚等人 waiting for someone in the recording studio
+环境互动|在录音棚打电话 talking on the phone in the recording studio
+环境互动|在美术馆看书 reading a book in the art gallery
+环境互动|在美术馆写生 sketching in the art gallery
+环境互动|在美术馆喝茶 drinking tea in the art gallery
+环境互动|在美术馆听音乐 listening to music in the art gallery
+环境互动|在美术馆等人 waiting for someone in the art gallery
+环境互动|在美术馆打电话 talking on the phone in the art gallery
+环境互动|在竹林看书 reading a book in the bamboo forest
+环境互动|在竹林写生 sketching in the bamboo forest
+环境互动|在竹林喝茶 drinking tea in the bamboo forest
+环境互动|在竹林听音乐 listening to music in the bamboo forest
+环境互动|在竹林等人 waiting for someone in the bamboo forest
+环境互动|在竹林打电话 talking on the phone in the bamboo forest
+环境互动|在书店看书 reading a book in the bookstore
+环境互动|在书店写生 sketching in the bookstore
+环境互动|在书店喝茶 drinking tea in the bookstore
+环境互动|在书店听音乐 listening to music in the bookstore
+环境互动|在书店等人 waiting for someone in the bookstore
+环境互动|在书店打电话 talking on the phone in the bookstore
+环境互动|在舞台上看书 reading a book on stage
+环境互动|在舞台上写生 sketching on stage
+环境互动|在舞台上喝茶 drinking tea on stage
+环境互动|在舞台上听音乐 listening to music on stage
+环境互动|在舞台上等人 waiting for someone on stage
+环境互动|在舞台上打电话 talking on the phone on stage
+环境互动|在温室看书 reading a book in the greenhouse
+环境互动|在温室写生 sketching in the greenhouse
+环境互动|在温室喝茶 drinking tea in the greenhouse
+环境互动|在温室听音乐 listening to music in the greenhouse
+环境互动|在温室等人 waiting for someone in the greenhouse
+环境互动|在温室打电话 talking on the phone in the greenhouse
+环境互动|在公寓看书 reading a book in the apartment
+环境互动|在公寓写生 sketching in the apartment
+环境互动|在公寓喝茶 drinking tea in the apartment
+环境互动|在公寓听音乐 listening to music in the apartment
+环境互动|在公寓等人 waiting for someone in the apartment
+环境互动|在公寓打电话 talking on the phone in the apartment
+环境互动|在火车车厢看书 reading a book inside a train carriage
+环境互动|在火车车厢写生 sketching inside a train carriage
+环境互动|在火车车厢喝茶 drinking tea inside a train carriage
+环境互动|在火车车厢听音乐 listening to music inside a train carriage
+环境互动|在火车车厢等人 waiting for someone inside a train carriage
+环境互动|在火车车厢打电话 talking on the phone inside a train carriage
+环境互动|在机场航站楼看书 reading a book at the airport terminal
+环境互动|在机场航站楼写生 sketching at the airport terminal
+环境互动|在机场航站楼喝茶 drinking tea at the airport terminal
+环境互动|在机场航站楼听音乐 listening to music at the airport terminal
+环境互动|在机场航站楼等人 waiting for someone at the airport terminal
+环境互动|在机场航站楼打电话 talking on the phone at the airport terminal
+环境互动|在开放厨房看书 reading a book in an open kitchen
+环境互动|在开放厨房写生 sketching in an open kitchen
+环境互动|在开放厨房喝茶 drinking tea in an open kitchen
+环境互动|在开放厨房听音乐 listening to music in an open kitchen
+环境互动|在开放厨房等人 waiting for someone in an open kitchen
+环境互动|在开放厨房打电话 talking on the phone in an open kitchen
+环境互动|漫步森林 walking through the forest
+环境互动|穿过森林奔跑 running through the forest
+环境互动|在森林拍照 taking photos in the forest
+环境互动|在森林回眸 looking back in the forest
+环境互动|在森林驻足 pausing in the forest
+环境互动|漫步竹林 walking through the bamboo forest
+环境互动|穿过竹林奔跑 running through the bamboo forest
+环境互动|在竹林拍照 taking photos in the bamboo forest
+环境互动|在竹林回眸 looking back in the bamboo forest
+环境互动|在竹林驻足 pausing in the bamboo forest
+环境互动|漫步枫树林 walking through the maple forest
+环境互动|穿过枫树林奔跑 running through the maple forest
+环境互动|在枫树林拍照 taking photos in the maple forest
+环境互动|在枫树林回眸 looking back in the maple forest
+环境互动|在枫树林驻足 pausing in the maple forest
+环境互动|漫步樱花庭院 walking through the cherry blossom garden
+环境互动|穿过樱花庭院奔跑 running through the cherry blossom garden
+环境互动|在樱花庭院拍照 taking photos in the cherry blossom garden
+环境互动|在樱花庭院回眸 looking back in the cherry blossom garden
+环境互动|在樱花庭院驻足 pausing in the cherry blossom garden
+环境互动|漫步中式园林 walking through the Chinese garden
+环境互动|穿过中式园林奔跑 running through the Chinese garden
+环境互动|在中式园林拍照 taking photos in the Chinese garden
+环境互动|在中式园林回眸 looking back in the Chinese garden
+环境互动|在中式园林驻足 pausing in the Chinese garden
+环境互动|漫步老城区 walking through the old town
+环境互动|穿过老城区奔跑 running through the old town
+环境互动|在老城区拍照 taking photos in the old town
+环境互动|在老城区回眸 looking back in the old town
+环境互动|在老城区驻足 pausing in the old town
+环境互动|漫步书店 walking through the bookstore
+环境互动|穿过书店奔跑 running through the bookstore
+环境互动|在书店拍照 taking photos in the bookstore
+环境互动|在书店回眸 looking back in the bookstore
+环境互动|在书店驻足 pausing in the bookstore
+环境互动|漫步咖啡馆 walking through the cafe
+环境互动|穿过咖啡馆奔跑 running through the cafe
+环境互动|在咖啡馆拍照 taking photos in the cafe
+环境互动|在咖啡馆回眸 looking back in the cafe
+环境互动|在咖啡馆驻足 pausing in the cafe
+环境互动|漫步花店 walking through the flower shop
+环境互动|穿过花店奔跑 running through the flower shop
+环境互动|在花店拍照 taking photos in the flower shop
+环境互动|在花店回眸 looking back in the flower shop
+环境互动|在花店驻足 pausing in the flower shop
+环境互动|漫步博物馆 walking through the museum
+环境互动|穿过博物馆奔跑 running through the museum
+环境互动|在博物馆拍照 taking photos in the museum
+环境互动|在博物馆回眸 looking back in the museum
+环境互动|在博物馆驻足 pausing in the museum
+环境互动|漫步图书馆 walking through the library
+环境互动|穿过图书馆奔跑 running through the library
+环境互动|在图书馆拍照 taking photos in the library
+环境互动|在图书馆回眸 looking back in the library
+环境互动|在图书馆驻足 pausing in the library
+环境互动|漫步游乐园 walking through the amusement park
+环境互动|穿过游乐园奔跑 running through the amusement park
+环境互动|在游乐园拍照 taking photos in the amusement park
+环境互动|在游乐园回眸 looking back in the amusement park
+环境互动|在游乐园驻足 pausing in the amusement park
+环境互动|漫步公园 walking through the park
+环境互动|穿过公园奔跑 running through the park
+环境互动|在公园拍照 taking photos in the park
+环境互动|在公园回眸 looking back in the park
+环境互动|在公园驻足 pausing in the park
+环境互动|漫步夜市 walking through the night market
+环境互动|穿过夜市奔跑 running through the night market
+环境互动|在夜市拍照 taking photos in the night market
+环境互动|在夜市回眸 looking back in the night market
+环境互动|在夜市驻足 pausing in the night market
+环境互动|漫步美术馆 walking through the art gallery
+环境互动|穿过美术馆奔跑 running through the art gallery
+环境互动|在美术馆拍照 taking photos in the art gallery
+环境互动|在美术馆回眸 looking back in the art gallery
+环境互动|在美术馆驻足 pausing in the art gallery
+环境互动|漫步车站站台 walking along the railway platform
+环境互动|穿过车站站台奔跑 running along the railway platform
+环境互动|在车站站台拍照 taking photos on the railway platform
+环境互动|在车站站台回眸 looking back on the railway platform
+环境互动|在车站站台驻足 pausing on the railway platform
+环境互动|漫步古堡大厅 walking through the castle hall
+环境互动|穿过古堡大厅奔跑 running through the castle hall
+环境互动|在古堡大厅拍照 taking photos in the castle hall
+环境互动|在古堡大厅回眸 looking back in the castle hall
+环境互动|在古堡大厅驻足 pausing in the castle hall
+环境互动|漫步商业街 walking through the shopping street
+环境互动|穿过商业街奔跑 running through the shopping street
+环境互动|在商业街拍照 taking photos in the shopping street
+环境互动|在商业街回眸 looking back in the shopping street
+环境互动|在商业街驻足 pausing in the shopping street
+环境互动|漫步画室 walking through the artist's studio
+环境互动|穿过画室奔跑 running through the artist's studio
+环境互动|在画室拍照 taking photos in the artist's studio
+环境互动|在画室回眸 looking back in the artist's studio
+环境互动|在画室驻足 pausing in the artist's studio
+环境互动|漫步花园 walking through the flower garden
+环境互动|穿过花园奔跑 running through the flower garden
+环境互动|在花园拍照 taking photos in the flower garden
+环境互动|在花园回眸 looking back in the flower garden
+环境互动|在花园驻足 pausing in the flower garden
+环境互动|漫步小巷 walking through the alley
+环境互动|穿过小巷奔跑 running through the alley
+环境互动|在小巷拍照 taking photos in the alley
+环境互动|在小巷回眸 looking back in the alley
+环境互动|在小巷驻足 pausing in the alley
+环境互动|漫步走廊 walking through the corridor
+环境互动|穿过走廊奔跑 running through the corridor
+环境互动|在走廊拍照 taking photos in the corridor
+环境互动|在走廊回眸 looking back in the corridor
+环境互动|在走廊驻足 pausing in the corridor
+环境互动|漫步雨林 walking through the rainforest
+环境互动|穿过雨林奔跑 running through the rainforest
+环境互动|在雨林拍照 taking photos in the rainforest
+环境互动|在雨林回眸 looking back in the rainforest
+环境互动|在雨林驻足 pausing in the rainforest
+环境互动|漫步草甸 walking through the meadow
+环境互动|穿过草甸奔跑 running through the meadow
+环境互动|在草甸拍照 taking photos in the meadow
+环境互动|在草甸回眸 looking back in the meadow
+环境互动|在草甸驻足 pausing in the meadow
+环境互动|漫步庭院 walking through the courtyard
+环境互动|穿过庭院奔跑 running through the courtyard
+环境互动|在庭院拍照 taking photos in the courtyard
+环境互动|在庭院回眸 looking back in the courtyard
+环境互动|在庭院驻足 pausing in the courtyard
+环境互动|漫步露天市场 walking through the open-air market
+环境互动|穿过露天市场奔跑 running through the open-air market
+环境互动|在露天市场拍照 taking photos in the open-air market
+环境互动|在露天市场回眸 looking back in the open-air market
+环境互动|在露天市场驻足 pausing in the open-air market
+环境互动|漫步神社 walking through the Shinto shrine
+环境互动|穿过神社奔跑 running through the Shinto shrine
+环境互动|在神社拍照 taking photos in the Shinto shrine
+环境互动|在神社回眸 looking back in the Shinto shrine
+环境互动|在神社驻足 pausing in the Shinto shrine
+运动|慢跑 jogging
+运动|冲刺 sprinting
+运动|跨栏 hurdling
+运动|跳远 long jump
+运动|跳绳 jumping rope
+运动|瑜伽 yoga
+运动|俯卧撑 push-ups
+运动|举重 weightlifting
+运动|游泳 swimming
+运动|潜水 diving underwater
+运动|浮潜 snorkeling
+运动|冲浪 surfing
+运动|帆板 windsurfing
+运动|划船 rowing
+运动|滑雪 skiing
+运动|单板滑雪 snowboarding
+运动|滑冰 ice skating
+运动|滑板 skateboarding
+运动|轮滑 roller skating
+运动|攀岩 rock climbing
+运动|徒步 hiking
+运动|骑马 horseback riding
+运动|射箭 archery
+运动|击剑 fencing
+运动|练剑 sword practice
+运动|打网球 playing tennis
+运动|打乒乓球 playing table tennis
+运动|打羽毛球 playing badminton
+运动|投篮 shooting a basketball
+运动|运球 dribbling a basketball
+运动|守门 goalkeeping
+运动|射门 shooting at goal
+运动|传球 passing the ball
+运动|芭蕾旋转 ballet pirouette
+运动|华尔兹 waltzing
+运动|街舞 street dance
+运动|扇舞 fan dance
+服饰|白色连衣裙 white dress
+服饰|黑色礼服 black evening gown
+服饰|百褶裙 pleated skirt
+服饰|衬衫 shirt
+服饰|白衬衫 white shirt
+服饰|牛仔裤 jeans
+服饰|卫衣 hoodie
+服饰|西装 suit
+服饰|汉服 hanfu
+服饰|和服 kimono
+服饰|旗袍 cheongsam
+服饰|长袍 robe
+服饰|铠甲 armor
+服饰|披风 cape
+服饰|风衣 trench coat
+服饰|运动服 tracksuit
+服饰|长靴 boots
+服饰|运动鞋 sneakers
+服饰|发夹 hairclip
+服饰|耳环 earrings
+服饰|项链 necklace
+服饰|皇冠 crown
+服饰|眼镜 glasses
+服饰|围巾 scarf
+服饰|贝雷帽 beret
+服饰|丝绸 silk
+服饰|蕾丝 lace
+服饰|刺绣 embroidery
+服饰|连衣裙 dress
+服饰|黑裙 black dress
+服饰|蓝裙 blue dress
+服饰|红裙 red dress
+服饰|长裙 long skirt
+服饰|短裙 miniskirt
+服饰|黑手套 black gloves
+服饰|白手套 white gloves
+服饰|手套 gloves
+服饰|发带 headband
+服饰|发饰 hair ornament
+服饰|发绳 hair tie
+服饰|发带蝴蝶结 hair bow
+服饰|缎带 ribbon
+服饰|蝴蝶结 bow
+服饰|领结 bowtie
+服饰|领带 necktie
+服饰|耳坠 dangling earrings
+服饰|颈圈 choker
+服饰|胸针 brooch
+服饰|手镯 bracelet
+服饰|皮带 belt
+服饰|夹克 jacket
+服饰|黑色夹克 black jacket
+服饰|长外套 coat
+服饰|西装外套 blazer
+服饰|毛衣 sweater
+服饰|开衫 cardigan
+服饰|牛仔夹克 denim jacket
+服饰|高领毛衣 turtleneck sweater
+服饰|兜帽 hood
+服饰|棒球帽 baseball cap
+服饰|草帽 straw hat
+服饰|墨镜 sunglasses
+服饰|背包 backpack
+服饰|高跟鞋 high heels
+服饰|凉鞋 sandals
+服饰|针织开衫 knit cardigan
+服饰|麻花毛衣 cable knit sweater
+服饰|针织背心 sweater vest
+服饰|高领衫 turtleneck
+服饰|水手服 sailor uniform
+服饰|制服 uniform
+服饰|女仆装 maid outfit
+服饰|燕尾服 tailcoat
+服饰|礼服 evening gown
+服饰|婚纱 wedding dress
+服饰|浴衣 yukata
+服饰|巫女服 shrine maiden outfit
+服饰|洛丽塔洋装 lolita fashion
+服饰|哥特洋装 gothic dress
+服饰|围裙 apron
+服饰|工装裤 cargo pants
+服饰|背带裤 overalls
+服饰|阔腿裤 wide-leg pants
+服饰|短裤 shorts
+服饰|蓬蓬裙 puff skirt
+服饰|半身裙 skirt
+服饰|吊带裙 sundress
+服饰|针织裙 knit dress
+服饰|衬衫裙 shirt dress
+服饰|碎花裙 floral dress
+服饰|睡衣 pajamas
+服饰|睡裙 nightgown
+服饰|运动夹克 sports jacket
+服饰|棒球夹克 varsity jacket
+服饰|皮夹克 leather jacket
+服饰|雨衣 raincoat
+服饰|斗篷 cloak
+服饰|羽绒服 down jacket
+服饰|大衣 overcoat
+服饰|短袖 short sleeves
+服饰|长袖 long sleeves
+服饰|无袖 sleeveless
+服饰|泡泡袖 puff sleeves
+服饰|宽袖 wide sleeves
+服饰|分离袖 detached sleeves
+服饰|露肩 bare shoulders
+服饰|一字肩 off shoulder
+服饰|荷叶边 frills
+服饰|百褶 pleats
+服饰|立领 standing collar
+服饰|水手领 sailor collar
+服饰|蝴蝶结领 bow collar
+服饰|蕾丝边 lace trim
+服饰|金边 gold trim
+服饰|纽扣 buttons
+服饰|拉链 zipper
+服饰|花纹印花 floral print
+服饰|条纹 stripes
+服饰|格纹 plaid
+服饰|波点 polka dots
+服饰|连裤袜 pantyhose
+服饰|白色连裤袜 white pantyhose
+服饰|长筒袜 thighhighs
+服饰|短袜 ankle socks
+服饰|皮鞋 leather shoes
+服饰|乐福鞋 loafers
+服饰|玛丽珍鞋 Mary Jane shoes
+服饰|短靴 ankle boots
+服装搭配|米白色衬衫 ivory shirt
+服装搭配|深蓝色衬衫 navy blue shirt
+服装搭配|酒红色衬衫 burgundy shirt
+服装搭配|浅粉色衬衫 blush pink shirt
+服装搭配|墨绿色衬衫 dark green shirt
+服装搭配|浅灰色衬衫 light gray shirt
+服装搭配|淡紫色衬衫 lavender shirt
+服装搭配|黑色衬衫 black shirt
+服装搭配|米白色连衣裙 ivory dress
+服装搭配|深蓝色连衣裙 navy blue dress
+服装搭配|酒红色连衣裙 burgundy dress
+服装搭配|浅粉色连衣裙 blush pink dress
+服装搭配|墨绿色连衣裙 dark green dress
+服装搭配|浅灰色连衣裙 light gray dress
+服装搭配|淡紫色连衣裙 lavender dress
+服装搭配|米白色百褶裙 ivory pleated skirt
+服装搭配|深蓝色百褶裙 navy blue pleated skirt
+服装搭配|酒红色百褶裙 burgundy pleated skirt
+服装搭配|浅粉色百褶裙 blush pink pleated skirt
+服装搭配|墨绿色百褶裙 dark green pleated skirt
+服装搭配|浅灰色百褶裙 light gray pleated skirt
+服装搭配|淡紫色百褶裙 lavender pleated skirt
+服装搭配|黑色百褶裙 black pleated skirt
+服装搭配|白色百褶裙 white pleated skirt
+服装搭配|米白色针织开衫 ivory knit cardigan
+服装搭配|深蓝色针织开衫 navy blue knit cardigan
+服装搭配|酒红色针织开衫 burgundy knit cardigan
+服装搭配|浅粉色针织开衫 blush pink knit cardigan
+服装搭配|墨绿色针织开衫 dark green knit cardigan
+服装搭配|浅灰色针织开衫 light gray knit cardigan
+服装搭配|淡紫色针织开衫 lavender knit cardigan
+服装搭配|黑色针织开衫 black knit cardigan
+服装搭配|白色针织开衫 white knit cardigan
+服装搭配|米白色高领毛衣 ivory turtleneck sweater
+服装搭配|深蓝色高领毛衣 navy blue turtleneck sweater
+服装搭配|酒红色高领毛衣 burgundy turtleneck sweater
+服装搭配|浅粉色高领毛衣 blush pink turtleneck sweater
+服装搭配|墨绿色高领毛衣 dark green turtleneck sweater
+服装搭配|浅灰色高领毛衣 light gray turtleneck sweater
+服装搭配|淡紫色高领毛衣 lavender turtleneck sweater
+服装搭配|黑色高领毛衣 black turtleneck sweater
+服装搭配|白色高领毛衣 white turtleneck sweater
+服装搭配|米白色夹克 ivory jacket
+服装搭配|深蓝色夹克 navy blue jacket
+服装搭配|酒红色夹克 burgundy jacket
+服装搭配|浅粉色夹克 blush pink jacket
+服装搭配|墨绿色夹克 dark green jacket
+服装搭配|浅灰色夹克 light gray jacket
+服装搭配|淡紫色夹克 lavender jacket
+服装搭配|白色夹克 white jacket
+服装搭配|米白色长外套 ivory coat
+服装搭配|深蓝色长外套 navy blue coat
+服装搭配|酒红色长外套 burgundy coat
+服装搭配|浅粉色长外套 blush pink coat
+服装搭配|墨绿色长外套 dark green coat
+服装搭配|浅灰色长外套 light gray coat
+服装搭配|淡紫色长外套 lavender coat
+服装搭配|黑色长外套 black coat
+服装搭配|白色长外套 white coat
+服装搭配|米白色西装外套 ivory blazer
+服装搭配|深蓝色西装外套 navy blue blazer
+服装搭配|酒红色西装外套 burgundy blazer
+服装搭配|浅粉色西装外套 blush pink blazer
+服装搭配|墨绿色西装外套 dark green blazer
+服装搭配|浅灰色西装外套 light gray blazer
+服装搭配|淡紫色西装外套 lavender blazer
+服装搭配|黑色西装外套 black blazer
+服装搭配|白色西装外套 white blazer
+服装搭配|米白色围巾 ivory scarf
+服装搭配|深蓝色围巾 navy blue scarf
+服装搭配|酒红色围巾 burgundy scarf
+服装搭配|浅粉色围巾 blush pink scarf
+服装搭配|墨绿色围巾 dark green scarf
+服装搭配|浅灰色围巾 light gray scarf
+服装搭配|淡紫色围巾 lavender scarf
+服装搭配|黑色围巾 black scarf
+服装搭配|白色围巾 white scarf
+服装搭配|米白色手套 ivory gloves
+服装搭配|深蓝色手套 navy blue gloves
+服装搭配|酒红色手套 burgundy gloves
+服装搭配|浅粉色手套 blush pink gloves
+服装搭配|墨绿色手套 dark green gloves
+服装搭配|浅灰色手套 light gray gloves
+服装搭配|淡紫色手套 lavender gloves
+服装搭配|米白色风衣 ivory trench coat
+服装搭配|深蓝色风衣 navy blue trench coat
+服装搭配|酒红色风衣 burgundy trench coat
+服装搭配|浅粉色风衣 blush pink trench coat
+服装搭配|墨绿色风衣 dark green trench coat
+服装搭配|浅灰色风衣 light gray trench coat
+服装搭配|淡紫色风衣 lavender trench coat
+服装搭配|黑色风衣 black trench coat
+服装搭配|白色风衣 white trench coat
+服装搭配|米白色长裙 ivory long skirt
+服装搭配|深蓝色长裙 navy blue long skirt
+服装搭配|酒红色长裙 burgundy long skirt
+服装搭配|浅粉色长裙 blush pink long skirt
+服装搭配|墨绿色长裙 dark green long skirt
+服装搭配|浅灰色长裙 light gray long skirt
+服装搭配|淡紫色长裙 lavender long skirt
+服装搭配|黑色长裙 black long skirt
+服装搭配|白色长裙 white long skirt
+服装搭配|米白色吊带裙 ivory sundress
+服装搭配|深蓝色吊带裙 navy blue sundress
+服装搭配|酒红色吊带裙 burgundy sundress
+服装搭配|浅粉色吊带裙 blush pink sundress
+服装搭配|墨绿色吊带裙 dark green sundress
+服装搭配|浅灰色吊带裙 light gray sundress
+服装搭配|淡紫色吊带裙 lavender sundress
+服装搭配|黑色吊带裙 black sundress
+服装搭配|白色吊带裙 white sundress
+服装搭配|米白色长靴 ivory boots
+服装搭配|深蓝色长靴 navy blue boots
+服装搭配|酒红色长靴 burgundy boots
+服装搭配|浅粉色长靴 blush pink boots
+服装搭配|墨绿色长靴 dark green boots
+服装搭配|浅灰色长靴 light gray boots
+服装搭配|淡紫色长靴 lavender boots
+服装搭配|黑色长靴 black boots
+服装搭配|白色长靴 white boots
+服装搭配|米白色短靴 ivory ankle boots
+服装搭配|深蓝色短靴 navy blue ankle boots
+服装搭配|酒红色短靴 burgundy ankle boots
+服装搭配|浅粉色短靴 blush pink ankle boots
+服装搭配|墨绿色短靴 dark green ankle boots
+服装搭配|浅灰色短靴 light gray ankle boots
+服装搭配|淡紫色短靴 lavender ankle boots
+服装搭配|黑色短靴 black ankle boots
+服装搭配|白色短靴 white ankle boots
+服装搭配|米白色开衫 ivory cardigan
+服装搭配|深蓝色开衫 navy blue cardigan
+服装搭配|酒红色开衫 burgundy cardigan
+服装搭配|浅粉色开衫 blush pink cardigan
+服装搭配|墨绿色开衫 dark green cardigan
+服装搭配|浅灰色开衫 light gray cardigan
+服装搭配|淡紫色开衫 lavender cardigan
+服装搭配|黑色开衫 black cardigan
+服装搭配|白色开衫 white cardigan
+服装搭配|米白色和服 ivory kimono
+服装搭配|深蓝色和服 navy blue kimono
+服装搭配|酒红色和服 burgundy kimono
+服装搭配|浅粉色和服 blush pink kimono
+服装搭配|墨绿色和服 dark green kimono
+服装搭配|浅灰色和服 light gray kimono
+服装搭配|淡紫色和服 lavender kimono
+服装搭配|黑色和服 black kimono
+服装搭配|白色和服 white kimono
+服装搭配|米白色旗袍 ivory cheongsam
+服装搭配|深蓝色旗袍 navy blue cheongsam
+服装搭配|酒红色旗袍 burgundy cheongsam
+服装搭配|浅粉色旗袍 blush pink cheongsam
+服装搭配|墨绿色旗袍 dark green cheongsam
+服装搭配|浅灰色旗袍 light gray cheongsam
+服装搭配|淡紫色旗袍 lavender cheongsam
+服装搭配|黑色旗袍 black cheongsam
+服装搭配|白色旗袍 white cheongsam
+服装搭配|米白色披风 ivory cape
+服装搭配|深蓝色披风 navy blue cape
+服装搭配|酒红色披风 burgundy cape
+服装搭配|浅粉色披风 blush pink cape
+服装搭配|墨绿色披风 dark green cape
+服装搭配|浅灰色披风 light gray cape
+服装搭配|淡紫色披风 lavender cape
+服装搭配|黑色披风 black cape
+服装搭配|白色披风 white cape
+服装搭配|米白色礼服 ivory evening gown
+服装搭配|深蓝色礼服 navy blue evening gown
+服装搭配|酒红色礼服 burgundy evening gown
+服装搭配|浅粉色礼服 blush pink evening gown
+服装搭配|墨绿色礼服 dark green evening gown
+服装搭配|浅灰色礼服 light gray evening gown
+服装搭配|淡紫色礼服 lavender evening gown
+服装搭配|白色礼服 white evening gown
+服装搭配|米白色运动夹克 ivory sports jacket
+服装搭配|深蓝色运动夹克 navy blue sports jacket
+服装搭配|酒红色运动夹克 burgundy sports jacket
+服装搭配|浅粉色运动夹克 blush pink sports jacket
+服装搭配|墨绿色运动夹克 dark green sports jacket
+服装搭配|浅灰色运动夹克 light gray sports jacket
+服装搭配|淡紫色运动夹克 lavender sports jacket
+服装搭配|黑色运动夹克 black sports jacket
+服装搭配|白色运动夹克 white sports jacket
+服装搭配|米白色睡裙 ivory nightgown
+服装搭配|深蓝色睡裙 navy blue nightgown
+服装搭配|酒红色睡裙 burgundy nightgown
+服装搭配|浅粉色睡裙 blush pink nightgown
+服装搭配|墨绿色睡裙 dark green nightgown
+服装搭配|浅灰色睡裙 light gray nightgown
+服装搭配|淡紫色睡裙 lavender nightgown
+服装搭配|黑色睡裙 black nightgown
+服装搭配|白色睡裙 white nightgown
+服装搭配|米白色领带 ivory necktie
+服装搭配|深蓝色领带 navy blue necktie
+服装搭配|酒红色领带 burgundy necktie
+服装搭配|浅粉色领带 blush pink necktie
+服装搭配|墨绿色领带 dark green necktie
+服装搭配|浅灰色领带 light gray necktie
+服装搭配|淡紫色领带 lavender necktie
+服装搭配|黑色领带 black necktie
+服装搭配|白色领带 white necktie
+服装搭配|米白色蝴蝶结 ivory bow
+服装搭配|深蓝色蝴蝶结 navy blue bow
+服装搭配|酒红色蝴蝶结 burgundy bow
+服装搭配|浅粉色蝴蝶结 blush pink bow
+服装搭配|墨绿色蝴蝶结 dark green bow
+服装搭配|浅灰色蝴蝶结 light gray bow
+服装搭配|淡紫色蝴蝶结 lavender bow
+服装搭配|黑色蝴蝶结 black bow
+服装搭配|白色蝴蝶结 white bow
+服装搭配|米白色发饰丝带 ivory hair ribbon
+服装搭配|深蓝色发饰丝带 navy blue hair ribbon
+服装搭配|酒红色发饰丝带 burgundy hair ribbon
+服装搭配|浅粉色发饰丝带 blush pink hair ribbon
+服装搭配|墨绿色发饰丝带 dark green hair ribbon
+服装搭配|浅灰色发饰丝带 light gray hair ribbon
+服装搭配|淡紫色发饰丝带 lavender hair ribbon
+服装搭配|黑色发饰丝带 black hair ribbon
+服装搭配|白色发饰丝带 white hair ribbon
+服装搭配|米白色贝雷帽 ivory beret
+服装搭配|深蓝色贝雷帽 navy blue beret
+服装搭配|酒红色贝雷帽 burgundy beret
+服装搭配|浅粉色贝雷帽 blush pink beret
+服装搭配|墨绿色贝雷帽 dark green beret
+服装搭配|浅灰色贝雷帽 light gray beret
+服装搭配|淡紫色贝雷帽 lavender beret
+服装搭配|黑色贝雷帽 black beret
+服装搭配|白色贝雷帽 white beret
+服装搭配|米白色披肩 ivory shawl
+服装搭配|深蓝色披肩 navy blue shawl
+服装搭配|酒红色披肩 burgundy shawl
+服装搭配|浅粉色披肩 blush pink shawl
+服装搭配|墨绿色披肩 dark green shawl
+服装搭配|浅灰色披肩 light gray shawl
+服装搭配|淡紫色披肩 lavender shawl
+服装搭配|黑色披肩 black shawl
+服装搭配|白色披肩 white shawl
+服装搭配|米白色高跟鞋 ivory high heels
+服装搭配|深蓝色高跟鞋 navy blue high heels
+服装搭配|酒红色高跟鞋 burgundy high heels
+服装搭配|浅粉色高跟鞋 blush pink high heels
+服装搭配|墨绿色高跟鞋 dark green high heels
+服装搭配|浅灰色高跟鞋 light gray high heels
+服装搭配|淡紫色高跟鞋 lavender high heels
+服装搭配|黑色高跟鞋 black high heels
+服装搭配|白色高跟鞋 white high heels
+服装搭配|米白色斜挎包 ivory crossbody bag
+服装搭配|深蓝色斜挎包 navy blue crossbody bag
+服装搭配|酒红色斜挎包 burgundy crossbody bag
+服装搭配|浅粉色斜挎包 blush pink crossbody bag
+服装搭配|墨绿色斜挎包 dark green crossbody bag
+服装搭配|浅灰色斜挎包 light gray crossbody bag
+服装搭配|淡紫色斜挎包 lavender crossbody bag
+服装搭配|黑色斜挎包 black crossbody bag
+服装搭配|白色斜挎包 white crossbody bag
+服装搭配|米白色雨衣 ivory raincoat
+服装搭配|深蓝色雨衣 navy blue raincoat
+服装搭配|酒红色雨衣 burgundy raincoat
+服装搭配|浅粉色雨衣 blush pink raincoat
+服装搭配|墨绿色雨衣 dark green raincoat
+服装搭配|浅灰色雨衣 light gray raincoat
+服装搭配|淡紫色雨衣 lavender raincoat
+服装搭配|黑色雨衣 black raincoat
+服装搭配|白色雨衣 white raincoat
+服装搭配|米白色围裙 ivory apron
+服装搭配|深蓝色围裙 navy blue apron
+服装搭配|酒红色围裙 burgundy apron
+服装搭配|浅粉色围裙 blush pink apron
+服装搭配|墨绿色围裙 dark green apron
+服装搭配|浅灰色围裙 light gray apron
+服装搭配|淡紫色围裙 lavender apron
+服装搭配|黑色围裙 black apron
+服装搭配|白色围裙 white apron
+服装搭配|刺绣衬衫 embroidered shirt
+服装搭配|蕾丝边衬衫 lace-trimmed shirt
+服装搭配|金边衬衫 gold-trimmed shirt
+服装搭配|花纹衬衫 patterned shirt
+服装搭配|丝绸衬衫 silk shirt
+服装搭配|蝴蝶结装饰衬衫 shirt with a bow
+服装搭配|刺绣连衣裙 embroidered dress
+服装搭配|蕾丝边连衣裙 lace-trimmed dress
+服装搭配|金边连衣裙 gold-trimmed dress
+服装搭配|花纹连衣裙 patterned dress
+服装搭配|丝绸连衣裙 silk dress
+服装搭配|蝴蝶结装饰连衣裙 dress with a bow
+服装搭配|刺绣百褶裙 embroidered pleated skirt
+服装搭配|蕾丝边百褶裙 lace-trimmed pleated skirt
+服装搭配|金边百褶裙 gold-trimmed pleated skirt
+服装搭配|花纹百褶裙 patterned pleated skirt
+服装搭配|丝绸百褶裙 silk pleated skirt
+服装搭配|蝴蝶结装饰百褶裙 pleated skirt with a bow
+服装搭配|刺绣披风 embroidered cape
+服装搭配|蕾丝边披风 lace-trimmed cape
+服装搭配|金边披风 gold-trimmed cape
+服装搭配|花纹披风 patterned cape
+服装搭配|丝绸披风 silk cape
+服装搭配|蝴蝶结装饰披风 cape with a bow
+服装搭配|刺绣长裙 embroidered long skirt
+服装搭配|蕾丝边长裙 lace-trimmed long skirt
+服装搭配|金边长裙 gold-trimmed long skirt
+服装搭配|花纹长裙 patterned long skirt
+服装搭配|丝绸长裙 silk long skirt
+服装搭配|蝴蝶结装饰长裙 long skirt with a bow
+服装搭配|刺绣短裙 embroidered miniskirt
+服装搭配|蕾丝边短裙 lace-trimmed miniskirt
+服装搭配|金边短裙 gold-trimmed miniskirt
+服装搭配|花纹短裙 patterned miniskirt
+服装搭配|丝绸短裙 silk miniskirt
+服装搭配|蝴蝶结装饰短裙 miniskirt with a bow
+服装搭配|刺绣长袍 embroidered robe
+服装搭配|蕾丝边长袍 lace-trimmed robe
+服装搭配|金边长袍 gold-trimmed robe
+服装搭配|花纹长袍 patterned robe
+服装搭配|丝绸长袍 silk robe
+服装搭配|蝴蝶结装饰长袍 robe with a bow
+服装搭配|刺绣和服 embroidered kimono
+服装搭配|蕾丝边和服 lace-trimmed kimono
+服装搭配|金边和服 gold-trimmed kimono
+服装搭配|花纹和服 patterned kimono
+服装搭配|丝绸和服 silk kimono
+服装搭配|蝴蝶结装饰和服 kimono with a bow
+服装搭配|刺绣旗袍 embroidered cheongsam
+服装搭配|蕾丝边旗袍 lace-trimmed cheongsam
+服装搭配|金边旗袍 gold-trimmed cheongsam
+服装搭配|花纹旗袍 patterned cheongsam
+服装搭配|丝绸旗袍 silk cheongsam
+服装搭配|蝴蝶结装饰旗袍 cheongsam with a bow
+服装搭配|刺绣礼服 embroidered evening gown
+服装搭配|蕾丝边礼服 lace-trimmed evening gown
+服装搭配|金边礼服 gold-trimmed evening gown
+服装搭配|花纹礼服 patterned evening gown
+服装搭配|丝绸礼服 silk evening gown
+服装搭配|蝴蝶结装饰礼服 evening gown with a bow
+服装搭配|刺绣睡裙 embroidered nightgown
+服装搭配|蕾丝边睡裙 lace-trimmed nightgown
+服装搭配|金边睡裙 gold-trimmed nightgown
+服装搭配|花纹睡裙 patterned nightgown
+服装搭配|丝绸睡裙 silk nightgown
+服装搭配|蝴蝶结装饰睡裙 nightgown with a bow
+服装搭配|刺绣围裙 embroidered apron
+服装搭配|蕾丝边围裙 lace-trimmed apron
+服装搭配|金边围裙 gold-trimmed apron
+服装搭配|花纹围裙 patterned apron
+服装搭配|丝绸围裙 silk apron
+服装搭配|蝴蝶结装饰围裙 apron with a bow
+服装搭配|刺绣手套 embroidered gloves
+服装搭配|蕾丝边手套 lace-trimmed gloves
+服装搭配|金边手套 gold-trimmed gloves
+服装搭配|花纹手套 patterned gloves
+服装搭配|丝绸手套 silk gloves
+服装搭配|蝴蝶结装饰手套 gloves with a bow
+服装搭配|刺绣斗篷 embroidered cloak
+服装搭配|蕾丝边斗篷 lace-trimmed cloak
+服装搭配|金边斗篷 gold-trimmed cloak
+服装搭配|花纹斗篷 patterned cloak
+服装搭配|丝绸斗篷 silk cloak
+服装搭配|蝴蝶结装饰斗篷 cloak with a bow
+服装搭配|刺绣水手服 embroidered sailor uniform
+服装搭配|蕾丝边水手服 lace-trimmed sailor uniform
+服装搭配|金边水手服 gold-trimmed sailor uniform
+服装搭配|花纹水手服 patterned sailor uniform
+服装搭配|丝绸水手服 silk sailor uniform
+服装搭配|蝴蝶结装饰水手服 sailor uniform with a bow
+服装搭配|刺绣披肩 embroidered shawl
+服装搭配|蕾丝边披肩 lace-trimmed shawl
+服装搭配|金边披肩 gold-trimmed shawl
+服装搭配|花纹披肩 patterned shawl
+服装搭配|丝绸披肩 silk shawl
+服装搭配|蝴蝶结装饰披肩 shawl with a bow
+服装搭配|刺绣衬衫裙 embroidered shirt dress
+服装搭配|蕾丝边衬衫裙 lace-trimmed shirt dress
+服装搭配|金边衬衫裙 gold-trimmed shirt dress
+服装搭配|花纹衬衫裙 patterned shirt dress
+服装搭配|丝绸衬衫裙 silk shirt dress
+服装搭配|蝴蝶结装饰衬衫裙 shirt dress with a bow
+服装搭配|刺绣吊带裙 embroidered sundress
+服装搭配|蕾丝边吊带裙 lace-trimmed sundress
+服装搭配|金边吊带裙 gold-trimmed sundress
+服装搭配|花纹吊带裙 patterned sundress
+服装搭配|丝绸吊带裙 silk sundress
+服装搭配|蝴蝶结装饰吊带裙 sundress with a bow
+发型搭配|银色长发 silver long hair
+发型搭配|白色长发 white long hair
+发型搭配|黑色长发 black long hair
+发型搭配|金色长发 blonde long hair
+发型搭配|深蓝色长发 navy blue long hair
+发型搭配|浅粉色长发 light pink long hair
+发型搭配|棕色长发 brown long hair
+发型搭配|薄荷绿长发 mint green long hair
+发型搭配|淡紫色长发 lavender long hair
+发型搭配|红色长发 red long hair
+发型搭配|银色短发 silver short hair
+发型搭配|白色短发 white short hair
+发型搭配|黑色短发 black short hair
+发型搭配|金色短发 blonde short hair
+发型搭配|深蓝色短发 navy blue short hair
+发型搭配|浅粉色短发 light pink short hair
+发型搭配|棕色短发 brown short hair
+发型搭配|薄荷绿短发 mint green short hair
+发型搭配|淡紫色短发 lavender short hair
+发型搭配|红色短发 red short hair
+发型搭配|银色高马尾 silver high ponytail
+发型搭配|白色高马尾 white high ponytail
+发型搭配|黑色高马尾 black high ponytail
+发型搭配|金色高马尾 blonde high ponytail
+发型搭配|深蓝色高马尾 navy blue high ponytail
+发型搭配|浅粉色高马尾 light pink high ponytail
+发型搭配|棕色高马尾 brown high ponytail
+发型搭配|薄荷绿高马尾 mint green high ponytail
+发型搭配|淡紫色高马尾 lavender high ponytail
+发型搭配|红色高马尾 red high ponytail
+发型搭配|银色低马尾 silver low ponytail
+发型搭配|白色低马尾 white low ponytail
+发型搭配|黑色低马尾 black low ponytail
+发型搭配|金色低马尾 blonde low ponytail
+发型搭配|深蓝色低马尾 navy blue low ponytail
+发型搭配|浅粉色低马尾 light pink low ponytail
+发型搭配|棕色低马尾 brown low ponytail
+发型搭配|薄荷绿低马尾 mint green low ponytail
+发型搭配|淡紫色低马尾 lavender low ponytail
+发型搭配|红色低马尾 red low ponytail
+发型搭配|银色双马尾 silver twintails
+发型搭配|白色双马尾 white twintails
+发型搭配|黑色双马尾 black twintails
+发型搭配|金色双马尾 blonde twintails
+发型搭配|深蓝色双马尾 navy blue twintails
+发型搭配|浅粉色双马尾 light pink twintails
+发型搭配|棕色双马尾 brown twintails
+发型搭配|薄荷绿双马尾 mint green twintails
+发型搭配|淡紫色双马尾 lavender twintails
+发型搭配|红色双马尾 red twintails
+发型搭配|银色单辫 silver single braid
+发型搭配|白色单辫 white single braid
+发型搭配|黑色单辫 black single braid
+发型搭配|金色单辫 blonde single braid
+发型搭配|深蓝色单辫 navy blue single braid
+发型搭配|浅粉色单辫 light pink single braid
+发型搭配|棕色单辫 brown single braid
+发型搭配|薄荷绿单辫 mint green single braid
+发型搭配|淡紫色单辫 lavender single braid
+发型搭配|红色单辫 red single braid
+发型搭配|银色低发髻 silver low bun
+发型搭配|白色低发髻 white low bun
+发型搭配|黑色低发髻 black low bun
+发型搭配|金色低发髻 blonde low bun
+发型搭配|深蓝色低发髻 navy blue low bun
+发型搭配|浅粉色低发髻 light pink low bun
+发型搭配|棕色低发髻 brown low bun
+发型搭配|薄荷绿低发髻 mint green low bun
+发型搭配|淡紫色低发髻 lavender low bun
+发型搭配|红色低发髻 red low bun
+发型搭配|银色高发髻 silver high bun
+发型搭配|白色高发髻 white high bun
+发型搭配|黑色高发髻 black high bun
+发型搭配|金色高发髻 blonde high bun
+发型搭配|深蓝色高发髻 navy blue high bun
+发型搭配|浅粉色高发髻 light pink high bun
+发型搭配|棕色高发髻 brown high bun
+发型搭配|薄荷绿高发髻 mint green high bun
+发型搭配|淡紫色高发髻 lavender high bun
+发型搭配|红色高发髻 red high bun
+发型搭配|银色波波头 silver bob cut
+发型搭配|白色波波头 white bob cut
+发型搭配|黑色波波头 black bob cut
+发型搭配|金色波波头 blonde bob cut
+发型搭配|深蓝色波波头 navy blue bob cut
+发型搭配|浅粉色波波头 light pink bob cut
+发型搭配|棕色波波头 brown bob cut
+发型搭配|薄荷绿波波头 mint green bob cut
+发型搭配|淡紫色波波头 lavender bob cut
+发型搭配|红色波波头 red bob cut
+发型搭配|银色双辫 silver twin braids
+发型搭配|白色双辫 white twin braids
+发型搭配|黑色双辫 black twin braids
+发型搭配|金色双辫 blonde twin braids
+发型搭配|深蓝色双辫 navy blue twin braids
+发型搭配|浅粉色双辫 light pink twin braids
+发型搭配|棕色双辫 brown twin braids
+发型搭配|薄荷绿双辫 mint green twin braids
+发型搭配|淡紫色双辫 lavender twin braids
+发型搭配|红色双辫 red twin braids
+发型搭配|银色丸子头 silver hair bun
+发型搭配|白色丸子头 white hair bun
+发型搭配|黑色丸子头 black hair bun
+发型搭配|金色丸子头 blonde hair bun
+发型搭配|深蓝色丸子头 navy blue hair bun
+发型搭配|浅粉色丸子头 light pink hair bun
+发型搭配|棕色丸子头 brown hair bun
+发型搭配|薄荷绿丸子头 mint green hair bun
+发型搭配|淡紫色丸子头 lavender hair bun
+发型搭配|红色丸子头 red hair bun
+发型搭配|银色公主切 silver hime cut
+发型搭配|白色公主切 white hime cut
+发型搭配|黑色公主切 black hime cut
+发型搭配|金色公主切 blonde hime cut
+发型搭配|深蓝色公主切 navy blue hime cut
+发型搭配|浅粉色公主切 light pink hime cut
+发型搭配|棕色公主切 brown hime cut
+发型搭配|薄荷绿公主切 mint green hime cut
+发型搭配|淡紫色公主切 lavender hime cut
+发型搭配|红色公主切 red hime cut
+发型搭配|银色波浪发 silver wavy hair
+发型搭配|白色波浪发 white wavy hair
+发型搭配|黑色波浪发 black wavy hair
+发型搭配|金色波浪发 blonde wavy hair
+发型搭配|深蓝色波浪发 navy blue wavy hair
+发型搭配|浅粉色波浪发 light pink wavy hair
+发型搭配|棕色波浪发 brown wavy hair
+发型搭配|薄荷绿波浪发 mint green wavy hair
+发型搭配|淡紫色波浪发 lavender wavy hair
+发型搭配|红色波浪发 red wavy hair
+发型搭配|银色卷发 silver curly hair
+发型搭配|白色卷发 white curly hair
+发型搭配|黑色卷发 black curly hair
+发型搭配|金色卷发 blonde curly hair
+发型搭配|深蓝色卷发 navy blue curly hair
+发型搭配|浅粉色卷发 light pink curly hair
+发型搭配|棕色卷发 brown curly hair
+发型搭配|薄荷绿卷发 mint green curly hair
+发型搭配|淡紫色卷发 lavender curly hair
+发型搭配|红色卷发 red curly hair
+发型搭配|银色侧马尾 silver side ponytail
+发型搭配|白色侧马尾 white side ponytail
+发型搭配|黑色侧马尾 black side ponytail
+发型搭配|金色侧马尾 blonde side ponytail
+发型搭配|深蓝色侧马尾 navy blue side ponytail
+发型搭配|浅粉色侧马尾 light pink side ponytail
+发型搭配|棕色侧马尾 brown side ponytail
+发型搭配|薄荷绿侧马尾 mint green side ponytail
+发型搭配|淡紫色侧马尾 lavender side ponytail
+发型搭配|红色侧马尾 red side ponytail
+发型搭配|银色及腰长发 silver waist-length hair
+发型搭配|白色及腰长发 white waist-length hair
+发型搭配|黑色及腰长发 black waist-length hair
+发型搭配|金色及腰长发 blonde waist-length hair
+发型搭配|深蓝色及腰长发 navy blue waist-length hair
+发型搭配|浅粉色及腰长发 light pink waist-length hair
+发型搭配|棕色及腰长发 brown waist-length hair
+发型搭配|薄荷绿及腰长发 mint green waist-length hair
+发型搭配|淡紫色及腰长发 lavender waist-length hair
+发型搭配|红色及腰长发 red waist-length hair
+发型搭配|银色狼尾发 silver wolf cut
+发型搭配|白色狼尾发 white wolf cut
+发型搭配|黑色狼尾发 black wolf cut
+发型搭配|金色狼尾发 blonde wolf cut
+发型搭配|深蓝色狼尾发 navy blue wolf cut
+发型搭配|浅粉色狼尾发 light pink wolf cut
+发型搭配|棕色狼尾发 brown wolf cut
+发型搭配|薄荷绿狼尾发 mint green wolf cut
+发型搭配|淡紫色狼尾发 lavender wolf cut
+发型搭配|红色狼尾发 red wolf cut
+发型搭配|银色齐刘海 silver blunt bangs
+发型搭配|白色齐刘海 white blunt bangs
+发型搭配|黑色齐刘海 black blunt bangs
+发型搭配|金色齐刘海 blonde blunt bangs
+发型搭配|深蓝色齐刘海 navy blue blunt bangs
+发型搭配|浅粉色齐刘海 light pink blunt bangs
+发型搭配|棕色齐刘海 brown blunt bangs
+发型搭配|薄荷绿齐刘海 mint green blunt bangs
+发型搭配|淡紫色齐刘海 lavender blunt bangs
+发型搭配|红色齐刘海 red blunt bangs
+配饰|首饰 jewelry
+配饰|头饰 headdress
+配饰|头纱 veil
+配饰|发簪 hairpin
+配饰|发花 hair flower
+配饰|发带丝带 hair ribbon
+配饰|花冠 flower crown
+配饰|王冠 tiara
+配饰|宽檐帽 wide-brimmed hat
+配饰|礼帽 top hat
+配饰|渔夫帽 bucket hat
+配饰|针织帽 beanie
+配饰|巫师帽 witch hat
+配饰|帽子 hat
+配饰|圆框眼镜 round eyewear
+配饰|半框眼镜 semi-rimless glasses
+配饰|单片眼镜 monocle
+配饰|眼罩 eyepatch
+配饰|耳钉 stud earrings
+配饰|耳环圈 hoop earrings
+配饰|吊坠 pendant
+配饰|珍珠项链 pearl necklace
+配饰|戒指 ring
+配饰|脚链 anklet
+配饰|丝巾 silk scarf
+配饰|披肩 shawl
+配饰|袖扣 cufflinks
+配饰|胸花 corsage
+配饰|斜挎包 crossbody bag
+配饰|手提包 handbag
+配饰|单肩包 shoulder bag
+配饰|腰包 belt bag
+配饰|钱包 wallet
+配饰|面具 mask
+配饰|护目镜 goggles
+配饰|护腕 wrist guards
+配饰|护肩 pauldrons
+配饰|护腿 greaves
+场景|城市阳台 city balcony
+场景|城市夜景 city at night
+场景|高楼天台 rooftop
+场景|霓虹街道 neon street
+场景|海滩 beach
+场景|海边悬崖 seaside cliff
+场景|沙漠峡谷 desert canyon
+场景|雪山 snowy mountains
+场景|森林 forest
+场景|湖畔 lakeside
+场景|草原 grassland
+场景|樱花庭院 cherry blossom garden
+场景|竹林 bamboo forest
+场景|古镇 ancient town
+场景|城堡 castle
+场景|教堂 cathedral
+场景|宫殿 palace
+场景|图书馆 library
+场景|咖啡馆 cafe
+场景|窗边 by the window
+场景|卧室 bedroom
+场景|客厅 living room
+场景|地铁站 subway station
+场景|太空站 space station
+场景|浮空岛 floating island
+场景|纯白背景 white background
+场景|黑色背景 black background
+场景|摄影棚 photo studio
+场景|海滨栈道 seaside boardwalk
+场景|海底世界 underwater world
+场景|灯塔 lighthouse
+场景|港口 harbor
+场景|热带海岛 tropical island
+场景|瀑布 waterfall
+场景|松树林 pine forest
+场景|沙丘 sand dunes
+场景|火山口 volcanic crater
+场景|花海 flower field
+场景|河岸 riverbank
+场景|雪中小屋 snowy cabin
+场景|温室 greenhouse
+场景|城市天际线 skyline
+场景|老城区 old town
+场景|商业街 shopping street
+场景|街角 street corner
+场景|公交站 bus stop
+场景|火车车厢 train interior
+场景|校园 school grounds
+场景|音乐厅 concert hall
+场景|美术馆 art gallery
+场景|书房 study room
+场景|开放厨房 open kitchen
+场景|日式庭院 Japanese garden
+场景|中式园林 Chinese garden
+场景|石拱桥 stone arch bridge
+场景|魔法学院 magic academy
+场景|水晶洞穴 crystal cavern
+场景|古代遗迹 ancient ruins
+场景|天空之城 sky city
+场景|云海 sea of clouds
+场景|室内 indoors
+场景|室外 outdoors
+场景|书店 bookstore
+场景|花店 flower shop
+场景|便利店 convenience store
+场景|服装店 clothing boutique
+场景|橱窗 shop window
+场景|水族馆 aquarium
+场景|博物馆 museum
+场景|游乐园 amusement park
+场景|摩天轮 Ferris wheel
+场景|露天市场 open-air market
+场景|夜市 night market
+场景|电影院 cinema
+场景|舞台 stage
+场景|练舞室 dance studio
+场景|画室 artist's studio
+场景|录音棚 recording studio
+场景|办公室 office
+场景|会议室 meeting room
+场景|音乐教室 music room
+场景|教室 classroom
+场景|走廊 corridor
+场景|礼堂 auditorium
+场景|体育馆 gymnasium
+场景|游泳馆 indoor swimming pool
+场景|网球场 tennis court
+场景|足球场 soccer field
+场景|棒球场 baseball field
+场景|篮球场 basketball court
+场景|训练场 training ground
+场景|车站站台 railway platform
+场景|候车室 waiting hall
+场景|机场航站楼 airport terminal
+场景|地下通道 pedestrian underpass
+场景|人行天桥 pedestrian overpass
+场景|十字路口 intersection
+场景|斑马线 pedestrian crossing
+场景|小巷 alley
+场景|河滨步道 riverside promenade
+场景|公园 park
+场景|广场 public square
+场景|喷泉 fountain
+场景|码头 pier
+场景|桥下 underneath a bridge
+场景|摩天大楼 skyscraper
+场景|观景台 observation deck
+场景|停车场 parking lot
+场景|自动扶梯 escalator
+场景|电梯 elevator
+场景|楼梯间 stairwell
+室内|公寓 apartment
+室内|阁楼 attic
+室内|厨房 kitchen
+室内|餐厅 dining room
+室内|玄关 entryway
+室内|壁炉旁 by the fireplace
+室内|窗台 windowsill
+室内|飘窗 bay window
+室内|落地窗 floor-to-ceiling windows
+室内|百叶窗 venetian blinds
+室内|纱帘 sheer curtains
+室内|床边 bedside
+室内|床头板 headboard
+室内|枕头 pillow
+室内|毛毯 blanket
+室内|棉被 quilt
+室内|床单 bedsheet
+室内|床头柜 nightstand
+室内|床头灯 bedside lamp
+室内|化妆台 dressing table
+室内|衣柜 wardrobe
+室内|书桌 writing desk
+室内|书架 bookshelf
+室内|边桌 side table
+室内|台灯 desk lamp
+室内|吊灯 pendant lamp
+室内|落地灯 floor lamp
+室内|沙发 sofa
+室内|扶手椅 armchair
+室内|藤椅 wicker chair
+室内|摇椅 rocking chair
+室内|地毯 rug
+室内|木地板 wooden flooring
+室内|花瓶 vase
+室内|挂画 framed wall art
+室内|绿植 houseplant
+室内|盆栽 potted plant
+室内|镜子 mirror
+室内|全身镜 full-length mirror
+室内|吊扇 ceiling fan
+室内|唱片机 turntable
+室内|榻榻米 tatami floor
+室内|障子门 shoji doors
+室内|屏风 folding screen
+室内|壁炉 fireplace
+室内|阳台栏杆 balcony railing
+室内|阳光房 sunroom
+室内|工作台 workbench
+室内场景|晨光中的咖啡馆 cafe in morning light
+室内场景|午后阳光里的咖啡馆 cafe in afternoon sunlight
+室内场景|暖灯下的咖啡馆 cafe lit by warm lamps
+室内场景|月光照入咖啡馆 cafe illuminated by moonlight
+室内场景|窗影下的咖啡馆 cafe patterned with window shadows
+室内场景|烛光中的咖啡馆 cafe illuminated by candles
+室内场景|晨光中的书店 bookstore in morning light
+室内场景|午后阳光里的书店 bookstore in afternoon sunlight
+室内场景|暖灯下的书店 bookstore lit by warm lamps
+室内场景|月光照入书店 bookstore illuminated by moonlight
+室内场景|窗影下的书店 bookstore patterned with window shadows
+室内场景|烛光中的书店 bookstore illuminated by candles
+室内场景|晨光中的图书馆 library in morning light
+室内场景|午后阳光里的图书馆 library in afternoon sunlight
+室内场景|暖灯下的图书馆 library lit by warm lamps
+室内场景|月光照入图书馆 library illuminated by moonlight
+室内场景|窗影下的图书馆 library patterned with window shadows
+室内场景|烛光中的图书馆 library illuminated by candles
+室内场景|晨光中的书房 study room in morning light
+室内场景|午后阳光里的书房 study room in afternoon sunlight
+室内场景|暖灯下的书房 study room lit by warm lamps
+室内场景|月光照入书房 study room illuminated by moonlight
+室内场景|窗影下的书房 study room patterned with window shadows
+室内场景|烛光中的书房 study room illuminated by candles
+室内场景|晨光中的阁楼 attic in morning light
+室内场景|午后阳光里的阁楼 attic in afternoon sunlight
+室内场景|暖灯下的阁楼 attic lit by warm lamps
+室内场景|月光照入阁楼 attic illuminated by moonlight
+室内场景|窗影下的阁楼 attic patterned with window shadows
+室内场景|烛光中的阁楼 attic illuminated by candles
+室内场景|晨光中的面包店 bakery in morning light
+室内场景|午后阳光里的面包店 bakery in afternoon sunlight
+室内场景|暖灯下的面包店 bakery lit by warm lamps
+室内场景|月光照入面包店 bakery illuminated by moonlight
+室内场景|窗影下的面包店 bakery patterned with window shadows
+室内场景|烛光中的面包店 bakery illuminated by candles
+室内场景|晨光中的花店 flower shop in morning light
+室内场景|午后阳光里的花店 flower shop in afternoon sunlight
+室内场景|暖灯下的花店 flower shop lit by warm lamps
+室内场景|月光照入花店 flower shop illuminated by moonlight
+室内场景|窗影下的花店 flower shop patterned with window shadows
+室内场景|烛光中的花店 flower shop illuminated by candles
+室内场景|晨光中的服装店 clothing boutique in morning light
+室内场景|午后阳光里的服装店 clothing boutique in afternoon sunlight
+室内场景|暖灯下的服装店 clothing boutique lit by warm lamps
+室内场景|月光照入服装店 clothing boutique illuminated by moonlight
+室内场景|窗影下的服装店 clothing boutique patterned with window shadows
+室内场景|烛光中的服装店 clothing boutique illuminated by candles
+室内场景|晨光中的餐厅 dining room in morning light
+室内场景|午后阳光里的餐厅 dining room in afternoon sunlight
+室内场景|暖灯下的餐厅 dining room lit by warm lamps
+室内场景|月光照入餐厅 dining room illuminated by moonlight
+室内场景|窗影下的餐厅 dining room patterned with window shadows
+室内场景|烛光中的餐厅 dining room illuminated by candles
+室内场景|晨光中的厨房 kitchen in morning light
+室内场景|午后阳光里的厨房 kitchen in afternoon sunlight
+室内场景|暖灯下的厨房 kitchen lit by warm lamps
+室内场景|月光照入厨房 kitchen illuminated by moonlight
+室内场景|窗影下的厨房 kitchen patterned with window shadows
+室内场景|烛光中的厨房 kitchen illuminated by candles
+室内场景|晨光中的开放厨房 open kitchen in morning light
+室内场景|午后阳光里的开放厨房 open kitchen in afternoon sunlight
+室内场景|暖灯下的开放厨房 open kitchen lit by warm lamps
+室内场景|月光照入开放厨房 open kitchen illuminated by moonlight
+室内场景|窗影下的开放厨房 open kitchen patterned with window shadows
+室内场景|烛光中的开放厨房 open kitchen illuminated by candles
+室内场景|晨光中的客厅 living room in morning light
+室内场景|午后阳光里的客厅 living room in afternoon sunlight
+室内场景|暖灯下的客厅 living room lit by warm lamps
+室内场景|月光照入客厅 living room illuminated by moonlight
+室内场景|窗影下的客厅 living room patterned with window shadows
+室内场景|烛光中的客厅 living room illuminated by candles
+室内场景|晨光中的卧室 bedroom in morning light
+室内场景|午后阳光里的卧室 bedroom in afternoon sunlight
+室内场景|暖灯下的卧室 bedroom lit by warm lamps
+室内场景|月光照入卧室 bedroom illuminated by moonlight
+室内场景|窗影下的卧室 bedroom patterned with window shadows
+室内场景|烛光中的卧室 bedroom illuminated by candles
+室内场景|晨光中的公寓 apartment in morning light
+室内场景|午后阳光里的公寓 apartment in afternoon sunlight
+室内场景|暖灯下的公寓 apartment lit by warm lamps
+室内场景|月光照入公寓 apartment illuminated by moonlight
+室内场景|窗影下的公寓 apartment patterned with window shadows
+室内场景|烛光中的公寓 apartment illuminated by candles
+室内场景|晨光中的阳光房 sunroom in morning light
+室内场景|午后阳光里的阳光房 sunroom in afternoon sunlight
+室内场景|暖灯下的阳光房 sunroom lit by warm lamps
+室内场景|月光照入阳光房 sunroom illuminated by moonlight
+室内场景|窗影下的阳光房 sunroom patterned with window shadows
+室内场景|烛光中的阳光房 sunroom illuminated by candles
+室内场景|晨光中的教室 classroom in morning light
+室内场景|午后阳光里的教室 classroom in afternoon sunlight
+室内场景|暖灯下的教室 classroom lit by warm lamps
+室内场景|月光照入教室 classroom illuminated by moonlight
+室内场景|窗影下的教室 classroom patterned with window shadows
+室内场景|烛光中的教室 classroom illuminated by candles
+室内场景|晨光中的音乐教室 music room in morning light
+室内场景|午后阳光里的音乐教室 music room in afternoon sunlight
+室内场景|暖灯下的音乐教室 music room lit by warm lamps
+室内场景|月光照入音乐教室 music room illuminated by moonlight
+室内场景|窗影下的音乐教室 music room patterned with window shadows
+室内场景|烛光中的音乐教室 music room illuminated by candles
+室内场景|晨光中的办公室 office in morning light
+室内场景|午后阳光里的办公室 office in afternoon sunlight
+室内场景|暖灯下的办公室 office lit by warm lamps
+室内场景|月光照入办公室 office illuminated by moonlight
+室内场景|窗影下的办公室 office patterned with window shadows
+室内场景|烛光中的办公室 office illuminated by candles
+室内场景|晨光中的会议室 meeting room in morning light
+室内场景|午后阳光里的会议室 meeting room in afternoon sunlight
+室内场景|暖灯下的会议室 meeting room lit by warm lamps
+室内场景|月光照入会议室 meeting room illuminated by moonlight
+室内场景|窗影下的会议室 meeting room patterned with window shadows
+室内场景|烛光中的会议室 meeting room illuminated by candles
+室内场景|晨光中的画室 artist's studio in morning light
+室内场景|午后阳光里的画室 artist's studio in afternoon sunlight
+室内场景|暖灯下的画室 artist's studio lit by warm lamps
+室内场景|月光照入画室 artist's studio illuminated by moonlight
+室内场景|窗影下的画室 artist's studio patterned with window shadows
+室内场景|烛光中的画室 artist's studio illuminated by candles
+室内场景|晨光中的练舞室 dance studio in morning light
+室内场景|午后阳光里的练舞室 dance studio in afternoon sunlight
+室内场景|暖灯下的练舞室 dance studio lit by warm lamps
+室内场景|月光照入练舞室 dance studio illuminated by moonlight
+室内场景|窗影下的练舞室 dance studio patterned with window shadows
+室内场景|烛光中的练舞室 dance studio illuminated by candles
+室内场景|晨光中的美术馆 art gallery in morning light
+室内场景|午后阳光里的美术馆 art gallery in afternoon sunlight
+室内场景|暖灯下的美术馆 art gallery lit by warm lamps
+室内场景|月光照入美术馆 art gallery illuminated by moonlight
+室内场景|窗影下的美术馆 art gallery patterned with window shadows
+室内场景|烛光中的美术馆 art gallery illuminated by candles
+室内场景|晨光中的博物馆 museum in morning light
+室内场景|午后阳光里的博物馆 museum in afternoon sunlight
+室内场景|暖灯下的博物馆 museum lit by warm lamps
+室内场景|月光照入博物馆 museum illuminated by moonlight
+室内场景|窗影下的博物馆 museum patterned with window shadows
+室内场景|烛光中的博物馆 museum illuminated by candles
+室内场景|晨光中的音乐厅 concert hall in morning light
+室内场景|午后阳光里的音乐厅 concert hall in afternoon sunlight
+室内场景|暖灯下的音乐厅 concert hall lit by warm lamps
+室内场景|月光照入音乐厅 concert hall illuminated by moonlight
+室内场景|窗影下的音乐厅 concert hall patterned with window shadows
+室内场景|烛光中的音乐厅 concert hall illuminated by candles
+室内场景|晨光中的古堡大厅 castle hall in morning light
+室内场景|午后阳光里的古堡大厅 castle hall in afternoon sunlight
+室内场景|暖灯下的古堡大厅 castle hall lit by warm lamps
+室内场景|月光照入古堡大厅 castle hall illuminated by moonlight
+室内场景|窗影下的古堡大厅 castle hall patterned with window shadows
+室内场景|烛光中的古堡大厅 castle hall illuminated by candles
+室内场景|晨光中的教堂 cathedral in morning light
+室内场景|午后阳光里的教堂 cathedral in afternoon sunlight
+室内场景|暖灯下的教堂 cathedral lit by warm lamps
+室内场景|月光照入教堂 cathedral illuminated by moonlight
+室内场景|窗影下的教堂 cathedral patterned with window shadows
+室内场景|烛光中的教堂 cathedral illuminated by candles
+室内场景|晨光中的宫殿 palace in morning light
+室内场景|午后阳光里的宫殿 palace in afternoon sunlight
+室内场景|暖灯下的宫殿 palace lit by warm lamps
+室内场景|月光照入宫殿 palace illuminated by moonlight
+室内场景|窗影下的宫殿 palace patterned with window shadows
+室内场景|烛光中的宫殿 palace illuminated by candles
+室内场景|晨光中的实验室 laboratory in morning light
+室内场景|午后阳光里的实验室 laboratory in afternoon sunlight
+室内场景|暖灯下的实验室 laboratory lit by warm lamps
+室内场景|月光照入实验室 laboratory illuminated by moonlight
+室内场景|窗影下的实验室 laboratory patterned with window shadows
+室内场景|烛光中的实验室 laboratory illuminated by candles
+室内场景|晨光中的走廊 corridor in morning light
+室内场景|午后阳光里的走廊 corridor in afternoon sunlight
+室内场景|暖灯下的走廊 corridor lit by warm lamps
+室内场景|月光照入走廊 corridor illuminated by moonlight
+室内场景|窗影下的走廊 corridor patterned with window shadows
+室内场景|烛光中的走廊 corridor illuminated by candles
+室内场景|晨光中的工作台 workbench in morning light
+室内场景|午后阳光里的工作台 workbench in afternoon sunlight
+室内场景|暖灯下的工作台 workbench lit by warm lamps
+室内场景|月光照入工作台 workbench illuminated by moonlight
+室内场景|窗影下的工作台 workbench patterned with window shadows
+室内场景|烛光中的工作台 workbench illuminated by candles
+室内场景|晨光中的飘窗 bay window in morning light
+室内场景|午后阳光里的飘窗 bay window in afternoon sunlight
+室内场景|暖灯下的飘窗 bay window lit by warm lamps
+室内场景|月光照入飘窗 bay window illuminated by moonlight
+室内场景|窗影下的飘窗 bay window patterned with window shadows
+室内场景|烛光中的飘窗 bay window illuminated by candles
+室内场景|晨光中的书桌 writing desk in morning light
+室内场景|午后阳光里的书桌 writing desk in afternoon sunlight
+室内场景|暖灯下的书桌 writing desk lit by warm lamps
+室内场景|月光照入书桌 writing desk illuminated by moonlight
+室内场景|窗影下的书桌 writing desk patterned with window shadows
+室内场景|烛光中的书桌 writing desk illuminated by candles
+室内场景|晨光中的舞台 stage in morning light
+室内场景|午后阳光里的舞台 stage in afternoon sunlight
+室内场景|暖灯下的舞台 stage lit by warm lamps
+室内场景|月光照入舞台 stage illuminated by moonlight
+室内场景|窗影下的舞台 stage patterned with window shadows
+室内场景|烛光中的舞台 stage illuminated by candles
+室内场景|晨光中的玄关 entryway in morning light
+室内场景|午后阳光里的玄关 entryway in afternoon sunlight
+室内场景|暖灯下的玄关 entryway lit by warm lamps
+室内场景|月光照入玄关 entryway illuminated by moonlight
+室内场景|窗影下的玄关 entryway patterned with window shadows
+室内场景|烛光中的玄关 entryway illuminated by candles
+户外场景|黎明的海滩 beach at dawn
+户外场景|夕照下的海滩 beach in golden sunset light
+户外场景|月下海滩 beach under moonlight
+户外场景|薄雾中的海滩 beach veiled in mist
+户外场景|星空下的海滩 beach under a starry sky
+户外场景|逆光中的海滩 backlit beach
+户外场景|黎明的海边悬崖 seaside cliff at dawn
+户外场景|夕照下的海边悬崖 seaside cliff in golden sunset light
+户外场景|月下海边悬崖 seaside cliff under moonlight
+户外场景|薄雾中的海边悬崖 seaside cliff veiled in mist
+户外场景|星空下的海边悬崖 seaside cliff under a starry sky
+户外场景|逆光中的海边悬崖 backlit seaside cliff
+户外场景|黎明的港口 harbor at dawn
+户外场景|夕照下的港口 harbor in golden sunset light
+户外场景|月下港口 harbor under moonlight
+户外场景|薄雾中的港口 harbor veiled in mist
+户外场景|星空下的港口 harbor under a starry sky
+户外场景|逆光中的港口 backlit harbor
+户外场景|黎明的灯塔 lighthouse at dawn
+户外场景|夕照下的灯塔 lighthouse in golden sunset light
+户外场景|月下灯塔 lighthouse under moonlight
+户外场景|薄雾中的灯塔 lighthouse veiled in mist
+户外场景|星空下的灯塔 lighthouse under a starry sky
+户外场景|逆光中的灯塔 backlit lighthouse
+户外场景|黎明的码头 pier at dawn
+户外场景|夕照下的码头 pier in golden sunset light
+户外场景|月下码头 pier under moonlight
+户外场景|薄雾中的码头 pier veiled in mist
+户外场景|星空下的码头 pier under a starry sky
+户外场景|逆光中的码头 backlit pier
+户外场景|黎明的湖畔 lakeside at dawn
+户外场景|夕照下的湖畔 lakeside in golden sunset light
+户外场景|月下湖畔 lakeside under moonlight
+户外场景|薄雾中的湖畔 lakeside veiled in mist
+户外场景|星空下的湖畔 lakeside under a starry sky
+户外场景|逆光中的湖畔 backlit lakeside
+户外场景|黎明的河岸 riverbank at dawn
+户外场景|夕照下的河岸 riverbank in golden sunset light
+户外场景|月下河岸 riverbank under moonlight
+户外场景|薄雾中的河岸 riverbank veiled in mist
+户外场景|星空下的河岸 riverbank under a starry sky
+户外场景|逆光中的河岸 backlit riverbank
+户外场景|黎明的山谷 valley at dawn
+户外场景|夕照下的山谷 valley in golden sunset light
+户外场景|月下山谷 valley under moonlight
+户外场景|薄雾中的山谷 valley veiled in mist
+户外场景|星空下的山谷 valley under a starry sky
+户外场景|逆光中的山谷 backlit valley
+户外场景|黎明的森林 forest at dawn
+户外场景|夕照下的森林 forest in golden sunset light
+户外场景|月下森林 forest under moonlight
+户外场景|薄雾中的森林 forest veiled in mist
+户外场景|星空下的森林 forest under a starry sky
+户外场景|逆光中的森林 backlit forest
+户外场景|黎明的竹林 bamboo forest at dawn
+户外场景|夕照下的竹林 bamboo forest in golden sunset light
+户外场景|月下竹林 bamboo forest under moonlight
+户外场景|薄雾中的竹林 bamboo forest veiled in mist
+户外场景|星空下的竹林 bamboo forest under a starry sky
+户外场景|逆光中的竹林 backlit bamboo forest
+户外场景|黎明的瀑布 waterfall at dawn
+户外场景|夕照下的瀑布 waterfall in golden sunset light
+户外场景|月下瀑布 waterfall under moonlight
+户外场景|薄雾中的瀑布 waterfall veiled in mist
+户外场景|星空下的瀑布 waterfall under a starry sky
+户外场景|逆光中的瀑布 backlit waterfall
+户外场景|黎明的草甸 meadow at dawn
+户外场景|夕照下的草甸 meadow in golden sunset light
+户外场景|月下草甸 meadow under moonlight
+户外场景|薄雾中的草甸 meadow veiled in mist
+户外场景|星空下的草甸 meadow under a starry sky
+户外场景|逆光中的草甸 backlit meadow
+户外场景|黎明的雪山 snowy mountains at dawn
+户外场景|夕照下的雪山 snowy mountains in golden sunset light
+户外场景|月下雪山 snowy mountains under moonlight
+户外场景|薄雾中的雪山 snowy mountains veiled in mist
+户外场景|星空下的雪山 snowy mountains under a starry sky
+户外场景|逆光中的雪山 backlit snowy mountains
+户外场景|黎明的山间小径 mountain trail at dawn
+户外场景|夕照下的山间小径 mountain trail in golden sunset light
+户外场景|月下山间小径 mountain trail under moonlight
+户外场景|薄雾中的山间小径 mountain trail veiled in mist
+户外场景|星空下的山间小径 mountain trail under a starry sky
+户外场景|逆光中的山间小径 backlit mountain trail
+户外场景|黎明的风车 windmill at dawn
+户外场景|夕照下的风车 windmill in golden sunset light
+户外场景|月下风车 windmill under moonlight
+户外场景|薄雾中的风车 windmill veiled in mist
+户外场景|星空下的风车 windmill under a starry sky
+户外场景|逆光中的风车 backlit windmill
+户外场景|黎明的溪流 stream at dawn
+户外场景|夕照下的溪流 stream in golden sunset light
+户外场景|月下溪流 stream under moonlight
+户外场景|薄雾中的溪流 stream veiled in mist
+户外场景|星空下的溪流 stream under a starry sky
+户外场景|逆光中的溪流 backlit stream
+户外场景|黎明的湖面 lake surface at dawn
+户外场景|夕照下的湖面 lake surface in golden sunset light
+户外场景|月下湖面 lake surface under moonlight
+户外场景|薄雾中的湖面 lake surface veiled in mist
+户外场景|星空下的湖面 lake surface under a starry sky
+户外场景|逆光中的湖面 backlit lake surface
+户外场景|黎明的花海 flower field at dawn
+户外场景|夕照下的花海 flower field in golden sunset light
+户外场景|月下花海 flower field under moonlight
+户外场景|薄雾中的花海 flower field veiled in mist
+户外场景|星空下的花海 flower field under a starry sky
+户外场景|逆光中的花海 backlit flower field
+户外场景|黎明的牧场 pasture at dawn
+户外场景|夕照下的牧场 pasture in golden sunset light
+户外场景|月下牧场 pasture under moonlight
+户外场景|薄雾中的牧场 pasture veiled in mist
+户外场景|星空下的牧场 pasture under a starry sky
+户外场景|逆光中的牧场 backlit pasture
+户外场景|黎明的田野 open fields at dawn
+户外场景|夕照下的田野 open fields in golden sunset light
+户外场景|月下田野 open fields under moonlight
+户外场景|薄雾中的田野 open fields veiled in mist
+户外场景|星空下的田野 open fields under a starry sky
+户外场景|逆光中的田野 backlit open fields
+户外场景|黎明的麦田 wheat field at dawn
+户外场景|夕照下的麦田 wheat field in golden sunset light
+户外场景|月下麦田 wheat field under moonlight
+户外场景|薄雾中的麦田 wheat field veiled in mist
+户外场景|星空下的麦田 wheat field under a starry sky
+户外场景|逆光中的麦田 backlit wheat field
+户外场景|黎明的芦苇荡 reed beds at dawn
+户外场景|夕照下的芦苇荡 reed beds in golden sunset light
+户外场景|月下芦苇荡 reed beds under moonlight
+户外场景|薄雾中的芦苇荡 reed beds veiled in mist
+户外场景|星空下的芦苇荡 reed beds under a starry sky
+户外场景|逆光中的芦苇荡 backlit reed beds
+户外场景|黎明的枫树林 maple forest at dawn
+户外场景|夕照下的枫树林 maple forest in golden sunset light
+户外场景|月下枫树林 maple forest under moonlight
+户外场景|薄雾中的枫树林 maple forest veiled in mist
+户外场景|星空下的枫树林 maple forest under a starry sky
+户外场景|逆光中的枫树林 backlit maple forest
+户外场景|黎明的桦树林 birch grove at dawn
+户外场景|夕照下的桦树林 birch grove in golden sunset light
+户外场景|月下桦树林 birch grove under moonlight
+户外场景|薄雾中的桦树林 birch grove veiled in mist
+户外场景|星空下的桦树林 birch grove under a starry sky
+户外场景|逆光中的桦树林 backlit birch grove
+户外场景|黎明的茶园 tea plantation at dawn
+户外场景|夕照下的茶园 tea plantation in golden sunset light
+户外场景|月下茶园 tea plantation under moonlight
+户外场景|薄雾中的茶园 tea plantation veiled in mist
+户外场景|星空下的茶园 tea plantation under a starry sky
+户外场景|逆光中的茶园 backlit tea plantation
+户外场景|黎明的梯田 terraced fields at dawn
+户外场景|夕照下的梯田 terraced fields in golden sunset light
+户外场景|月下梯田 terraced fields under moonlight
+户外场景|薄雾中的梯田 terraced fields veiled in mist
+户外场景|星空下的梯田 terraced fields under a starry sky
+户外场景|逆光中的梯田 backlit terraced fields
+户外场景|黎明的荷塘 lotus pond at dawn
+户外场景|夕照下的荷塘 lotus pond in golden sunset light
+户外场景|月下荷塘 lotus pond under moonlight
+户外场景|薄雾中的荷塘 lotus pond veiled in mist
+户外场景|星空下的荷塘 lotus pond under a starry sky
+户外场景|逆光中的荷塘 backlit lotus pond
+户外场景|黎明的池塘 pond at dawn
+户外场景|夕照下的池塘 pond in golden sunset light
+户外场景|月下池塘 pond under moonlight
+户外场景|薄雾中的池塘 pond veiled in mist
+户外场景|星空下的池塘 pond under a starry sky
+户外场景|逆光中的池塘 backlit pond
+户外场景|黎明的樱花庭院 cherry blossom garden at dawn
+户外场景|夕照下的樱花庭院 cherry blossom garden in golden sunset light
+户外场景|月下樱花庭院 cherry blossom garden under moonlight
+户外场景|薄雾中的樱花庭院 cherry blossom garden veiled in mist
+户外场景|星空下的樱花庭院 cherry blossom garden under a starry sky
+户外场景|逆光中的樱花庭院 backlit cherry blossom garden
+户外场景|黎明的日式庭院 Japanese garden at dawn
+户外场景|夕照下的日式庭院 Japanese garden in golden sunset light
+户外场景|月下日式庭院 Japanese garden under moonlight
+户外场景|薄雾中的日式庭院 Japanese garden veiled in mist
+户外场景|星空下的日式庭院 Japanese garden under a starry sky
+户外场景|逆光中的日式庭院 backlit Japanese garden
+户外场景|黎明的中式园林 Chinese garden at dawn
+户外场景|夕照下的中式园林 Chinese garden in golden sunset light
+户外场景|月下中式园林 Chinese garden under moonlight
+户外场景|薄雾中的中式园林 Chinese garden veiled in mist
+户外场景|星空下的中式园林 Chinese garden under a starry sky
+户外场景|逆光中的中式园林 backlit Chinese garden
+户外场景|黎明的石拱桥 stone arch bridge at dawn
+户外场景|夕照下的石拱桥 stone arch bridge in golden sunset light
+户外场景|月下石拱桥 stone arch bridge under moonlight
+户外场景|薄雾中的石拱桥 stone arch bridge veiled in mist
+户外场景|星空下的石拱桥 stone arch bridge under a starry sky
+户外场景|逆光中的石拱桥 backlit stone arch bridge
+户外场景|黎明的古镇 ancient town at dawn
+户外场景|夕照下的古镇 ancient town in golden sunset light
+户外场景|月下古镇 ancient town under moonlight
+户外场景|薄雾中的古镇 ancient town veiled in mist
+户外场景|星空下的古镇 ancient town under a starry sky
+户外场景|逆光中的古镇 backlit ancient town
+户外场景|黎明的古城门 ancient city gate at dawn
+户外场景|夕照下的古城门 ancient city gate in golden sunset light
+户外场景|月下古城门 ancient city gate under moonlight
+户外场景|薄雾中的古城门 ancient city gate veiled in mist
+户外场景|星空下的古城门 ancient city gate under a starry sky
+户外场景|逆光中的古城门 backlit ancient city gate
+户外场景|黎明的水乡古镇 canal town at dawn
+户外场景|夕照下的水乡古镇 canal town in golden sunset light
+户外场景|月下水乡古镇 canal town under moonlight
+户外场景|薄雾中的水乡古镇 canal town veiled in mist
+户外场景|星空下的水乡古镇 canal town under a starry sky
+户外场景|逆光中的水乡古镇 backlit canal town
+户外场景|黎明的城堡 castle at dawn
+户外场景|夕照下的城堡 castle in golden sunset light
+户外场景|月下城堡 castle under moonlight
+户外场景|薄雾中的城堡 castle veiled in mist
+户外场景|星空下的城堡 castle under a starry sky
+户外场景|逆光中的城堡 backlit castle
+户外场景|黎明的雪中小屋 snowy cabin at dawn
+户外场景|夕照下的雪中小屋 snowy cabin in golden sunset light
+户外场景|月下雪中小屋 snowy cabin under moonlight
+户外场景|薄雾中的雪中小屋 snowy cabin veiled in mist
+户外场景|星空下的雪中小屋 snowy cabin under a starry sky
+户外场景|逆光中的雪中小屋 backlit snowy cabin
+户外场景|黎明的山脊 mountain ridge at dawn
+户外场景|夕照下的山脊 mountain ridge in golden sunset light
+户外场景|月下山脊 mountain ridge under moonlight
+户外场景|薄雾中的山脊 mountain ridge veiled in mist
+户外场景|星空下的山脊 mountain ridge under a starry sky
+户外场景|逆光中的山脊 backlit mountain ridge
+户外场景|黎明的沙丘 sand dunes at dawn
+户外场景|夕照下的沙丘 sand dunes in golden sunset light
+户外场景|月下沙丘 sand dunes under moonlight
+户外场景|薄雾中的沙丘 sand dunes veiled in mist
+户外场景|星空下的沙丘 sand dunes under a starry sky
+户外场景|逆光中的沙丘 backlit sand dunes
+户外场景|黎明的沙漠峡谷 desert canyon at dawn
+户外场景|夕照下的沙漠峡谷 desert canyon in golden sunset light
+户外场景|月下沙漠峡谷 desert canyon under moonlight
+户外场景|薄雾中的沙漠峡谷 desert canyon veiled in mist
+户外场景|星空下的沙漠峡谷 desert canyon under a starry sky
+户外场景|逆光中的沙漠峡谷 backlit desert canyon
+户外场景|黎明的绿洲 oasis at dawn
+户外场景|夕照下的绿洲 oasis in golden sunset light
+户外场景|月下绿洲 oasis under moonlight
+户外场景|薄雾中的绿洲 oasis veiled in mist
+户外场景|星空下的绿洲 oasis under a starry sky
+户外场景|逆光中的绿洲 backlit oasis
+户外场景|黎明的冰川 glacier at dawn
+户外场景|夕照下的冰川 glacier in golden sunset light
+户外场景|月下冰川 glacier under moonlight
+户外场景|薄雾中的冰川 glacier veiled in mist
+户外场景|星空下的冰川 glacier under a starry sky
+户外场景|逆光中的冰川 backlit glacier
+户外场景|黎明的冰湖 frozen lake at dawn
+户外场景|夕照下的冰湖 frozen lake in golden sunset light
+户外场景|月下冰湖 frozen lake under moonlight
+户外场景|薄雾中的冰湖 frozen lake veiled in mist
+户外场景|星空下的冰湖 frozen lake under a starry sky
+户外场景|逆光中的冰湖 backlit frozen lake
+户外场景|黎明的海湾 bay at dawn
+户外场景|夕照下的海湾 bay in golden sunset light
+户外场景|月下海湾 bay under moonlight
+户外场景|薄雾中的海湾 bay veiled in mist
+户外场景|星空下的海湾 bay under a starry sky
+户外场景|逆光中的海湾 backlit bay
+户外场景|黎明的海岸公路 coastal highway at dawn
+户外场景|夕照下的海岸公路 coastal highway in golden sunset light
+户外场景|月下海岸公路 coastal highway under moonlight
+户外场景|薄雾中的海岸公路 coastal highway veiled in mist
+户外场景|星空下的海岸公路 coastal highway under a starry sky
+户外场景|逆光中的海岸公路 backlit coastal highway
+户外场景|雨中的街角 street corner in the rain
+户外场景|黄昏的街角 street corner at dusk
+户外场景|夜色中的街角 street corner at night
+户外场景|飘雪的街角 street corner during snowfall
+户外场景|霓虹映照的街角 street corner lit by neon signs
+户外场景|雨中的公交站 bus stop in the rain
+户外场景|黄昏的公交站 bus stop at dusk
+户外场景|夜色中的公交站 bus stop at night
+户外场景|飘雪的公交站 bus stop during snowfall
+户外场景|霓虹映照的公交站 bus stop lit by neon signs
+户外场景|雨中的车站站台 railway platform in the rain
+户外场景|黄昏的车站站台 railway platform at dusk
+户外场景|夜色中的车站站台 railway platform at night
+户外场景|飘雪的车站站台 railway platform during snowfall
+户外场景|霓虹映照的车站站台 railway platform lit by neon signs
+户外场景|雨中的十字路口 intersection in the rain
+户外场景|黄昏的十字路口 intersection at dusk
+户外场景|夜色中的十字路口 intersection at night
+户外场景|飘雪的十字路口 intersection during snowfall
+户外场景|霓虹映照的十字路口 intersection lit by neon signs
+户外场景|雨中的斑马线 pedestrian crossing in the rain
+户外场景|黄昏的斑马线 pedestrian crossing at dusk
+户外场景|夜色中的斑马线 pedestrian crossing at night
+户外场景|飘雪的斑马线 pedestrian crossing during snowfall
+户外场景|霓虹映照的斑马线 pedestrian crossing lit by neon signs
+户外场景|雨中的小巷 alley in the rain
+户外场景|黄昏的小巷 alley at dusk
+户外场景|夜色中的小巷 alley at night
+户外场景|飘雪的小巷 alley during snowfall
+户外场景|霓虹映照的小巷 alley lit by neon signs
+户外场景|雨中的人行天桥 pedestrian overpass in the rain
+户外场景|黄昏的人行天桥 pedestrian overpass at dusk
+户外场景|夜色中的人行天桥 pedestrian overpass at night
+户外场景|飘雪的人行天桥 pedestrian overpass during snowfall
+户外场景|霓虹映照的人行天桥 pedestrian overpass lit by neon signs
+户外场景|雨中的公园 park in the rain
+户外场景|黄昏的公园 park at dusk
+户外场景|夜色中的公园 park at night
+户外场景|飘雪的公园 park during snowfall
+户外场景|霓虹映照的公园 park lit by neon signs
+户外场景|雨中的广场 public square in the rain
+户外场景|黄昏的广场 public square at dusk
+户外场景|夜色中的广场 public square at night
+户外场景|飘雪的广场 public square during snowfall
+户外场景|霓虹映照的广场 public square lit by neon signs
+户外场景|雨中的商业街 shopping street in the rain
+户外场景|黄昏的商业街 shopping street at dusk
+户外场景|夜色中的商业街 shopping street at night
+户外场景|飘雪的商业街 shopping street during snowfall
+户外场景|霓虹映照的商业街 shopping street lit by neon signs
+户外场景|雨中的老城区 old town in the rain
+户外场景|黄昏的老城区 old town at dusk
+户外场景|夜色中的老城区 old town at night
+户外场景|飘雪的老城区 old town during snowfall
+户外场景|霓虹映照的老城区 old town lit by neon signs
+户外场景|雨中的城市阳台 city balcony in the rain
+户外场景|黄昏的城市阳台 city balcony at dusk
+户外场景|夜色中的城市阳台 city balcony at night
+户外场景|飘雪的城市阳台 city balcony during snowfall
+户外场景|霓虹映照的城市阳台 city balcony lit by neon signs
+户外场景|雨中的高楼天台 rooftop in the rain
+户外场景|黄昏的高楼天台 rooftop at dusk
+户外场景|夜色中的高楼天台 rooftop at night
+户外场景|飘雪的高楼天台 rooftop during snowfall
+户外场景|霓虹映照的高楼天台 rooftop lit by neon signs
+户外场景|雨中的游乐园 amusement park in the rain
+户外场景|黄昏的游乐园 amusement park at dusk
+户外场景|夜色中的游乐园 amusement park at night
+户外场景|飘雪的游乐园 amusement park during snowfall
+户外场景|霓虹映照的游乐园 amusement park lit by neon signs
+户外场景|雨中的摩天轮 Ferris wheel in the rain
+户外场景|黄昏的摩天轮 Ferris wheel at dusk
+户外场景|夜色中的摩天轮 Ferris wheel at night
+户外场景|飘雪的摩天轮 Ferris wheel during snowfall
+户外场景|霓虹映照的摩天轮 Ferris wheel lit by neon signs
+户外场景|雨中的河滨步道 riverside promenade in the rain
+户外场景|黄昏的河滨步道 riverside promenade at dusk
+户外场景|夜色中的河滨步道 riverside promenade at night
+户外场景|飘雪的河滨步道 riverside promenade during snowfall
+户外场景|霓虹映照的河滨步道 riverside promenade lit by neon signs
+户外场景|雨中的橱窗 shop window in the rain
+户外场景|黄昏的橱窗 shop window at dusk
+户外场景|夜色中的橱窗 shop window at night
+户外场景|飘雪的橱窗 shop window during snowfall
+户外场景|霓虹映照的橱窗 shop window lit by neon signs
+户外场景|雨中的霓虹街道 neon street in the rain
+户外场景|黄昏的霓虹街道 neon street at dusk
+户外场景|夜色中的霓虹街道 neon street at night
+户外场景|飘雪的霓虹街道 neon street during snowfall
+户外场景|霓虹映照的霓虹街道 neon street lit by neon signs
+户外场景|雨中的钟楼 clock tower in the rain
+户外场景|黄昏的钟楼 clock tower at dusk
+户外场景|夜色中的钟楼 clock tower at night
+户外场景|飘雪的钟楼 clock tower during snowfall
+户外场景|霓虹映照的钟楼 clock tower lit by neon signs
+户外场景|雨中的停车场 parking lot in the rain
+户外场景|黄昏的停车场 parking lot at dusk
+户外场景|夜色中的停车场 parking lot at night
+户外场景|飘雪的停车场 parking lot during snowfall
+户外场景|霓虹映照的停车场 parking lot lit by neon signs
+户外场景|雨中的铁轨 railway tracks in the rain
+户外场景|黄昏的铁轨 railway tracks at dusk
+户外场景|夜色中的铁轨 railway tracks at night
+户外场景|飘雪的铁轨 railway tracks during snowfall
+户外场景|霓虹映照的铁轨 railway tracks lit by neon signs
+户外场景|雨中的便利店 convenience store in the rain
+户外场景|黄昏的便利店 convenience store at dusk
+户外场景|夜色中的便利店 convenience store at night
+户外场景|飘雪的便利店 convenience store during snowfall
+户外场景|霓虹映照的便利店 convenience store lit by neon signs
+户外场景|雨中的喷泉 fountain in the rain
+户外场景|黄昏的喷泉 fountain at dusk
+户外场景|夜色中的喷泉 fountain at night
+户外场景|飘雪的喷泉 fountain during snowfall
+户外场景|霓虹映照的喷泉 fountain lit by neon signs
+户外场景|雨中的露天市场 open-air market in the rain
+户外场景|黄昏的露天市场 open-air market at dusk
+户外场景|夜色中的露天市场 open-air market at night
+户外场景|飘雪的露天市场 open-air market during snowfall
+户外场景|霓虹映照的露天市场 open-air market lit by neon signs
+户外场景|雨中的城市天际线 skyline in the rain
+户外场景|黄昏的城市天际线 skyline at dusk
+户外场景|夜色中的城市天际线 skyline at night
+户外场景|飘雪的城市天际线 skyline during snowfall
+户外场景|霓虹映照的城市天际线 skyline lit by neon signs
+自然|山谷 valley
+自然|山脊 mountain ridge
+自然|山顶 summit
+自然|山间小径 mountain trail
+自然|山坡 hillside
+自然|峡谷 canyon
+自然|断崖 precipice
+自然|洞穴 cave
+自然|岩洞 grotto
+自然|冰川 glacier
+自然|雪原 snowfield
+自然|冰湖 frozen lake
+自然|冰洞 ice cave
+自然|雪松林 cedar forest
+自然|桦树林 birch grove
+自然|枫树林 maple forest
+自然|雨林 rainforest
+自然|林间空地 forest clearing
+自然|林荫小道 tree-lined path
+自然|草甸 meadow
+自然|苔藓岩石 mossy rocks
+自然|溪流 stream
+自然|河谷 river valley
+自然|湖面 lake surface
+自然|沼泽 marsh
+自然|芦苇荡 reed beds
+自然|池塘 pond
+自然|荷塘 lotus pond
+自然|山间瀑布 mountain waterfall
+自然|石滩 pebble beach
+自然|潮汐池 tide pool
+自然|礁石 coastal rocks
+自然|珊瑚礁 coral reef
+自然|海浪 ocean waves
+自然|海平线 sea horizon
+自然|海湾 bay
+自然|海岸公路 coastal highway
+自然|无人岛 deserted island
+自然|热带雨林瀑布 jungle waterfall
+自然|田野 open fields
+自然|稻田 rice paddies
+自然|麦田 wheat field
+自然|梯田 terraced fields
+自然|茶园 tea plantation
+自然|葡萄园 vineyard
+自然|果园 orchard
+自然|薰衣草田 lavender field
+自然|牧场 pasture
+自然|绿洲 oasis
+自然|盐湖 salt lake
+自然|戈壁 rocky desert
+自然|火山 volcano
+自然|熔岩河 lava river
+自然|荒野 wilderness
+建筑|庭院 courtyard
+建筑|回廊 cloister
+建筑|拱廊 arcade
+建筑|石柱 stone columns
+建筑|大理石台阶 marble steps
+建筑|石雕栏杆 carved stone balustrade
+建筑|雕花木门 carved wooden door
+建筑|穹顶 dome
+建筑|彩绘玻璃 stained glass
+建筑|尖拱 pointed arch
+建筑|钟楼 clock tower
+建筑|哥特建筑 Gothic architecture
+建筑|巴洛克建筑 Baroque architecture
+建筑|古罗马遗址 Roman ruins
+建筑|希腊神庙 Greek temple
+建筑|中世纪街巷 medieval street
+建筑|古堡大厅 castle hall
+建筑|王座厅 throne room
+建筑|石塔 stone tower
+建筑|风车 windmill
+建筑|石板路 flagstone path
+建筑|神社 Shinto shrine
+建筑|鸟居 torii gate
+建筑|日式长廊 engawa veranda
+建筑|石灯笼 stone lantern
+建筑|温泉旅馆 onsen inn
+建筑|寺院 Buddhist temple
+建筑|宝塔 pagoda
+建筑|月洞门 moon gate
+建筑|亭子 garden pavilion
+建筑|雕梁画栋 painted beams
+建筑|飞檐 upturned eaves
+建筑|青瓦 gray roof tiles
+建筑|红墙 red walls
+建筑|古城门 ancient city gate
+建筑|长城 Great Wall
+建筑|水乡古镇 canal town
+建筑|吊脚楼 stilt house
+建筑|四合院 courtyard house
+建筑|竹篱笆 bamboo fence
+幻想|魔法森林 enchanted forest
+幻想|精灵村落 elven village
+幻想|秘境 hidden realm
+幻想|魔法塔 wizard tower
+幻想|浮空城堡 floating castle
+幻想|炼金工坊 alchemy workshop
+幻想|地下城 dungeon
+幻想|迷宫 labyrinth
+幻想|祭坛 altar
+幻想|魔法阵 magic circle
+幻想|传送门 portal
+幻想|符文 runes
+幻想|漂浮水晶 floating crystals
+幻想|水晶宫 crystal palace
+幻想|龙巢 dragon nest
+幻想|巨大树根 giant tree roots
+幻想|世界树 world tree
+幻想|发光蘑菇 glowing mushrooms
+幻想|天空神殿 celestial temple
+幻想|月下废墟 moonlit ruins
+幻想|星辰之门 star gate
+幻想|水下宫殿 underwater palace
+幻想|幽灵船 ghost ship
+幻想|飞行船 airship
+幻想|古代战场 ancient battlefield
+幻想|飘浮碎石 levitating debris
+幻想|魔法书 spellbook
+幻想|发光符号 luminous glyphs
+幻想|星尘 stardust
+幻想|魔法粒子 magical particles
+幻想|光环 halo
+幻想|精灵光团 will-o'-the-wisps
+幻想|水晶球 crystal ball
+科幻|未来都市 futuristic city
+科幻|轨道空间站 orbital station
+科幻|宇宙飞船 spaceship
+科幻|驾驶舱 cockpit
+科幻|舰桥 starship bridge
+科幻|机械机库 robot hangar
+科幻|太空电梯 space elevator
+科幻|火星基地 Mars base
+科幻|月球表面 lunar surface
+科幻|外星荒原 alien wasteland
+科幻|行星环 planetary rings
+科幻|双月 twin moons
+科幻|星云 nebula
+科幻|彗星 comet
+科幻|流星 meteor
+科幻|流星雨 meteor shower
+科幻|黑洞 black hole
+科幻|陨石带 asteroid belt
+科幻|全息投影 hologram
+科幻|霓虹招牌 neon sign
+科幻|电路纹路 circuit patterns
+科幻|数据流 data stream
+科幻|电子屏 digital screen
+科幻|机器人 robot
+科幻|无人机 drone
+科幻|赛博义肢 cybernetic limbs
+科幻|机械臂 robotic arm
+科幻|动力装甲 powered armor
+科幻|太空服 spacesuit
+科幻|机械翼 mechanical wings
+科幻|蒸汽机械 steam machinery
+科幻|齿轮 gears
+科幻|实验室 laboratory
+科幻|冷冻舱 cryogenic pod
+花木|花园 flower garden
+花木|樱花 cherry blossoms
+花木|梅花 plum blossoms
+花木|桃花 peach blossoms
+花木|杏花 apricot blossoms
+花木|梨花 pear blossoms
+花木|海棠 crabapple blossoms
+花木|紫藤 wisteria
+花木|绣球花 hydrangea
+花木|百合 lily
+花木|铃兰 lily of the valley
+花木|郁金香 tulip
+花木|向日葵田 sunflower field
+花木|白玫瑰 white roses
+花木|红玫瑰 red roses
+花木|牡丹 peony
+花木|茉莉 jasmine
+花木|雏菊 daisy
+花木|蒲公英 dandelion
+花木|薰衣草 lavender
+花木|鸢尾 iris
+花木|睡莲 water lily
+花木|荷花 lotus flower
+花木|菊花 chrysanthemum
+花木|兰花 orchid
+花木|山茶花 camellia
+花木|彼岸花 red spider lily
+花木|风信子 hyacinth
+花木|满天星 baby's breath
+花木|康乃馨 carnation
+花木|花束 bouquet
+花木|花瓣 petals
+花木|花苞 flower buds
+花木|藤蔓 vines
+花木|常春藤 ivy
+花木|竹叶 bamboo leaves
+花木|枫叶 maple leaves
+花木|银杏叶 ginkgo leaves
+花木|蕨类 ferns
+花木|苔藓 moss
+花木|松树 pine tree
+花木|柳树 willow tree
+花木|橡树 oak tree
+花木|棕榈树 palm tree
+花木|芦苇 reeds
+花木|仙人掌 cactus
+花木|多肉植物 succulents
+花木|三叶草 clover
+花木|露珠 dewdrops
+植物细节|带露珠的樱花 cherry blossoms covered in dew
+植物细节|盛开的樱花 cherry blossoms in full bloom
+植物细节|逆光樱花 backlit cherry blossoms
+植物细节|雨中的樱花 cherry blossoms in the rain
+植物细节|樱花微距 macro photograph of cherry blossoms
+植物细节|前景虚化的樱花 blurred cherry blossoms in the foreground
+植物细节|带露珠的桃花 peach blossoms covered in dew
+植物细节|盛开的桃花 peach blossoms in full bloom
+植物细节|逆光桃花 backlit peach blossoms
+植物细节|雨中的桃花 peach blossoms in the rain
+植物细节|桃花微距 macro photograph of peach blossoms
+植物细节|前景虚化的桃花 blurred peach blossoms in the foreground
+植物细节|带露珠的梅花 plum blossoms covered in dew
+植物细节|盛开的梅花 plum blossoms in full bloom
+植物细节|逆光梅花 backlit plum blossoms
+植物细节|雨中的梅花 plum blossoms in the rain
+植物细节|梅花微距 macro photograph of plum blossoms
+植物细节|前景虚化的梅花 blurred plum blossoms in the foreground
+植物细节|带露珠的白玫瑰 white roses covered in dew
+植物细节|盛开的白玫瑰 white roses in full bloom
+植物细节|逆光白玫瑰 backlit white roses
+植物细节|雨中的白玫瑰 white roses in the rain
+植物细节|白玫瑰微距 macro photograph of white roses
+植物细节|前景虚化的白玫瑰 blurred white roses in the foreground
+植物细节|带露珠的红玫瑰 red roses covered in dew
+植物细节|盛开的红玫瑰 red roses in full bloom
+植物细节|逆光红玫瑰 backlit red roses
+植物细节|雨中的红玫瑰 red roses in the rain
+植物细节|红玫瑰微距 macro photograph of red roses
+植物细节|前景虚化的红玫瑰 blurred red roses in the foreground
+植物细节|带露珠的紫藤 wisteria covered in dew
+植物细节|盛开的紫藤 wisteria in full bloom
+植物细节|逆光紫藤 backlit wisteria
+植物细节|雨中的紫藤 wisteria in the rain
+植物细节|紫藤微距 macro photograph of wisteria
+植物细节|前景虚化的紫藤 blurred wisteria in the foreground
+植物细节|带露珠的铃兰 lily of the valley covered in dew
+植物细节|盛开的铃兰 lily of the valley in full bloom
+植物细节|逆光铃兰 backlit lily of the valley
+植物细节|雨中的铃兰 lily of the valley in the rain
+植物细节|铃兰微距 macro photograph of lily of the valley
+植物细节|前景虚化的铃兰 blurred lily of the valley in the foreground
+植物细节|带露珠的郁金香 tulip covered in dew
+植物细节|盛开的郁金香 tulip in full bloom
+植物细节|逆光郁金香 backlit tulip
+植物细节|雨中的郁金香 tulip in the rain
+植物细节|郁金香微距 macro photograph of tulip
+植物细节|前景虚化的郁金香 blurred tulip in the foreground
+植物细节|带露珠的牡丹 peony covered in dew
+植物细节|盛开的牡丹 peony in full bloom
+植物细节|逆光牡丹 backlit peony
+植物细节|雨中的牡丹 peony in the rain
+植物细节|牡丹微距 macro photograph of peony
+植物细节|前景虚化的牡丹 blurred peony in the foreground
+植物细节|带露珠的荷花 lotus flower covered in dew
+植物细节|盛开的荷花 lotus flower in full bloom
+植物细节|逆光荷花 backlit lotus flower
+植物细节|雨中的荷花 lotus flower in the rain
+植物细节|荷花微距 macro photograph of lotus flower
+植物细节|前景虚化的荷花 blurred lotus flower in the foreground
+植物细节|带露珠的百合 lily covered in dew
+植物细节|盛开的百合 lily in full bloom
+植物细节|逆光百合 backlit lily
+植物细节|雨中的百合 lily in the rain
+植物细节|百合微距 macro photograph of lily
+植物细节|前景虚化的百合 blurred lily in the foreground
+植物细节|带露珠的雏菊 daisy covered in dew
+植物细节|盛开的雏菊 daisy in full bloom
+植物细节|逆光雏菊 backlit daisy
+植物细节|雨中的雏菊 daisy in the rain
+植物细节|雏菊微距 macro photograph of daisy
+植物细节|前景虚化的雏菊 blurred daisy in the foreground
+植物细节|带露珠的薰衣草 lavender covered in dew
+植物细节|盛开的薰衣草 lavender in full bloom
+植物细节|逆光薰衣草 backlit lavender
+植物细节|雨中的薰衣草 lavender in the rain
+植物细节|薰衣草微距 macro photograph of lavender
+植物细节|前景虚化的薰衣草 blurred lavender in the foreground
+植物细节|带露珠的睡莲 water lily covered in dew
+植物细节|盛开的睡莲 water lily in full bloom
+植物细节|逆光睡莲 backlit water lily
+植物细节|雨中的睡莲 water lily in the rain
+植物细节|睡莲微距 macro photograph of water lily
+植物细节|前景虚化的睡莲 blurred water lily in the foreground
+植物细节|带露珠的鸢尾 iris covered in dew
+植物细节|盛开的鸢尾 iris in full bloom
+植物细节|逆光鸢尾 backlit iris
+植物细节|雨中的鸢尾 iris in the rain
+植物细节|鸢尾微距 macro photograph of iris
+植物细节|前景虚化的鸢尾 blurred iris in the foreground
+植物细节|带露珠的兰花 orchid covered in dew
+植物细节|盛开的兰花 orchid in full bloom
+植物细节|逆光兰花 backlit orchid
+植物细节|雨中的兰花 orchid in the rain
+植物细节|兰花微距 macro photograph of orchid
+植物细节|前景虚化的兰花 blurred orchid in the foreground
+植物细节|带露珠的山茶花 camellia covered in dew
+植物细节|盛开的山茶花 camellia in full bloom
+植物细节|逆光山茶花 backlit camellia
+植物细节|雨中的山茶花 camellia in the rain
+植物细节|山茶花微距 macro photograph of camellia
+植物细节|前景虚化的山茶花 blurred camellia in the foreground
+植物细节|带露珠的绣球花 hydrangea covered in dew
+植物细节|盛开的绣球花 hydrangea in full bloom
+植物细节|逆光绣球花 backlit hydrangea
+植物细节|雨中的绣球花 hydrangea in the rain
+植物细节|绣球花微距 macro photograph of hydrangea
+植物细节|前景虚化的绣球花 blurred hydrangea in the foreground
+动物|猫 cat
+动物|小猫 kitten
+动物|黑猫 black cat
+动物|橘猫 ginger cat
+动物|狸花猫 tabby cat
+动物|布偶猫 ragdoll cat
+动物|小狗 puppy
+动物|柴犬 Shiba Inu
+动物|柯基 corgi
+动物|哈士奇 husky
+动物|兔子 rabbit
+动物|白兔 white rabbit
+动物|松鼠 squirrel
+动物|刺猬 hedgehog
+动物|仓鼠 hamster
+动物|小鹿 fawn
+动物|梅花鹿 sika deer
+动物|驯鹿 reindeer
+动物|狼 wolf
+动物|雪狼 white wolf
+动物|北极狐 arctic fox
+动物|熊猫 giant panda
+动物|小熊猫 red panda
+动物|棕熊 brown bear
+动物|雪豹 snow leopard
+动物|老虎 tiger
+动物|狮子 lion
+动物|马 horse
+动物|绵羊 sheep
+动物|山羊 goat
+动物|奶牛 dairy cow
+动物|蝴蝶 butterfly
+动物|萤火虫 fireflies
+动物|蜻蜓 dragonfly
+动物|蜜蜂 bee
+动物|麻雀 sparrow
+动物|燕子 swallow
+动物|海鸥 seagull
+动物|白鸽 white dove
+动物|乌鸦 crow
+动物|猫头鹰 owl
+动物|鹰 eagle
+动物|仙鹤 crane
+动物|天鹅 swan
+动物|鸭子 duck
+动物|孔雀 peacock
+动物|企鹅 penguin
+动物|金鱼 goldfish
+动物|锦鲤 koi fish
+动物|热带鱼 tropical fish
+动物|水母 jellyfish
+动物|海豚 dolphin
+动物|鲸鱼 whale
+动物|海龟 sea turtle
+动物|章鱼 octopus
+动物|海星 starfish
+动物|独角兽 unicorn
+动物|凤凰 phoenix
+动物|东方龙 eastern dragon
+动物|西方龙 western dragon
+动物动作|熟睡的小猫 sleeping kitten
+动物动作|趴着的小猫 kitten lying down
+动物动作|奔跑的小猫 running kitten
+动物动作|抬头的小猫 kitten looking up
+动物动作|回头的小猫 kitten looking back
+动物动作|看镜头的小猫 kitten looking at viewer
+动物动作|怀抱小猫 cradling a kitten
+动物动作|轻抚小猫 gently petting a kitten
+动物动作|熟睡的白猫 sleeping white cat
+动物动作|趴着的白猫 white cat lying down
+动物动作|奔跑的白猫 running white cat
+动物动作|抬头的白猫 white cat looking up
+动物动作|回头的白猫 white cat looking back
+动物动作|看镜头的白猫 white cat looking at viewer
+动物动作|怀抱白猫 cradling a white cat
+动物动作|轻抚白猫 gently petting a white cat
+动物动作|熟睡的黑猫 sleeping black cat
+动物动作|趴着的黑猫 black cat lying down
+动物动作|奔跑的黑猫 running black cat
+动物动作|抬头的黑猫 black cat looking up
+动物动作|回头的黑猫 black cat looking back
+动物动作|看镜头的黑猫 black cat looking at viewer
+动物动作|怀抱黑猫 cradling a black cat
+动物动作|轻抚黑猫 gently petting a black cat
+动物动作|熟睡的橘猫 sleeping ginger cat
+动物动作|趴着的橘猫 ginger cat lying down
+动物动作|奔跑的橘猫 running ginger cat
+动物动作|抬头的橘猫 ginger cat looking up
+动物动作|回头的橘猫 ginger cat looking back
+动物动作|看镜头的橘猫 ginger cat looking at viewer
+动物动作|怀抱橘猫 cradling a ginger cat
+动物动作|轻抚橘猫 gently petting a ginger cat
+动物动作|熟睡的布偶猫 sleeping ragdoll cat
+动物动作|趴着的布偶猫 ragdoll cat lying down
+动物动作|奔跑的布偶猫 running ragdoll cat
+动物动作|抬头的布偶猫 ragdoll cat looking up
+动物动作|回头的布偶猫 ragdoll cat looking back
+动物动作|看镜头的布偶猫 ragdoll cat looking at viewer
+动物动作|怀抱布偶猫 cradling a ragdoll cat
+动物动作|轻抚布偶猫 gently petting a ragdoll cat
+动物动作|熟睡的小狗 sleeping puppy
+动物动作|趴着的小狗 puppy lying down
+动物动作|奔跑的小狗 running puppy
+动物动作|抬头的小狗 puppy looking up
+动物动作|回头的小狗 puppy looking back
+动物动作|看镜头的小狗 puppy looking at viewer
+动物动作|怀抱小狗 cradling a puppy
+动物动作|轻抚小狗 gently petting a puppy
+动物动作|熟睡的柴犬 sleeping Shiba Inu
+动物动作|趴着的柴犬 Shiba Inu lying down
+动物动作|奔跑的柴犬 running Shiba Inu
+动物动作|抬头的柴犬 Shiba Inu looking up
+动物动作|回头的柴犬 Shiba Inu looking back
+动物动作|看镜头的柴犬 Shiba Inu looking at viewer
+动物动作|怀抱柴犬 cradling a Shiba Inu
+动物动作|轻抚柴犬 gently petting a Shiba Inu
+动物动作|熟睡的柯基 sleeping corgi
+动物动作|趴着的柯基 corgi lying down
+动物动作|奔跑的柯基 running corgi
+动物动作|抬头的柯基 corgi looking up
+动物动作|回头的柯基 corgi looking back
+动物动作|看镜头的柯基 corgi looking at viewer
+动物动作|怀抱柯基 cradling a corgi
+动物动作|轻抚柯基 gently petting a corgi
+动物动作|熟睡的白兔 sleeping white rabbit
+动物动作|趴着的白兔 white rabbit lying down
+动物动作|奔跑的白兔 running white rabbit
+动物动作|抬头的白兔 white rabbit looking up
+动物动作|回头的白兔 white rabbit looking back
+动物动作|看镜头的白兔 white rabbit looking at viewer
+动物动作|怀抱白兔 cradling a white rabbit
+动物动作|轻抚白兔 gently petting a white rabbit
+动物动作|熟睡的兔子 sleeping rabbit
+动物动作|趴着的兔子 rabbit lying down
+动物动作|奔跑的兔子 running rabbit
+动物动作|抬头的兔子 rabbit looking up
+动物动作|回头的兔子 rabbit looking back
+动物动作|看镜头的兔子 rabbit looking at viewer
+动物动作|怀抱兔子 cradling a rabbit
+动物动作|轻抚兔子 gently petting a rabbit
+动物动作|熟睡的狐狸 sleeping fox
+动物动作|趴着的狐狸 fox lying down
+动物动作|奔跑的狐狸 running fox
+动物动作|抬头的狐狸 fox looking up
+动物动作|回头的狐狸 fox looking back
+动物动作|看镜头的狐狸 fox looking at viewer
+动物动作|怀抱狐狸 cradling a fox
+动物动作|轻抚狐狸 gently petting a fox
+动物动作|熟睡的松鼠 sleeping squirrel
+动物动作|趴着的松鼠 squirrel lying down
+动物动作|奔跑的松鼠 running squirrel
+动物动作|抬头的松鼠 squirrel looking up
+动物动作|回头的松鼠 squirrel looking back
+动物动作|看镜头的松鼠 squirrel looking at viewer
+动物动作|怀抱松鼠 cradling a squirrel
+动物动作|轻抚松鼠 gently petting a squirrel
+动物动作|熟睡的小熊猫 sleeping red panda
+动物动作|趴着的小熊猫 red panda lying down
+动物动作|奔跑的小熊猫 running red panda
+动物动作|抬头的小熊猫 red panda looking up
+动物动作|回头的小熊猫 red panda looking back
+动物动作|看镜头的小熊猫 red panda looking at viewer
+动物动作|怀抱小熊猫 cradling a red panda
+动物动作|轻抚小熊猫 gently petting a red panda
+其他主体|白猫 white cat
+其他主体|金毛犬 golden retriever
+其他主体|飞鸟 birds in flight
+其他主体|狐狸 fox
+其他主体|白马 white horse
+其他主体|玫瑰 roses
+其他主体|向日葵 sunflowers
+其他主体|跑车 sports car
+其他主体|帆船 sailboat
+其他主体|木屋 cabin
+其他主体|现代建筑 modern architecture
+其他主体|室内设计 interior design
+其他主体|商品摄影 product photography
+其他主体|美食摄影 food photography
+其他主体|香水瓶 perfume bottle
+其他主体|咖啡杯 coffee cup
+烘焙|面包店 bakery
+烘焙|玻璃展示柜 glass pastry display case
+烘焙|牛角包 croissant
+烘焙|草莓奶油挞 strawberry cream tart
+烘焙|蓝莓挞 blueberry tart
+烘焙|蛋挞 egg tart
+烘焙|水果挞 fruit tart
+烘焙|柠檬挞 lemon tart
+烘焙|泡芙 cream puff
+烘焙|巧克力慕斯 chocolate mousse
+烘焙|杏仁饼 almond cookies
+烘焙|法棍 baguette
+烘焙|可颂三明治 croissant sandwich
+烘焙|奶油卷 cream roll
+烘焙|肉桂卷 cinnamon roll
+烘焙|黑森林蛋糕 Black Forest cake
+烘焙|千层酥 mille-feuille
+烘焙|芝士蛋糕 cheesecake
+烘焙|马卡龙 macarons
+烘焙|甜甜圈 doughnuts
+烘焙|曲奇 butter cookies
+烘焙|贝果 bagel
+烘焙|吐司 sliced toast
+烘焙|布丁 pudding
+烘焙|苹果派 apple pie
+烘焙|松饼 pancakes
+烘焙|松软面包 fluffy bread
+烘焙|烘焙纸 parchment paper
+烘焙|面包篮 bread basket
+烘焙|面粉粉尘 flour dust
+烘焙|酥脆外皮 flaky crust
+烘焙|糖粉 powdered sugar
+烘焙|蛋糕架 cake stand
+烘焙|金属夹 metal tongs
+烘焙|木托盘 wooden tray
+烘焙|单个牛角包 one croissant
+烘焙|分层陈列 tiered pastry display
+烘焙|面包夹 bread tongs
+餐饮|咖啡豆 coffee beans
+餐饮|拿铁咖啡 latte
+餐饮|拿铁拉花 latte art
+餐饮|浓缩咖啡 espresso
+餐饮|冰美式 iced Americano
+餐饮|卡布奇诺 cappuccino
+餐饮|抹茶拿铁 matcha latte
+餐饮|热巧克力 hot chocolate
+餐饮|奶茶 milk tea
+餐饮|红茶 black tea
+餐饮|绿茶 green tea
+餐饮|冰茶 iced tea
+餐饮|柠檬水 lemonade
+餐饮|气泡水 sparkling water
+餐饮|橙汁 orange juice
+餐饮|牛奶 milk
+餐饮|冰块 ice cubes
+餐饮|茶壶 teapot
+餐饮|茶杯 teacup
+餐饮|碟子 saucer
+餐饮|茶具 tea set
+餐饮|玻璃杯 drinking glass
+餐饮|马克杯 mug
+餐饮|咖啡机 espresso machine
+餐饮|手冲壶 gooseneck kettle
+餐饮|菜单 menu
+餐饮|方糖 sugar cubes
+餐饮|咖啡勺 coffee spoon
+餐饮|吸管 drinking straw
+餐饮|糕点叉 dessert fork
+餐饮|格纹桌布 checked tablecloth
+餐饮|餐巾 napkin
+餐饮|瓷盘 porcelain plate
+餐饮|餐具 cutlery
+餐饮|餐桌 dining table
+餐饮|早餐 breakfast
+餐饮|三明治 sandwich
+餐饮|煎蛋 fried egg
+餐饮|沙拉 salad
+餐饮|寿司 sushi
+餐饮|饭团 rice ball
+餐饮|拉面 ramen
+餐饮|便当 bento box
+餐饮|乌冬面 udon noodles
+餐饮|披萨 pizza
+餐饮|烤鱼 grilled fish
+餐饮|意大利面 pasta
+餐饮|饺子 dumplings
+餐饮|火锅 hot pot
+餐饮|糖葫芦 candied hawthorn skewers
+餐饮|月饼 mooncake
+餐饮|草莓 strawberry
+餐饮|苹果 apple
+餐饮|桃子 peach
+餐饮|橙子 orange
+餐饮|葡萄 grapes
+餐饮|柠檬 lemon
+餐饮|青柠 lime
+餐饮|西瓜 watermelon
+餐饮|樱桃 cherries
+餐饮|蓝莓 blueberries
+餐饮|无花果 fig
+餐饮|梨子 pear
+餐饮|冰淇淋 ice cream
+餐饮|蜂蜜 honey
+餐饮|筷子 chopsticks
+餐饮|汤碗 soup bowl
+物品|陶瓷杯 ceramic coffee cup
+物品|桌面右侧 on the right side of the table
+物品|热气 steam rising from coffee
+物品|木桌 wooden table
+物品|靠窗座位 window seat
+物品|一杯咖啡 one coffee cup
+物品|两杯咖啡 two coffee cups
+物品|一本书 a single book
+物品|空旷桌面 uncluttered table
+物品位置|咖啡杯放在桌左 coffee cup on the left side of the table
+物品位置|咖啡杯放在桌右 coffee cup on the right side of the table
+物品位置|咖啡杯放在桌中央 coffee cup in the center of the table
+物品位置|咖啡杯放在窗台 coffee cup on the windowsill
+物品位置|咖啡杯放在柜台 coffee cup on the counter
+物品位置|茶杯放在桌左 teacup on the left side of the table
+物品位置|茶杯放在桌右 teacup on the right side of the table
+物品位置|茶杯放在桌中央 teacup in the center of the table
+物品位置|茶杯放在窗台 teacup on the windowsill
+物品位置|茶杯放在柜台 teacup on the counter
+物品位置|热巧克力放在桌左 hot chocolate on the left side of the table
+物品位置|热巧克力放在桌右 hot chocolate on the right side of the table
+物品位置|热巧克力放在桌中央 hot chocolate in the center of the table
+物品位置|热巧克力放在窗台 hot chocolate on the windowsill
+物品位置|热巧克力放在柜台 hot chocolate on the counter
+物品位置|牛奶放在桌左 milk on the left side of the table
+物品位置|牛奶放在桌右 milk on the right side of the table
+物品位置|牛奶放在桌中央 milk in the center of the table
+物品位置|牛奶放在窗台 milk on the windowsill
+物品位置|牛奶放在柜台 milk on the counter
+物品位置|拿铁咖啡放在桌左 latte on the left side of the table
+物品位置|拿铁咖啡放在桌右 latte on the right side of the table
+物品位置|拿铁咖啡放在桌中央 latte in the center of the table
+物品位置|拿铁咖啡放在窗台 latte on the windowsill
+物品位置|拿铁咖啡放在柜台 latte on the counter
+物品位置|玻璃杯放在桌左 drinking glass on the left side of the table
+物品位置|玻璃杯放在桌右 drinking glass on the right side of the table
+物品位置|玻璃杯放在桌中央 drinking glass in the center of the table
+物品位置|玻璃杯放在窗台 drinking glass on the windowsill
+物品位置|玻璃杯放在柜台 drinking glass on the counter
+物品位置|茶壶放在桌左 teapot on the left side of the table
+物品位置|茶壶放在桌右 teapot on the right side of the table
+物品位置|茶壶放在桌中央 teapot in the center of the table
+物品位置|茶壶放在窗台 teapot on the windowsill
+物品位置|茶壶放在柜台 teapot on the counter
+物品位置|书签放在桌左 bookmark on the left side of the table
+物品位置|书签放在桌右 bookmark on the right side of the table
+物品位置|书签放在桌中央 bookmark in the center of the table
+物品位置|书签放在窗台 bookmark on the windowsill
+物品位置|书签放在柜台 bookmark on the counter
+物品位置|翻开的书放在桌左 open book on the left side of the table
+物品位置|翻开的书放在桌右 open book on the right side of the table
+物品位置|翻开的书放在桌中央 open book in the center of the table
+物品位置|翻开的书放在窗台 open book on the windowsill
+物品位置|翻开的书放在柜台 open book on the counter
+物品位置|日记本放在桌左 diary on the left side of the table
+物品位置|日记本放在桌右 diary on the right side of the table
+物品位置|日记本放在桌中央 diary in the center of the table
+物品位置|日记本放在窗台 diary on the windowsill
+物品位置|日记本放在柜台 diary on the counter
+物品位置|铅笔放在桌左 pencil on the left side of the table
+物品位置|铅笔放在桌右 pencil on the right side of the table
+物品位置|铅笔放在桌中央 pencil in the center of the table
+物品位置|铅笔放在窗台 pencil on the windowsill
+物品位置|铅笔放在柜台 pencil on the counter
+物品位置|钢笔放在桌左 fountain pen on the left side of the table
+物品位置|钢笔放在桌右 fountain pen on the right side of the table
+物品位置|钢笔放在桌中央 fountain pen in the center of the table
+物品位置|钢笔放在窗台 fountain pen on the windowsill
+物品位置|钢笔放在柜台 fountain pen on the counter
+物品位置|手机放在桌左 smartphone on the left side of the table
+物品位置|手机放在桌右 smartphone on the right side of the table
+物品位置|手机放在桌中央 smartphone in the center of the table
+物品位置|手机放在窗台 smartphone on the windowsill
+物品位置|手机放在柜台 smartphone on the counter
+物品位置|相机放在桌左 camera on the left side of the table
+物品位置|相机放在桌右 camera on the right side of the table
+物品位置|相机放在桌中央 camera in the center of the table
+物品位置|相机放在窗台 camera on the windowsill
+物品位置|相机放在柜台 camera on the counter
+物品位置|菜单放在桌左 menu on the left side of the table
+物品位置|菜单放在桌右 menu on the right side of the table
+物品位置|菜单放在桌中央 menu in the center of the table
+物品位置|菜单放在窗台 menu on the windowsill
+物品位置|菜单放在柜台 menu on the counter
+物品位置|瓷盘放在桌左 porcelain plate on the left side of the table
+物品位置|瓷盘放在桌右 porcelain plate on the right side of the table
+物品位置|瓷盘放在桌中央 porcelain plate in the center of the table
+物品位置|瓷盘放在窗台 porcelain plate on the windowsill
+物品位置|瓷盘放在柜台 porcelain plate on the counter
+物品位置|水果挞放在桌左 fruit tart on the left side of the table
+物品位置|水果挞放在桌右 fruit tart on the right side of the table
+物品位置|水果挞放在桌中央 fruit tart in the center of the table
+物品位置|水果挞放在窗台 fruit tart on the windowsill
+物品位置|水果挞放在柜台 fruit tart on the counter
+物品位置|牛角包放在桌左 croissant on the left side of the table
+物品位置|牛角包放在桌右 croissant on the right side of the table
+物品位置|牛角包放在桌中央 croissant in the center of the table
+物品位置|牛角包放在窗台 croissant on the windowsill
+物品位置|牛角包放在柜台 croissant on the counter
+物品位置|马卡龙放在桌左 macarons on the left side of the table
+物品位置|马卡龙放在桌右 macarons on the right side of the table
+物品位置|马卡龙放在桌中央 macarons in the center of the table
+物品位置|马卡龙放在窗台 macarons on the windowsill
+物品位置|马卡龙放在柜台 macarons on the counter
+物品位置|芝士蛋糕放在桌左 cheesecake on the left side of the table
+物品位置|芝士蛋糕放在桌右 cheesecake on the right side of the table
+物品位置|芝士蛋糕放在桌中央 cheesecake in the center of the table
+物品位置|芝士蛋糕放在窗台 cheesecake on the windowsill
+物品位置|芝士蛋糕放在柜台 cheesecake on the counter
+物品位置|糕点叉放在桌左 dessert fork on the left side of the table
+物品位置|糕点叉放在桌右 dessert fork on the right side of the table
+物品位置|糕点叉放在桌中央 dessert fork in the center of the table
+物品位置|糕点叉放在窗台 dessert fork on the windowsill
+物品位置|糕点叉放在柜台 dessert fork on the counter
+物品位置|草莓奶油挞放在桌左 strawberry cream tart on the left side of the table
+物品位置|草莓奶油挞放在桌右 strawberry cream tart on the right side of the table
+物品位置|草莓奶油挞放在桌中央 strawberry cream tart in the center of the table
+物品位置|草莓奶油挞放在窗台 strawberry cream tart on the windowsill
+物品位置|草莓奶油挞放在柜台 strawberry cream tart on the counter
+物品位置|木托盘放在桌左 wooden tray on the left side of the table
+物品位置|木托盘放在桌右 wooden tray on the right side of the table
+物品位置|木托盘放在桌中央 wooden tray in the center of the table
+物品位置|木托盘放在窗台 wooden tray on the windowsill
+物品位置|木托盘放在柜台 wooden tray on the counter
+物品位置|金属夹放在桌左 metal tongs on the left side of the table
+物品位置|金属夹放在桌右 metal tongs on the right side of the table
+物品位置|金属夹放在桌中央 metal tongs in the center of the table
+物品位置|金属夹放在窗台 metal tongs on the windowsill
+物品位置|金属夹放在柜台 metal tongs on the counter
+物品位置|花束放在桌左 bouquet on the left side of the table
+物品位置|花束放在桌右 bouquet on the right side of the table
+物品位置|花束放在桌中央 bouquet in the center of the table
+物品位置|花束放在窗台 bouquet on the windowsill
+物品位置|花束放在柜台 bouquet on the counter
+物品位置|礼物盒放在桌左 gift box on the left side of the table
+物品位置|礼物盒放在桌右 gift box on the right side of the table
+物品位置|礼物盒放在桌中央 gift box in the center of the table
+物品位置|礼物盒放在窗台 gift box on the windowsill
+物品位置|礼物盒放在柜台 gift box on the counter
+物品位置|钥匙放在桌左 key on the left side of the table
+物品位置|钥匙放在桌右 key on the right side of the table
+物品位置|钥匙放在桌中央 key in the center of the table
+物品位置|钥匙放在窗台 key on the windowsill
+物品位置|钥匙放在柜台 key on the counter
+物品位置|眼镜放在桌左 glasses on the left side of the table
+物品位置|眼镜放在桌右 glasses on the right side of the table
+物品位置|眼镜放在桌中央 glasses in the center of the table
+物品位置|眼镜放在窗台 glasses on the windowsill
+物品位置|眼镜放在柜台 glasses on the counter
+物品位置|笔记本电脑放在桌左 laptop on the left side of the table
+物品位置|笔记本电脑放在桌右 laptop on the right side of the table
+物品位置|笔记本电脑放在桌中央 laptop in the center of the table
+物品位置|笔记本电脑放在窗台 laptop on the windowsill
+物品位置|笔记本电脑放在柜台 laptop on the counter
+物品位置|耳机放在桌左 headphones on the left side of the table
+物品位置|耳机放在桌右 headphones on the right side of the table
+物品位置|耳机放在桌中央 headphones in the center of the table
+物品位置|耳机放在窗台 headphones on the windowsill
+物品位置|耳机放在柜台 headphones on the counter
+物品位置|照片放在桌左 photograph on the left side of the table
+物品位置|照片放在桌右 photograph on the right side of the table
+物品位置|照片放在桌中央 photograph in the center of the table
+物品位置|照片放在窗台 photograph on the windowsill
+物品位置|照片放在柜台 photograph on the counter
+物品位置|信封放在桌左 envelope on the left side of the table
+物品位置|信封放在桌右 envelope on the right side of the table
+物品位置|信封放在桌中央 envelope in the center of the table
+物品位置|信封放在窗台 envelope on the windowsill
+物品位置|信封放在柜台 envelope on the counter
+物品位置|怀表放在桌左 pocket watch on the left side of the table
+物品位置|怀表放在桌右 pocket watch on the right side of the table
+物品位置|怀表放在桌中央 pocket watch in the center of the table
+物品位置|怀表放在窗台 pocket watch on the windowsill
+物品位置|怀表放在柜台 pocket watch on the counter
+物品位置|台灯放在桌左 desk lamp on the left side of the table
+物品位置|台灯放在桌右 desk lamp on the right side of the table
+物品位置|台灯放在桌中央 desk lamp in the center of the table
+物品位置|台灯放在窗台 desk lamp on the windowsill
+物品位置|台灯放在柜台 desk lamp on the counter
+物品位置|上层陈列蛋挞 egg tart on the top display shelf
+物品位置|中层陈列蛋挞 egg tart on the middle display shelf
+物品位置|下层陈列蛋挞 egg tart on the bottom display shelf
+物品位置|木盘上的蛋挞 egg tart on a wooden tray
+物品位置|瓷盘上的蛋挞 egg tart on a porcelain plate
+物品位置|玻璃柜内的蛋挞 egg tart behind the display glass
+物品位置|上层陈列牛角包 croissant on the top display shelf
+物品位置|中层陈列牛角包 croissant on the middle display shelf
+物品位置|下层陈列牛角包 croissant on the bottom display shelf
+物品位置|木盘上的牛角包 croissant on a wooden tray
+物品位置|瓷盘上的牛角包 croissant on a porcelain plate
+物品位置|玻璃柜内的牛角包 croissant behind the display glass
+物品位置|上层陈列蓝莓挞 blueberry tart on the top display shelf
+物品位置|中层陈列蓝莓挞 blueberry tart on the middle display shelf
+物品位置|下层陈列蓝莓挞 blueberry tart on the bottom display shelf
+物品位置|木盘上的蓝莓挞 blueberry tart on a wooden tray
+物品位置|瓷盘上的蓝莓挞 blueberry tart on a porcelain plate
+物品位置|玻璃柜内的蓝莓挞 blueberry tart behind the display glass
+物品位置|上层陈列水果挞 fruit tart on the top display shelf
+物品位置|中层陈列水果挞 fruit tart on the middle display shelf
+物品位置|下层陈列水果挞 fruit tart on the bottom display shelf
+物品位置|木盘上的水果挞 fruit tart on a wooden tray
+物品位置|瓷盘上的水果挞 fruit tart on a porcelain plate
+物品位置|玻璃柜内的水果挞 fruit tart behind the display glass
+物品位置|上层陈列柠檬挞 lemon tart on the top display shelf
+物品位置|中层陈列柠檬挞 lemon tart on the middle display shelf
+物品位置|下层陈列柠檬挞 lemon tart on the bottom display shelf
+物品位置|木盘上的柠檬挞 lemon tart on a wooden tray
+物品位置|瓷盘上的柠檬挞 lemon tart on a porcelain plate
+物品位置|玻璃柜内的柠檬挞 lemon tart behind the display glass
+物品位置|上层陈列草莓奶油挞 strawberry cream tart on the top display shelf
+物品位置|中层陈列草莓奶油挞 strawberry cream tart on the middle display shelf
+物品位置|下层陈列草莓奶油挞 strawberry cream tart on the bottom display shelf
+物品位置|木盘上的草莓奶油挞 strawberry cream tart on a wooden tray
+物品位置|瓷盘上的草莓奶油挞 strawberry cream tart on a porcelain plate
+物品位置|玻璃柜内的草莓奶油挞 strawberry cream tart behind the display glass
+物品位置|上层陈列马卡龙 macarons on the top display shelf
+物品位置|中层陈列马卡龙 macarons on the middle display shelf
+物品位置|下层陈列马卡龙 macarons on the bottom display shelf
+物品位置|木盘上的马卡龙 macarons on a wooden tray
+物品位置|瓷盘上的马卡龙 macarons on a porcelain plate
+物品位置|玻璃柜内的马卡龙 macarons behind the display glass
+物品位置|上层陈列曲奇 butter cookies on the top display shelf
+物品位置|中层陈列曲奇 butter cookies on the middle display shelf
+物品位置|下层陈列曲奇 butter cookies on the bottom display shelf
+物品位置|木盘上的曲奇 butter cookies on a wooden tray
+物品位置|瓷盘上的曲奇 butter cookies on a porcelain plate
+物品位置|玻璃柜内的曲奇 butter cookies behind the display glass
+物品位置|上层陈列奶油卷 cream roll on the top display shelf
+物品位置|中层陈列奶油卷 cream roll on the middle display shelf
+物品位置|下层陈列奶油卷 cream roll on the bottom display shelf
+物品位置|木盘上的奶油卷 cream roll on a wooden tray
+物品位置|瓷盘上的奶油卷 cream roll on a porcelain plate
+物品位置|玻璃柜内的奶油卷 cream roll behind the display glass
+物品位置|上层陈列泡芙 cream puff on the top display shelf
+物品位置|中层陈列泡芙 cream puff on the middle display shelf
+物品位置|下层陈列泡芙 cream puff on the bottom display shelf
+物品位置|木盘上的泡芙 cream puff on a wooden tray
+物品位置|瓷盘上的泡芙 cream puff on a porcelain plate
+物品位置|玻璃柜内的泡芙 cream puff behind the display glass
+物品位置|上层陈列巧克力慕斯 chocolate mousse on the top display shelf
+物品位置|中层陈列巧克力慕斯 chocolate mousse on the middle display shelf
+物品位置|下层陈列巧克力慕斯 chocolate mousse on the bottom display shelf
+物品位置|木盘上的巧克力慕斯 chocolate mousse on a wooden tray
+物品位置|瓷盘上的巧克力慕斯 chocolate mousse on a porcelain plate
+物品位置|玻璃柜内的巧克力慕斯 chocolate mousse behind the display glass
+物品位置|上层陈列贝果 bagel on the top display shelf
+物品位置|中层陈列贝果 bagel on the middle display shelf
+物品位置|下层陈列贝果 bagel on the bottom display shelf
+物品位置|木盘上的贝果 bagel on a wooden tray
+物品位置|瓷盘上的贝果 bagel on a porcelain plate
+物品位置|玻璃柜内的贝果 bagel behind the display glass
+物品位置|上层陈列千层酥 mille-feuille on the top display shelf
+物品位置|中层陈列千层酥 mille-feuille on the middle display shelf
+物品位置|下层陈列千层酥 mille-feuille on the bottom display shelf
+物品位置|木盘上的千层酥 mille-feuille on a wooden tray
+物品位置|瓷盘上的千层酥 mille-feuille on a porcelain plate
+物品位置|玻璃柜内的千层酥 mille-feuille behind the display glass
+物品位置|上层陈列芝士蛋糕 cheesecake on the top display shelf
+物品位置|中层陈列芝士蛋糕 cheesecake on the middle display shelf
+物品位置|下层陈列芝士蛋糕 cheesecake on the bottom display shelf
+物品位置|木盘上的芝士蛋糕 cheesecake on a wooden tray
+物品位置|瓷盘上的芝士蛋糕 cheesecake on a porcelain plate
+物品位置|玻璃柜内的芝士蛋糕 cheesecake behind the display glass
+物品位置|上层陈列甜甜圈 doughnuts on the top display shelf
+物品位置|中层陈列甜甜圈 doughnuts on the middle display shelf
+物品位置|下层陈列甜甜圈 doughnuts on the bottom display shelf
+物品位置|木盘上的甜甜圈 doughnuts on a wooden tray
+物品位置|瓷盘上的甜甜圈 doughnuts on a porcelain plate
+物品位置|玻璃柜内的甜甜圈 doughnuts behind the display glass
+物品位置|上层陈列肉桂卷 cinnamon roll on the top display shelf
+物品位置|中层陈列肉桂卷 cinnamon roll on the middle display shelf
+物品位置|下层陈列肉桂卷 cinnamon roll on the bottom display shelf
+物品位置|木盘上的肉桂卷 cinnamon roll on a wooden tray
+物品位置|瓷盘上的肉桂卷 cinnamon roll on a porcelain plate
+物品位置|玻璃柜内的肉桂卷 cinnamon roll behind the display glass
+物品位置|上层陈列杏仁饼 almond cookies on the top display shelf
+物品位置|中层陈列杏仁饼 almond cookies on the middle display shelf
+物品位置|下层陈列杏仁饼 almond cookies on the bottom display shelf
+物品位置|木盘上的杏仁饼 almond cookies on a wooden tray
+物品位置|瓷盘上的杏仁饼 almond cookies on a porcelain plate
+物品位置|玻璃柜内的杏仁饼 almond cookies behind the display glass
+物品位置|上层陈列苹果派 apple pie on the top display shelf
+物品位置|中层陈列苹果派 apple pie on the middle display shelf
+物品位置|下层陈列苹果派 apple pie on the bottom display shelf
+物品位置|木盘上的苹果派 apple pie on a wooden tray
+物品位置|瓷盘上的苹果派 apple pie on a porcelain plate
+物品位置|玻璃柜内的苹果派 apple pie behind the display glass
+道具|翻开的书 open book
+道具|合上的书 closed book
+道具|精装书 hardcover book
+道具|书签 bookmark
+道具|书页 book pages
+道具|旧书 old book
+道具|一摞书 stack of books
+道具|信封 envelope
+道具|信纸 stationery
+道具|钢笔 fountain pen
+道具|羽毛笔 quill pen
+道具|铅笔 pencil
+道具|笔记本 notebook
+道具|日记本 diary
+道具|画板 drawing board
+道具|速写本 sketchbook
+道具|画笔 paintbrush
+道具|画架 easel
+道具|调色板 palette
+道具|墨水瓶 ink bottle
+道具|卷轴 scroll
+道具|地图 map
+道具|文件夹 document folder
+道具|报纸 newspaper
+道具|杂志 magazine
+道具|便签 sticky notes
+道具|放大镜 magnifying glass
+道具|手机 smartphone
+道具|耳机 headphones
+道具|入耳耳机 earbuds
+道具|平板电脑 tablet computer
+道具|笔记本电脑 laptop
+道具|键盘 computer keyboard
+道具|相机 camera
+道具|拍立得 instant camera
+道具|胶片相机 film camera
+道具|照片 photograph
+道具|望远镜 binoculars
+道具|怀表 pocket watch
+道具|手表 wristwatch
+道具|指南针 compass
+道具|钥匙 key
+道具|手提箱 suitcase
+道具|行李箱 rolling luggage
+道具|雨伞 umbrella
+道具|透明伞 transparent umbrella
+道具|油纸伞 oil-paper umbrella
+道具|折扇 folding fan
+道具|团扇 round fan
+道具|纸灯笼 paper lantern
+道具|油灯 oil lamp
+道具|蜡烛 candle
+道具|礼物盒 gift box
+道具|风铃 wind chime
+道具|纸鹤 origami crane
+道具|气球 balloon
+道具|泡泡 bubbles
+道具|风筝 kite
+道具|毛绒玩具 plush toy
+道具|泰迪熊 teddy bear
+道具|怀旧收音机 vintage radio
+乐器|三角钢琴 grand piano
+乐器|立式钢琴 upright piano
+乐器|黑白琴键 piano keys
+乐器|琴谱 sheet music
+乐器|谱架 music stand
+乐器|琴凳 piano bench
+乐器|小提琴 violin
+乐器|琴弓 violin bow
+乐器|大提琴 cello
+乐器|木吉他 acoustic guitar
+乐器|电吉他 electric guitar
+乐器|贝斯 bass guitar
+乐器|竖琴 harp
+乐器|琵琶 pipa
+乐器|古筝 guzheng
+乐器|二胡 erhu
+乐器|竹笛 bamboo flute
+乐器|长笛 flute
+乐器|单簧管 clarinet
+乐器|萨克斯 saxophone
+乐器|小号 trumpet
+乐器|架子鼓 drum kit
+乐器|鼓槌 drumsticks
+乐器|麦克风 microphone
+乐器|黑胶唱片 vinyl record
+乐器|扬声器 speaker
+交通|自行车 bicycle
+交通|摩托车 motorcycle
+交通|复古轿车 vintage car
+交通|敞篷车 convertible car
+交通|出租车 taxi
+交通|公交车 city bus
+交通|有轨电车 tram
+交通|地铁列车 subway train
+交通|蒸汽火车 steam train
+交通|高速列车 high-speed train
+交通|缆车 cable car
+交通|热气球 hot air balloon
+交通|飞机 airplane
+交通|直升机 helicopter
+交通|独木舟 canoe
+交通|木船 wooden boat
+交通|游艇 yacht
+交通|邮轮 cruise ship
+交通|渡轮 ferry
+交通|车窗 train window
+交通|行李架 luggage rack
+交通|站牌 bus stop sign
+交通|铁轨 railway tracks
+交通|公路 highway
+交通|路灯 street lamp
+交通|交通信号灯 traffic light
+时节|黎明 dawn
+时节|清晨 early morning
+时节|正午 noon
+时节|黄昏 dusk
+时节|深夜 midnight
+时节|满月 full moon
+时节|星空 starry sky
+时节|银河 milky way
+时节|极光 aurora
+时节|晴天 sunny day
+时节|细雨 drizzle
+时节|暴雨 heavy rain
+时节|飘雪 snowfall
+时节|薄雾 mist
+时节|微风 gentle breeze
+时节|春天 spring
+时节|夏日 summer
+时节|深秋 late autumn
+时节|冬季 winter
+时节|破晓 daybreak
+时节|日出 sunrise
+时节|上午 mid-morning
+时节|午后 afternoon
+时节|傍晚 early evening
+时节|日落后 after sunset
+时节|夜晚 night
+时节|深夜街景 late night street
+时节|清晨薄雾 morning mist
+时节|阴天 overcast
+时节|多云 cloudy sky
+时节|晴空 clear sky
+时节|积雨云 cumulonimbus clouds
+时节|卷云 cirrus clouds
+时节|积云 cumulus clouds
+时节|晚霞 glowing sunset clouds
+时节|雨后 after rain
+时节|阵雨 rain shower
+时节|雷雨 thunderstorm
+时节|暴风雪 blizzard
+时节|初雪 first snow
+时节|积雪 snow cover
+时节|霜冻 frost
+时节|冰柱 icicles
+时节|浓雾 dense fog
+时节|雾气缭绕 swirling mist
+时节|大风 strong wind
+时节|沙尘暴 sandstorm
+时节|彩虹 rainbow
+时节|新月 crescent moon
+时节|半月 half moon
+时节|日食 solar eclipse
+时节|月食 lunar eclipse
+时节|春末 late spring
+时节|盛夏 midsummer
+时节|初秋 early autumn
+时节|隆冬 midwinter
+时节|梅雨季 rainy season
+时节|樱花季 cherry blossom season
+时节|落叶季 autumn foliage season
+时节|春节 Spring Festival
+时节|元宵节 Lantern Festival
+时节|中秋节 Mid-Autumn Festival
+时节|圣诞节 Christmas
+时节|万圣节 Halloween
+时节|烟花 fireworks
+光影|月光 moonlight
+光影|夕阳 sunset
+光影|晨光 morning light
+光影|柔光 soft lighting
+光影|侧光 side lighting
+光影|逆光 backlighting
+光影|轮廓光 rim lighting
+光影|体积光 volumetric lighting
+光影|光束 light shafts
+光影|电影布光 cinematic lighting
+光影|霓虹灯 neon lights
+光影|冷暖对比 warm and cool lighting
+光影|柔和阴影 soft shadows
+光影|镜头光晕 lens flare
+光影|发丝透光 backlit hair
+光影|烛光 candlelight
+光影|漫射光 diffused light
+光影|窗光 window light
+光影|天窗光 skylight
+光影|树影斑驳 dappled sunlight
+光影|柔和逆光 soft backlight
+光影|金色时刻 golden hour
+光影|蓝色时刻 blue hour
+光影|聚光灯 spotlight
+光影|顶光 top lighting
+光影|低调照明 low-key lighting
+光影|高调照明 high-key lighting
+光影|环境光 ambient lighting
+光影|反射光 reflected light
+光影|长阴影 long shadows
+光影|彩色玻璃投影 stained glass light
+光影|暖色窗光 warm sunlight through the window
+光影|空气浮尘 floating dust particles
+光影|正面光 front lighting
+光影|左侧光 light from left
+光影|右侧光 light from right
+光影|左后方逆光 backlight from rear left
+光影|右后方逆光 backlight from rear right
+光影|侧逆光 side backlighting
+光影|底光 underlighting
+光影|硬光 hard lighting
+光影|自然光 natural light
+光影|阳光 sunlight
+光影|日落余晖 sunset afterglow
+光影|拂晓微光 dawn glow
+光影|金色逆光 golden backlight
+光影|冷色月光 cool moonlight
+光影|边缘高光 edge highlights
+光影|脸部柔影 soft facial shadows
+光影|发丝轮廓光 rim-lit hair
+光影|明暗对照 chiaroscuro
+光影|高反差光 high contrast lighting
+光影|柔和补光 soft fill light
+光影|三点布光 three-point lighting
+光影|伦勃朗光 Rembrandt lighting
+光影|蝴蝶光 butterfly lighting
+光影|分割光 split lighting
+光影|环形光 ring light
+光影|柔光箱 softbox lighting
+光影|聚焦光斑 pool of light
+光影|点光源 point light
+光影|面光源 area light
+光影|全局光照 global illumination
+光影|环境遮蔽 ambient occlusion
+光影|丁达尔光 crepuscular rays
+光影|水波投影 water caustics
+光影|反射光斑 reflected highlights
+光影|彩色边缘光 colored rim light
+光影|百叶窗投影 shadows from blinds
+光影|烛火摇曳 flickering candlelight
+光影|火光 firelight
+光影|灯笼光 lantern glow
+光影|荧光 fluorescent light
+光影|生物荧光 bioluminescence
+光影|城市灯火 city lights
+光影|远处灯光 distant lights
+光影|星光 starlight
+光影|辉光 bloom
+光影|深色阴影 deep shadows
+光影|接触阴影 contact shadows
+光影|柔和渐变阴影 smooth shadow gradients
+光影|投射阴影 cast shadow
+光影|光线衰减 light falloff
+光影|暗部细节 shadow detail
+光影|高光保留 preserved highlights
+构图|面部特写 facial close-up
+构图|半身 upper body
+构图|全身 full body
+构图|远景 long shot
+构图|中景 medium shot
+构图|平视 eye level
+构图|俯拍 from above
+构图|仰拍 from below
+构图|鸟瞰 aerial view
+构图|侧面 profile
+构图|背影 from behind
+构图|居中 centered composition
+构图|三分法 rule of thirds
+构图|对称 symmetrical composition
+构图|广角 wide angle
+构图|长焦 telephoto
+构图|微距 macro
+构图|浅景深 shallow depth of field
+构图|深景深 deep focus
+构图|背景光斑 bokeh
+构图|运动模糊 motion blur
+构图|胶片颗粒 film grain
+构图|超广角 ultra wide angle
+构图|特写 close-up
+构图|肩上视角 over the shoulder
+构图|主观视角 first-person view
+构图|侧逆光剪影 silhouette
+构图|斜向构图 diagonal composition
+构图|框架构图 frame within a frame
+构图|引导线 leading lines
+构图|负空间 negative space
+构图|人物居左 subject on the left
+构图|人物居右 subject on the right
+构图|前景虚化 blurred foreground
+构图|背景虚化 blurry background
+构图|焦点在眼睛 focus on eyes
+构图|平行透视 one-point perspective
+构图|等距视角 isometric view
+构图|荷兰角 dutch angle
+构图|鱼眼镜头 fisheye lens
+构图|顶部留白 headroom
+构图|完整龙角 fully visible horns
+构图|拉远镜头 zoomed out
+构图|左侧留白 negative space on the left
+构图|右侧留白 negative space on the right
+构图|大特写 extreme close-up
+构图|头肩特写 head and shoulders close-up
+构图|胸部以上 chest-up shot
+构图|腰部以上 waist-up
+构图|膝部以上 knee-up shot
+构图|大腿以上 cowboy shot
+构图|中近景 medium close-up
+构图|中远景 medium long shot
+构图|环境人像 environmental portrait
+构图|肖像 portrait
+构图|双人镜头 two-shot
+构图|群像全景 group wide shot
+构图|正面视角 frontal view
+构图|四分之三侧面 three-quarter view
+构图|后侧视角 rear three-quarter view
+构图|低机位 low angle shot
+构图|高机位 high angle shot
+构图|垂直俯拍 overhead shot
+构图|贴地视角 ground-level view
+构图|俯视构图 top-down view
+构图|水面视角 water-level view
+构图|正交投影 orthographic projection
+构图|两点透视 two-point perspective
+构图|三点透视 three-point perspective
+构图|夸张透视 exaggerated perspective
+构图|透视缩短 foreshortening
+构图|黄金分割 golden ratio
+构图|三角构图 triangular composition
+构图|环形构图 circular composition
+构图|放射构图 radial composition
+构图|曲线构图 S-curve composition
+构图|非对称构图 asymmetrical composition
+构图|平衡构图 balanced composition
+构图|中心消失点 central vanishing point
+构图|前景遮挡 foreground occlusion
+构图|前中后景 layered depth
+构图|前景框景 foreground framing
+构图|前景清晰 sharp foreground
+构图|焦点在手 focus on hands
+构图|焦点在脸 focus on face
+构图|完整头部 entire head in frame
+构图|完整双脚 feet in frame
+构图|头顶裁切 top of head cropped
+构图|人物占满画面 subject filling frame
+构图|人物偏右 subject slightly right of center
+构图|人物偏左 subject slightly left of center
+构图|大面积天空 expansive sky
+构图|低地平线 low horizon
+构图|高地平线 high horizon
+构图|横幅构图 landscape orientation
+构图|竖幅构图 portrait orientation
+构图|方形画幅 square composition
+构图|宽银幕 widescreen composition
+构图|全景图 panorama
+镜头组合|逆光面部特写 backlit facial close-up
+镜头组合|柔光面部特写 facial close-up with soft lighting
+镜头组合|侧光面部特写 side-lit facial close-up
+镜头组合|居中面部特写 centered facial close-up
+镜头组合|左侧留白的面部特写 facial close-up with negative space on the left
+镜头组合|右侧留白的面部特写 facial close-up with negative space on the right
+镜头组合|背景虚化的面部特写 facial close-up with a blurred background
+镜头组合|浅景深面部特写 facial close-up with shallow depth of field
+镜头组合|逆光头肩特写 backlit head and shoulders close-up
+镜头组合|柔光头肩特写 head and shoulders close-up with soft lighting
+镜头组合|侧光头肩特写 side-lit head and shoulders close-up
+镜头组合|居中头肩特写 centered head and shoulders close-up
+镜头组合|左侧留白的头肩特写 head and shoulders close-up with negative space on the left
+镜头组合|右侧留白的头肩特写 head and shoulders close-up with negative space on the right
+镜头组合|背景虚化的头肩特写 head and shoulders close-up with a blurred background
+镜头组合|浅景深头肩特写 head and shoulders close-up with shallow depth of field
+镜头组合|逆光腰部以上 backlit waist-up
+镜头组合|柔光腰部以上 waist-up with soft lighting
+镜头组合|侧光腰部以上 side-lit waist-up
+镜头组合|居中腰部以上 centered waist-up
+镜头组合|左侧留白的腰部以上 waist-up with negative space on the left
+镜头组合|右侧留白的腰部以上 waist-up with negative space on the right
+镜头组合|背景虚化的腰部以上 waist-up with a blurred background
+镜头组合|浅景深腰部以上 waist-up with shallow depth of field
+镜头组合|逆光半身 backlit upper body shot
+镜头组合|柔光半身 upper body shot with soft lighting
+镜头组合|侧光半身 side-lit upper body shot
+镜头组合|居中半身 centered upper body shot
+镜头组合|左侧留白的半身 upper body shot with negative space on the left
+镜头组合|右侧留白的半身 upper body shot with negative space on the right
+镜头组合|背景虚化的半身 upper body shot with a blurred background
+镜头组合|浅景深半身 upper body shot with shallow depth of field
+镜头组合|逆光全身 backlit full-body shot
+镜头组合|柔光全身 full-body shot with soft lighting
+镜头组合|侧光全身 side-lit full-body shot
+镜头组合|居中全身 centered full-body shot
+镜头组合|左侧留白的全身 full-body shot with negative space on the left
+镜头组合|右侧留白的全身 full-body shot with negative space on the right
+镜头组合|背景虚化的全身 full-body shot with a blurred background
+镜头组合|浅景深全身 full-body shot with shallow depth of field
+镜头组合|逆光中近景 backlit medium close-up
+镜头组合|柔光中近景 medium close-up with soft lighting
+镜头组合|侧光中近景 side-lit medium close-up
+镜头组合|居中中近景 centered medium close-up
+镜头组合|左侧留白的中近景 medium close-up with negative space on the left
+镜头组合|右侧留白的中近景 medium close-up with negative space on the right
+镜头组合|背景虚化的中近景 medium close-up with a blurred background
+镜头组合|浅景深中近景 medium close-up with shallow depth of field
+镜头组合|逆光中景 backlit medium shot
+镜头组合|柔光中景 medium shot with soft lighting
+镜头组合|侧光中景 side-lit medium shot
+镜头组合|居中中景 centered medium shot
+镜头组合|左侧留白的中景 medium shot with negative space on the left
+镜头组合|右侧留白的中景 medium shot with negative space on the right
+镜头组合|背景虚化的中景 medium shot with a blurred background
+镜头组合|浅景深中景 medium shot with shallow depth of field
+镜头组合|逆光中远景 backlit medium long shot
+镜头组合|柔光中远景 medium long shot with soft lighting
+镜头组合|侧光中远景 side-lit medium long shot
+镜头组合|居中中远景 centered medium long shot
+镜头组合|左侧留白的中远景 medium long shot with negative space on the left
+镜头组合|右侧留白的中远景 medium long shot with negative space on the right
+镜头组合|背景虚化的中远景 medium long shot with a blurred background
+镜头组合|浅景深中远景 medium long shot with shallow depth of field
+镜头组合|逆光双人镜头 backlit two-shot
+镜头组合|柔光双人镜头 two-shot with soft lighting
+镜头组合|侧光双人镜头 side-lit two-shot
+镜头组合|居中双人镜头 centered two-shot
+镜头组合|左侧留白的双人镜头 two-shot with negative space on the left
+镜头组合|右侧留白的双人镜头 two-shot with negative space on the right
+镜头组合|背景虚化的双人镜头 two-shot with a blurred background
+镜头组合|浅景深双人镜头 two-shot with shallow depth of field
+镜头组合|逆光环境人像 backlit environmental portrait
+镜头组合|柔光环境人像 environmental portrait with soft lighting
+镜头组合|侧光环境人像 side-lit environmental portrait
+镜头组合|居中环境人像 centered environmental portrait
+镜头组合|左侧留白的环境人像 environmental portrait with negative space on the left
+镜头组合|右侧留白的环境人像 environmental portrait with negative space on the right
+镜头组合|背景虚化的环境人像 environmental portrait with a blurred background
+镜头组合|浅景深环境人像 environmental portrait with shallow depth of field
+镜头组合|逆光角色立绘 backlit character illustration
+镜头组合|柔光角色立绘 character illustration with soft lighting
+镜头组合|侧光角色立绘 side-lit character illustration
+镜头组合|居中角色立绘 centered character illustration
+镜头组合|左侧留白的角色立绘 character illustration with negative space on the left
+镜头组合|右侧留白的角色立绘 character illustration with negative space on the right
+镜头组合|背景虚化的角色立绘 character illustration with a blurred background
+镜头组合|浅景深角色立绘 character illustration with shallow depth of field
+镜头组合|逆光肖像 backlit portrait
+镜头组合|柔光肖像 portrait with soft lighting
+镜头组合|侧光肖像 side-lit portrait
+镜头组合|居中肖像 centered portrait
+镜头组合|左侧留白的肖像 portrait with negative space on the left
+镜头组合|右侧留白的肖像 portrait with negative space on the right
+镜头组合|背景虚化的肖像 portrait with a blurred background
+镜头组合|浅景深肖像 portrait with shallow depth of field
+镜头组合|逆光远景 backlit long shot
+镜头组合|柔光远景 long shot with soft lighting
+镜头组合|侧光远景 side-lit long shot
+镜头组合|居中远景 centered long shot
+镜头组合|左侧留白的远景 long shot with negative space on the left
+镜头组合|右侧留白的远景 long shot with negative space on the right
+镜头组合|背景虚化的远景 long shot with a blurred background
+镜头组合|浅景深远景 long shot with shallow depth of field
+镜头组合|逆光大特写 backlit extreme close-up
+镜头组合|柔光大特写 extreme close-up with soft lighting
+镜头组合|侧光大特写 side-lit extreme close-up
+镜头组合|居中大特写 centered extreme close-up
+镜头组合|左侧留白的大特写 extreme close-up with negative space on the left
+镜头组合|右侧留白的大特写 extreme close-up with negative space on the right
+镜头组合|背景虚化的大特写 extreme close-up with a blurred background
+镜头组合|浅景深大特写 extreme close-up with shallow depth of field
+镜头组合|逆光低机位 backlit low angle shot
+镜头组合|柔光低机位 low angle shot with soft lighting
+镜头组合|侧光低机位 side-lit low angle shot
+镜头组合|居中低机位 centered low angle shot
+镜头组合|左侧留白的低机位 low angle shot with negative space on the left
+镜头组合|右侧留白的低机位 low angle shot with negative space on the right
+镜头组合|背景虚化的低机位 low angle shot with a blurred background
+镜头组合|浅景深低机位 low angle shot with shallow depth of field
+镜头组合|逆光高机位 backlit high angle shot
+镜头组合|柔光高机位 high angle shot with soft lighting
+镜头组合|侧光高机位 side-lit high angle shot
+镜头组合|居中高机位 centered high angle shot
+镜头组合|左侧留白的高机位 high angle shot with negative space on the left
+镜头组合|右侧留白的高机位 high angle shot with negative space on the right
+镜头组合|背景虚化的高机位 high angle shot with a blurred background
+镜头组合|浅景深高机位 high angle shot with shallow depth of field
+摄影|定焦镜头 prime lens
+摄影|标准镜头 normal lens
+摄影|移轴镜头 tilt-shift lens
+摄影|变形宽银幕镜头 anamorphic lens
+摄影|长曝光 long exposure
+摄影|慢快门 slow shutter
+摄影|高速快门 fast shutter
+摄影|光轨 light trails
+摄影|星轨 star trails
+摄影|摇摄 panning shot
+摄影|跟拍 tracking shot
+摄影|手持摄影 handheld shot
+摄影|航拍 drone shot
+摄影|水下摄影 underwater photography
+摄影|街头摄影 street photography
+摄影|纪实摄影 documentary photography
+摄影|时尚摄影 fashion photography
+摄影|棚拍人像 studio portrait
+摄影|胶片摄影 film photography
+摄影|黑白摄影 black and white photography
+摄影|即时成像 instant photography
+摄影|双重曝光 double exposure
+摄影|多重曝光 multiple exposure
+摄影|柔焦 soft focus
+摄影|选择性对焦 selective focus
+摄影|焦外光斑 out-of-focus highlights
+摄影|圆形散景 circular bokeh
+摄影|椭圆散景 oval bokeh
+摄影|暗角 vignette
+摄影|色散 chromatic aberration
+摄影|漏光 light leak
+摄影|镜面倒影 mirror reflection
+摄影|雨滴镜头 raindrops on lens
+摄影|湿润路面反光 wet pavement reflections
+摄影|抓拍 candid shot
+摄影|静物 still life
+摄影|平铺摄影 flat lay
+摄影|微缩摄影 miniature photography
+摄影|二十四毫米肖像 portrait shot on a 24mm lens
+摄影|三十五毫米肖像 portrait shot on a 35mm lens
+摄影|五十毫米肖像 portrait shot on a 50mm lens
+摄影|八十五毫米肖像 portrait shot on an 85mm lens
+摄影|一百三十五毫米肖像 portrait shot on a 135mm lens
+摄影|二十四毫米环境人像 environmental portrait shot on a 24mm lens
+摄影|三十五毫米环境人像 environmental portrait shot on a 35mm lens
+摄影|五十毫米环境人像 environmental portrait shot on a 50mm lens
+摄影|八十五毫米环境人像 environmental portrait shot on an 85mm lens
+摄影|一百三十五毫米环境人像 environmental portrait shot on a 135mm lens
+摄影|二十四毫米全身 full body shot on a 24mm lens
+摄影|三十五毫米全身 full body shot on a 35mm lens
+摄影|五十毫米全身 full body shot on a 50mm lens
+摄影|八十五毫米全身 full body shot on an 85mm lens
+摄影|一百三十五毫米全身 full body shot on a 135mm lens
+摄影|二十四毫米头肩特写 head and shoulders close-up shot on a 24mm lens
+摄影|三十五毫米头肩特写 head and shoulders close-up shot on a 35mm lens
+摄影|五十毫米头肩特写 head and shoulders close-up shot on a 50mm lens
+摄影|八十五毫米头肩特写 head and shoulders close-up shot on an 85mm lens
+摄影|一百三十五毫米头肩特写 head and shoulders close-up shot on a 135mm lens
+摄影|二十四毫米中近景 medium close-up shot on a 24mm lens
+摄影|三十五毫米中近景 medium close-up shot on a 35mm lens
+摄影|五十毫米中近景 medium close-up shot on a 50mm lens
+摄影|八十五毫米中近景 medium close-up shot on an 85mm lens
+摄影|一百三十五毫米中近景 medium close-up shot on a 135mm lens
+摄影|二十四毫米街头摄影 street photography shot on a 24mm lens
+摄影|三十五毫米街头摄影 street photography shot on a 35mm lens
+摄影|五十毫米街头摄影 street photography shot on a 50mm lens
+摄影|八十五毫米街头摄影 street photography shot on an 85mm lens
+摄影|一百三十五毫米街头摄影 street photography shot on a 135mm lens
+摄影|二十四毫米纪实摄影 documentary photography shot on a 24mm lens
+摄影|三十五毫米纪实摄影 documentary photography shot on a 35mm lens
+摄影|五十毫米纪实摄影 documentary photography shot on a 50mm lens
+摄影|八十五毫米纪实摄影 documentary photography shot on an 85mm lens
+摄影|一百三十五毫米纪实摄影 documentary photography shot on a 135mm lens
+摄影|二十四毫米静物 still life shot on a 24mm lens
+摄影|三十五毫米静物 still life shot on a 35mm lens
+摄影|五十毫米静物 still life shot on a 50mm lens
+摄影|八十五毫米静物 still life shot on an 85mm lens
+摄影|一百三十五毫米静物 still life shot on a 135mm lens
+摄影|二十四毫米商品摄影 product photography shot on a 24mm lens
+摄影|三十五毫米商品摄影 product photography shot on a 35mm lens
+摄影|五十毫米商品摄影 product photography shot on a 50mm lens
+摄影|八十五毫米商品摄影 product photography shot on an 85mm lens
+摄影|一百三十五毫米商品摄影 product photography shot on a 135mm lens
+摄影|二十四毫米时尚摄影 fashion photography shot on a 24mm lens
+摄影|三十五毫米时尚摄影 fashion photography shot on a 35mm lens
+摄影|五十毫米时尚摄影 fashion photography shot on a 50mm lens
+摄影|八十五毫米时尚摄影 fashion photography shot on an 85mm lens
+摄影|一百三十五毫米时尚摄影 fashion photography shot on a 135mm lens
+摄影|二十四毫米城市夜景 city at night shot on a 24mm lens
+摄影|三十五毫米城市夜景 city at night shot on a 35mm lens
+摄影|五十毫米城市夜景 city at night shot on a 50mm lens
+摄影|八十五毫米城市夜景 city at night shot on an 85mm lens
+摄影|一百三十五毫米城市夜景 city at night shot on a 135mm lens
+风格|日系动漫 anime style
+风格|厚涂 painterly illustration
+风格|水彩 watercolor
+风格|水墨 ink wash painting
+风格|油画 oil painting
+风格|写实摄影 photorealistic
+风格|半写实 semi-realistic
+风格|电影感 cinematic
+风格|三维渲染 3D render
+风格|像素画 pixel art
+风格|赛博朋克 cyberpunk
+风格|暗黑奇幻 dark fantasy
+风格|线稿 line art
+风格|概念设计 concept art
+风格|角色立绘 character illustration
+风格|极简主义 minimalism
+风格|国风 Chinese traditional art
+风格|日式插画 Japanese illustration
+风格|动画截图 anime screencap
+风格|赛璐璐上色 cel shading
+风格|漫画 manga
+风格|黑白漫画 monochrome manga
+风格|四格漫画 four-panel comic
+风格|网点纸 screentones
+风格|漫画分镜 comic panels
+风格|条漫 webtoon
+风格|美式漫画 American comic book
+风格|法式漫画 bande dessinée
+风格|绘本 storybook illustration
+风格|儿童插画 children's book illustration
+风格|可爱风 kawaii style
+风格|大头卡通 chibi
+风格|矢量插画 vector illustration
+风格|扁平插画 flat illustration
+风格|等距插画 isometric illustration
+风格|游戏原画 game concept art
+风格|环境设定 environment concept art
+风格|角色设计 character design
+风格|角色三视图 character turnaround
+风格|表情设定 expression sheet
+风格|服装设定 costume design sheet
+风格|背景美术 background art
+风格|电影海报 movie poster
+风格|杂志封面 magazine cover
+风格|专辑封面 album cover
+风格|壁纸 wallpaper
+风格|铅笔素描 pencil sketch
+风格|炭笔画 charcoal drawing
+风格|钢笔画 pen and ink drawing
+风格|彩铅 colored pencil
+风格|蜡笔画 crayon drawing
+风格|粉彩 pastel drawing
+风格|马克笔 marker illustration
+风格|水粉 gouache
+风格|丙烯画 acrylic painting
+风格|工笔画 gongbi painting
+风格|写意画 freehand Chinese painting
+风格|浮世绘 ukiyo-e
+风格|版画 printmaking
+风格|木刻 woodcut
+风格|铜版画 engraving
+风格|剪纸 paper cut art
+风格|拼贴 collage
+风格|湿壁画 fresco
+风格|彩色玻璃艺术 stained glass art
+风格|马赛克 mosaic art
+风格|陶艺 ceramic art
+风格|黏土风 clay art
+风格|纸雕 layered paper art
+风格|低多边形 low poly
+风格|体素艺术 voxel art
+风格|黏土渲染 clay render
+风格|卡通渲染 toon shading
+风格|光线追踪 ray tracing
+风格|数字绘画 digital painting
+风格|哑光绘景 matte painting
+风格|蓝晒 cyanotype
+风格|蓝图 blueprint
+风格|现实主义 realism
+风格|浪漫主义 romanticism
+风格|印象派 impressionism
+风格|后印象派 post-impressionism
+风格|表现主义 expressionism
+风格|超现实主义 surrealism
+风格|抽象艺术 abstract art
+风格|立体主义 cubism
+风格|点彩画 pointillism
+风格|波普艺术 pop art
+风格|新艺术风格 art nouveau
+风格|装饰艺术 art deco
+风格|包豪斯 Bauhaus
+风格|文艺复兴 Renaissance art
+风格|洛可可 rococo
+风格|巴洛克 baroque
+风格|哥特风 gothic style
+风格|维多利亚风 Victorian style
+风格|复古未来主义 retrofuturism
+风格|蒸汽朋克 steampunk
+风格|太阳朋克 solarpunk
+风格|废土风 post-apocalyptic style
+风格|太空歌剧 space opera
+风格|蒸汽波 vaporwave
+风格|合成波 synthwave
+风格|黑色电影 film noir
+风格|暗黑学院风 dark academia
+风格|田园风 cottagecore
+风格|梦核 dreamcore
+风格|武侠 wuxia
+风格|仙侠 xianxia
+风格|东方幻想 eastern fantasy
+风格|神话风 mythological art
+风格|魔法少女风 magical girl aesthetic
+风格|机甲风 mecha design
+风格组合|水彩肖像 watercolor depiction of portrait
+风格组合|油画肖像 oil painting of portrait
+风格组合|水墨肖像 ink wash depiction of portrait
+风格组合|铅笔素描肖像 pencil sketch of portrait
+风格组合|像素风肖像 pixel art of portrait
+风格组合|日漫风肖像 anime-style depiction of portrait
+风格组合|厚涂肖像 painterly rendering of portrait
+风格组合|线稿肖像 line drawing of portrait
+风格组合|水彩角色立绘 watercolor depiction of character illustration
+风格组合|油画角色立绘 oil painting of character illustration
+风格组合|水墨角色立绘 ink wash depiction of character illustration
+风格组合|铅笔素描角色立绘 pencil sketch of character illustration
+风格组合|像素风角色立绘 pixel art of character illustration
+风格组合|日漫风角色立绘 anime-style depiction of character illustration
+风格组合|厚涂角色立绘 painterly rendering of character illustration
+风格组合|线稿角色立绘 line drawing of character illustration
+风格组合|水彩城市夜景 watercolor depiction of city at night
+风格组合|油画城市夜景 oil painting of city at night
+风格组合|水墨城市夜景 ink wash depiction of city at night
+风格组合|铅笔素描城市夜景 pencil sketch of city at night
+风格组合|像素风城市夜景 pixel art of city at night
+风格组合|日漫风城市夜景 anime-style depiction of city at night
+风格组合|厚涂城市夜景 painterly rendering of city at night
+风格组合|线稿城市夜景 line drawing of city at night
+风格组合|水彩海滩 watercolor depiction of beach
+风格组合|油画海滩 oil painting of beach
+风格组合|水墨海滩 ink wash depiction of beach
+风格组合|铅笔素描海滩 pencil sketch of beach
+风格组合|像素风海滩 pixel art of beach
+风格组合|日漫风海滩 anime-style depiction of beach
+风格组合|厚涂海滩 painterly rendering of beach
+风格组合|线稿海滩 line drawing of beach
+风格组合|水彩雪山 watercolor depiction of snowy mountains
+风格组合|油画雪山 oil painting of snowy mountains
+风格组合|水墨雪山 ink wash depiction of snowy mountains
+风格组合|铅笔素描雪山 pencil sketch of snowy mountains
+风格组合|像素风雪山 pixel art of snowy mountains
+风格组合|日漫风雪山 anime-style depiction of snowy mountains
+风格组合|厚涂雪山 painterly rendering of snowy mountains
+风格组合|线稿雪山 line drawing of snowy mountains
+风格组合|水彩花园 watercolor depiction of flower garden
+风格组合|油画花园 oil painting of flower garden
+风格组合|水墨花园 ink wash depiction of flower garden
+风格组合|铅笔素描花园 pencil sketch of flower garden
+风格组合|像素风花园 pixel art of flower garden
+风格组合|日漫风花园 anime-style depiction of flower garden
+风格组合|厚涂花园 painterly rendering of flower garden
+风格组合|线稿花园 line drawing of flower garden
+风格组合|水彩森林 watercolor depiction of forest
+风格组合|油画森林 oil painting of forest
+风格组合|水墨森林 ink wash depiction of forest
+风格组合|铅笔素描森林 pencil sketch of forest
+风格组合|像素风森林 pixel art of forest
+风格组合|日漫风森林 anime-style depiction of forest
+风格组合|厚涂森林 painterly rendering of forest
+风格组合|线稿森林 line drawing of forest
+风格组合|水彩城堡 watercolor depiction of castle
+风格组合|油画城堡 oil painting of castle
+风格组合|水墨城堡 ink wash depiction of castle
+风格组合|铅笔素描城堡 pencil sketch of castle
+风格组合|像素风城堡 pixel art of castle
+风格组合|日漫风城堡 anime-style depiction of castle
+风格组合|厚涂城堡 painterly rendering of castle
+风格组合|线稿城堡 line drawing of castle
+风格组合|水彩书房 watercolor depiction of study room
+风格组合|油画书房 oil painting of study room
+风格组合|水墨书房 ink wash depiction of study room
+风格组合|铅笔素描书房 pencil sketch of study room
+风格组合|像素风书房 pixel art of study room
+风格组合|日漫风书房 anime-style depiction of study room
+风格组合|厚涂书房 painterly rendering of study room
+风格组合|线稿书房 line drawing of study room
+风格组合|水彩樱花庭院 watercolor depiction of cherry blossom garden
+风格组合|油画樱花庭院 oil painting of cherry blossom garden
+风格组合|水墨樱花庭院 ink wash depiction of cherry blossom garden
+风格组合|铅笔素描樱花庭院 pencil sketch of cherry blossom garden
+风格组合|像素风樱花庭院 pixel art of cherry blossom garden
+风格组合|日漫风樱花庭院 anime-style depiction of cherry blossom garden
+风格组合|厚涂樱花庭院 painterly rendering of cherry blossom garden
+风格组合|线稿樱花庭院 line drawing of cherry blossom garden
+风格组合|水彩星空 watercolor depiction of starry sky
+风格组合|油画星空 oil painting of starry sky
+风格组合|水墨星空 ink wash depiction of starry sky
+风格组合|铅笔素描星空 pencil sketch of starry sky
+风格组合|像素风星空 pixel art of starry sky
+风格组合|日漫风星空 anime-style depiction of starry sky
+风格组合|厚涂星空 painterly rendering of starry sky
+风格组合|线稿星空 line drawing of starry sky
+风格组合|水彩太空站 watercolor depiction of space station
+风格组合|油画太空站 oil painting of space station
+风格组合|水墨太空站 ink wash depiction of space station
+风格组合|铅笔素描太空站 pencil sketch of space station
+风格组合|像素风太空站 pixel art of space station
+风格组合|日漫风太空站 anime-style depiction of space station
+风格组合|厚涂太空站 painterly rendering of space station
+风格组合|线稿太空站 line drawing of space station
+风格组合|水彩古镇 watercolor depiction of ancient town
+风格组合|油画古镇 oil painting of ancient town
+风格组合|水墨古镇 ink wash depiction of ancient town
+风格组合|铅笔素描古镇 pencil sketch of ancient town
+风格组合|像素风古镇 pixel art of ancient town
+风格组合|日漫风古镇 anime-style depiction of ancient town
+风格组合|厚涂古镇 painterly rendering of ancient town
+风格组合|线稿古镇 line drawing of ancient town
+风格组合|水彩古代遗迹 watercolor depiction of ancient ruins
+风格组合|油画古代遗迹 oil painting of ancient ruins
+风格组合|水墨古代遗迹 ink wash depiction of ancient ruins
+风格组合|铅笔素描古代遗迹 pencil sketch of ancient ruins
+风格组合|像素风古代遗迹 pixel art of ancient ruins
+风格组合|日漫风古代遗迹 anime-style depiction of ancient ruins
+风格组合|厚涂古代遗迹 painterly rendering of ancient ruins
+风格组合|线稿古代遗迹 line drawing of ancient ruins
+风格组合|水彩现代建筑 watercolor depiction of modern architecture
+风格组合|油画现代建筑 oil painting of modern architecture
+风格组合|水墨现代建筑 ink wash depiction of modern architecture
+风格组合|铅笔素描现代建筑 pencil sketch of modern architecture
+风格组合|像素风现代建筑 pixel art of modern architecture
+风格组合|日漫风现代建筑 anime-style depiction of modern architecture
+风格组合|厚涂现代建筑 painterly rendering of modern architecture
+风格组合|线稿现代建筑 line drawing of modern architecture
+风格组合|水彩霓虹街道 watercolor depiction of neon street
+风格组合|油画霓虹街道 oil painting of neon street
+风格组合|水墨霓虹街道 ink wash depiction of neon street
+风格组合|铅笔素描霓虹街道 pencil sketch of neon street
+风格组合|像素风霓虹街道 pixel art of neon street
+风格组合|日漫风霓虹街道 anime-style depiction of neon street
+风格组合|厚涂霓虹街道 painterly rendering of neon street
+风格组合|线稿霓虹街道 line drawing of neon street
+风格组合|水彩海浪 watercolor depiction of ocean waves
+风格组合|油画海浪 oil painting of ocean waves
+风格组合|水墨海浪 ink wash depiction of ocean waves
+风格组合|铅笔素描海浪 pencil sketch of ocean waves
+风格组合|像素风海浪 pixel art of ocean waves
+风格组合|日漫风海浪 anime-style depiction of ocean waves
+风格组合|厚涂海浪 painterly rendering of ocean waves
+风格组合|线稿海浪 line drawing of ocean waves
+风格组合|水彩花束 watercolor depiction of bouquet
+风格组合|油画花束 oil painting of bouquet
+风格组合|水墨花束 ink wash depiction of bouquet
+风格组合|铅笔素描花束 pencil sketch of bouquet
+风格组合|像素风花束 pixel art of bouquet
+风格组合|日漫风花束 anime-style depiction of bouquet
+风格组合|厚涂花束 painterly rendering of bouquet
+风格组合|线稿花束 line drawing of bouquet
+风格组合|水彩静物 watercolor depiction of still life
+风格组合|油画静物 oil painting of still life
+风格组合|水墨静物 ink wash depiction of still life
+风格组合|铅笔素描静物 pencil sketch of still life
+风格组合|像素风静物 pixel art of still life
+风格组合|日漫风静物 anime-style depiction of still life
+风格组合|厚涂静物 painterly rendering of still life
+风格组合|线稿静物 line drawing of still life
+风格组合|水彩山谷 watercolor depiction of valley
+风格组合|油画山谷 oil painting of valley
+风格组合|水墨山谷 ink wash depiction of valley
+风格组合|铅笔素描山谷 pencil sketch of valley
+风格组合|像素风山谷 pixel art of valley
+风格组合|日漫风山谷 anime-style depiction of valley
+风格组合|厚涂山谷 painterly rendering of valley
+风格组合|线稿山谷 line drawing of valley
+风格组合|水彩天空之城 watercolor depiction of sky city
+风格组合|油画天空之城 oil painting of sky city
+风格组合|水墨天空之城 ink wash depiction of sky city
+风格组合|铅笔素描天空之城 pencil sketch of sky city
+风格组合|像素风天空之城 pixel art of sky city
+风格组合|日漫风天空之城 anime-style depiction of sky city
+风格组合|厚涂天空之城 painterly rendering of sky city
+风格组合|线稿天空之城 line drawing of sky city
+风格组合|水彩龙巢 watercolor depiction of dragon nest
+风格组合|油画龙巢 oil painting of dragon nest
+风格组合|水墨龙巢 ink wash depiction of dragon nest
+风格组合|铅笔素描龙巢 pencil sketch of dragon nest
+风格组合|像素风龙巢 pixel art of dragon nest
+风格组合|日漫风龙巢 anime-style depiction of dragon nest
+风格组合|厚涂龙巢 painterly rendering of dragon nest
+风格组合|线稿龙巢 line drawing of dragon nest
+风格组合|水彩咖啡馆 watercolor depiction of cafe
+风格组合|油画咖啡馆 oil painting of cafe
+风格组合|水墨咖啡馆 ink wash depiction of cafe
+风格组合|铅笔素描咖啡馆 pencil sketch of cafe
+风格组合|像素风咖啡馆 pixel art of cafe
+风格组合|日漫风咖啡馆 anime-style depiction of cafe
+风格组合|厚涂咖啡馆 painterly rendering of cafe
+风格组合|线稿咖啡馆 line drawing of cafe
+风格组合|水彩未来都市 watercolor depiction of futuristic city
+风格组合|油画未来都市 oil painting of futuristic city
+风格组合|水墨未来都市 ink wash depiction of futuristic city
+风格组合|铅笔素描未来都市 pencil sketch of futuristic city
+风格组合|像素风未来都市 pixel art of futuristic city
+风格组合|日漫风未来都市 anime-style depiction of futuristic city
+风格组合|厚涂未来都市 painterly rendering of futuristic city
+风格组合|线稿未来都市 line drawing of futuristic city
+风格组合|水彩竹林 watercolor depiction of bamboo forest
+风格组合|油画竹林 oil painting of bamboo forest
+风格组合|水墨竹林 ink wash depiction of bamboo forest
+风格组合|铅笔素描竹林 pencil sketch of bamboo forest
+风格组合|像素风竹林 pixel art of bamboo forest
+风格组合|日漫风竹林 anime-style depiction of bamboo forest
+风格组合|厚涂竹林 painterly rendering of bamboo forest
+风格组合|线稿竹林 line drawing of bamboo forest
+色彩|柔和粉彩 pastel colors
+色彩|粉蓝色调 pink and blue palette
+色彩|暮色渐变 twilight gradient
+色彩|莫兰迪色 muted grayish palette
+色彩|淡雅色调 delicate colors
+色彩|宝石色调 jewel tones
+色彩|大地色 earth tones
+色彩|糖果色 candy colors
+色彩|霓虹色 neon colors
+色彩|日落色调 sunset palette
+色彩|金蓝配色 gold and blue palette
+色彩|黑金配色 black and gold palette
+色彩|红黑配色 red and black palette
+色彩|青绿山水色 blue-green palette
+色彩|水墨灰阶 ink grayscale
+色彩|单色调 monochromatic palette
+色彩|双色调 duotone
+色彩|互补色 complementary colors
+色彩|邻近色 analogous colors
+色彩|三角色 triadic colors
+色彩|选择性色彩 selective color
+色彩|局部点色 accent color
+色彩|通透色彩 luminous colors
+色彩|褪色 faded colors
+色彩|复古棕褐 sepia
+色彩|渐变色 color gradient
+色彩|高对比 high contrast
+色彩|低对比 low contrast
+色彩|冷色暗部 cool shadows
+色彩|暖色高光 warm highlights
+氛围|蓝紫色调 blue and purple tones
+氛围|冷色调 cool tones
+氛围|暖色调 warm tones
+氛围|青橙色调 teal and orange
+氛围|低饱和 muted colors
+氛围|高饱和 vibrant colors
+氛围|黑白 monochrome
+氛围|梦幻 dreamy
+氛围|宁静 serene
+氛围|孤独 lonely
+氛围|浪漫 romantic
+氛围|神秘 mysterious
+氛围|史诗感 epic
+氛围|怀旧 nostalgic
+氛围|空灵 ethereal
+氛围|温馨 cozy
+氛围|治愈 soothing
+氛围|轻松 relaxed mood
+氛围|慵懒 lazy afternoon mood
+氛围|悠闲 leisurely
+氛围|清新 fresh atmosphere
+氛围|清冷 cool and distant mood
+氛围|安详 peaceful
+氛围|静谧寂夜 quiet night
+氛围|庄严 solemn
+氛围|肃穆 reverent
+氛围|神圣 sacred
+氛围|神秘幽深 enigmatic
+氛围|诡异 eerie
+氛围|压抑 oppressive
+氛围|紧张感 tense atmosphere
+氛围|戏剧性 dramatic
+氛围|激烈 intense
+氛围|悲壮 tragic grandeur
+氛围|史诗奇幻 epic fantasy
+氛围|壮丽 majestic
+氛围|喜庆 festive
+氛围|欢快 cheerful
+氛围|俏皮 playful
+氛围|活力 energetic
+氛围|自由 carefree
+氛围|温柔氛围 tender mood
+氛围|甜蜜 sweet mood
+氛围|惆怅 wistful
+氛围|伤感 sorrowful
+氛围|离别 farewell mood
+氛围|希望 hopeful
+氛围|奇妙 whimsical
+氛围|童话感 fairy tale atmosphere
+氛围|超现实氛围 surreal atmosphere
+氛围|宁静空旷 tranquil emptiness
+氛围|奢华 luxurious
+氛围|简朴 rustic
+氛围|古朴 antique atmosphere
+材质|棉布 cotton fabric
+材质|亚麻 linen
+材质|羊毛 wool
+材质|羊绒 cashmere
+材质|针织纹理 knit texture
+材质|牛仔布 denim
+材质|皮革 leather
+材质|麂皮 suede
+材质|天鹅绒 velvet
+材质|薄纱 tulle
+材质|雪纺 chiffon
+材质|缎面 satin
+材质|粗花呢 tweed
+材质|毛绒 plush fabric
+材质|网纱 mesh fabric
+材质|皮草 fur trim
+材质|金属 metal
+材质|黄金 gold
+材质|白银 silver
+材质|黄铜 brass
+材质|青铜 bronze
+材质|铜 copper
+材质|铁 iron
+材质|不锈钢 stainless steel
+材质|磨砂玻璃 frosted glass
+材质|透明玻璃 clear glass
+材质|水晶 crystal
+材质|玉石 jade
+材质|珍珠 pearl
+材质|珐琅 enamel
+材质|瓷器 porcelain
+材质|陶土 terracotta
+材质|木纹 wood grain
+材质|竹编 woven bamboo
+材质|大理石 marble
+材质|花岗岩 granite
+材质|砂岩 sandstone
+材质|混凝土 concrete
+材质|砖墙 brick wall
+材质|纸张纹理 paper texture
+材质|羊皮纸 parchment
+材质|镜面 polished mirror finish
+材质|哑光 matte finish
+材质|亮面 glossy finish
+材质|半透明 translucent
+材质|虹彩 iridescent
+材质|拉丝金属 brushed metal
+材质|磨损边缘 worn edges
+材质|锈迹 rust
+材质|水滴 water droplets
+材质|玻璃反光 glass reflections
+细节|精细细节 highly detailed
+细节|精细纹理 fine textures
+细节|清晰焦点 sharp focus
+细节|精致五官 detailed face
+细节|精细发丝 detailed hair
+细节|真实肤质 natural skin texture
+细节|精细背景 detailed background
+细节|杰作 masterpiece
+细节|最佳质量 best quality
+细节|花瓣飞舞 falling petals
+细节|落叶 falling leaves
+细节|涟漪 ripples
+细节|倒影 reflection
+细节|光点 glowing particles
+细节|水花 splashing water
+细节|闪电 lightning
+细节|细线条 fine linework
+细节|粗轮廓 bold outlines
+细节|彩色线稿 colored outlines
+细节|无线稿 lineless art
+细节|干净线条 clean lines
+细节|流畅线条 smooth lines
+细节|交叉排线 crosshatching
+细节|排线 hatching
+细节|干笔 dry brush
+细节|湿画法 wet-on-wet
+细节|厚重笔触 impasto
+细节|可见笔触 visible brushstrokes
+细节|柔和笔触 soft brushwork
+细节|柔和过渡 smooth gradients
+细节|清晰边缘 crisp edges
+细节|边缘虚化 soft edges
+细节|皮肤纹理 skin texture
+细节|衣褶 fabric folds
+细节|风吹衣摆 windblown clothes
+细节|发丝细节 individual hair strands
+细节|眼睫细节 detailed eyelashes
+细节|唇部高光 glossy lips
+细节|精细手部 detailed hands
+细节|自然手势 natural hand gesture
+细节|正确比例 accurate proportions
+细节|清晰轮廓 readable silhouette
+细节|景深层次 atmospheric perspective
+细节|雨丝 rain streaks
+细节|飞溅水滴 splashing droplets
+细节|漂浮花粉 floating pollen
+细节|细小光粒 tiny light particles
+细节|火星飞溅 flying sparks
+细节|火焰 flames
+细节|烟雾 smoke
+细节|雾气 vapor
+细节|冰晶 ice crystals
+细节|碎玻璃 broken glass
+细节|落樱 falling cherry blossoms
+负面|低质量 low quality
+负面|模糊 blurry
+负面|噪点 noise
+负面|像素化 pixelated
+负面|结构异常 bad anatomy
+负面|手部异常 bad hands
+负面|多余手指 extra fingers
+负面|手指缺失 missing fingers
+负面|手指融合 fused fingers
+负面|肢体重复 extra limbs
+负面|五官扭曲 distorted face
+负面|头部裁切 cropped head
+负面|重复人物 duplicate person
+负面|水印 watermark
+负面|文字 text
+负面|签名 signature
+负面|标志 logo
+负面|过曝 overexposed
+负面|欠曝 underexposed
+负面|龙角裁切 cropped horns
+负面|多余书本 multiple books
+负面|多余杯子 multiple cups
+负面|重复物品 duplicate objects
+负面|全身远景 distant full-body shot
+负面|远景构图 wide shot
+负面|可见双手 visible hands
+负面|西式石拱门 European stone arches
+负面|正脸构图 front view
+负面|取景框 viewfinder
+负面|相机叠层 camera overlay
+负面|画面边框 border
+负面|四角标记 corner marks
+负面|界面元素 UI elements
+负面|极低质量 worst quality
+负面|低分辨率 lowres
+负面|压缩痕迹 JPEG artifacts
+负面|色带 color banding
+负面|过度锐化 oversharpened
+负面|失焦 out of focus
+负面|色彩溢出 color bleeding
+负面|过饱和 oversaturated
+负面|灰雾感 washed out colors
+负面|过度磨皮 over-smoothed skin
+负面|塑料皮肤 plastic skin
+负面|不自然阴影 unnatural shadows
+负面|错误透视 incorrect perspective
+负面|地平线倾斜 tilted horizon
+负面|背景杂乱 cluttered background
+负面|重复背景 repeating background
+负面|重复图案 repetitive patterns
+负面|解剖错误 anatomical errors
+负面|身体比例失调 bad proportions
+负面|长脖子 long neck
+负面|脖子扭曲 twisted neck
+负面|断腕 broken wrist
+负面|手腕扭曲 twisted wrists
+负面|手指变形 deformed fingers
+负面|手指数错误 wrong finger count
+负面|手指过长 elongated fingers
+负面|多余手臂 extra arms
+负面|缺少手臂 missing arms
+负面|多余腿 extra legs
+负面|缺少腿 missing legs
+负面|多余手 extra hands
+负面|悬空手 detached hands
+负面|双手粘连 fused hands
+负面|肢体融合 fused limbs
+负面|多余头部 extra head
+负面|重复面孔 duplicate face
+负面|五官不对称 asymmetrical face
+负面|眼睛错位 misaligned eyes
+负面|斜视 crossed eyes
+负面|空洞眼睛 lifeless eyes
+负面|多余眼睛 extra eyes
+负面|扭曲嘴巴 distorted mouth
+负面|脚部异常 bad feet
+负面|脚部裁切 cropped feet
+负面|手部裁切 cropped hands
+负面|耳朵变形 malformed ears
+负面|物体穿模 intersecting objects
+负面|悬浮物体 floating objects
+负面|道具变形 deformed props
+负面|重复食物 duplicated food
+负面|多余餐具 extra utensils
+负面|多余托盘 extra trays
+负面|多余人物 extra people
+负面|边缘光晕 halo artifacts
+负面|二维码 QR code
+负面|字幕 subtitles
+负面|对话框 speech bubble
+负面|乱码 illegible text
+负面|画师署名 artist name
+负面|用户名 username
+负面|日期戳 date stamp
+负面|黑边 black bars
+负面|拼图 collage layout

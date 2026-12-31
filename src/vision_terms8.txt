@@ -1,0 +1,472 @@
+﻿# 分类|中文|标准英文|同义表达，分号分隔。已有标准词优先。
+动作|直视镜头|looking at viewer|looking at camera;looking into camera;looking into the camera;looking at the camera;looks at the camera;direct gaze at camera;gazing at viewer;gazing at the viewer;gazing at the camera;looking at the viewer;looking directly at viewer;looking straight at the viewer;looking directly at the camera;looking directly into the camera;looking directly at camera;eyes on camera;eye contact with viewer;direct eye contact;eyes looking at the viewer;making eye contact with the viewer;gaze directed at camera;gaze directed toward the viewer;eyes looking directly into the camera
+视线|看向左侧|looking left|looking to the left;gazing left;looking towards the left;looking toward image left;eyes looking left;eyes directed to the left;looking toward the left;gaze directed left;looking to image left
+视线|看向右侧|looking right|looking to the right;gazing right;looking towards the right;looking toward image right;eyes looking right;eyes directed to the right;looking toward the right;gaze directed right;looking to image right
+视线|看向远方|gazing into the distance|gazing into distance;looking into distance;looking into the distance;looking far away
+视线|向下看|looking down|gazing down;looking downward;looking downwards
+视线|向上看|looking upward|looking up;looking upwards;gazing up
+视线|看向窗外|looking out the window|looking out of the window;gazing out the window
+视线|目光柔和|soft gaze|gentle gaze;tender gaze
+表情|浅笑|slight smile|faint smile;subtle smile;smiling slightly;small smile;slightly smiling
+表情|温柔微笑|gentle smile|soft smile;smiling gently;smiling softly
+表情|微笑|smile|smiling
+表情|平静|calm expression|serene expression;peaceful expression;calm face
+表情|抿嘴笑|closed-mouth smile|smiling with closed mouth;closed lip smile
+表情|闭眼|closed eyes|eyes closed;both eyes closed
+表情|睁眼|open eyes|eyes open;both eyes open
+姿态|面向镜头|facing camera|facing the camera;facing forward;facing viewer;facing the viewer;front facing
+姿态|面向左侧|facing left|facing image left;facing to the left;face turned left
+姿态|面向右侧|facing right|facing image right;facing to the right;face turned right
+姿态|向左歪头|head tilted left|head tilted to the left;head tilted toward image left;head tilted towards image left;head tilt to the left;head tilting to the left;head tilted to image left;head tilted to the viewer's left;head angled toward image left
+姿态|向右歪头|head tilted right|head tilted to the right;head tilted toward image right;head tilted towards image right;head tilt to the right;head tilting to the right;head tilted to image right;head tilted to the viewer's right;head angled toward image right
+姿态|轻微歪头|slight head tilt|head slightly tilted;slightly tilted head
+姿态|歪头|head tilt|tilted head;head tilted;tilting head
+姿态|身体前倾|leaning forward|leaning forwards;body leaning forward;leaning toward the viewer;leaning slightly forward;upper body leaning forward;torso leaning forward
+姿态|侧身站立|standing sideways|standing side on;standing in profile;side standing still
+姿态|坐姿|seated|sitting down
+姿态|放松姿势|relaxed posture|relaxed pose
+手势|手靠脸颊|hand on cheek|hand resting on cheek;hand resting against cheek;hand against cheek;hand touching cheek;one hand on cheek;hand resting on the cheek;hand on her cheek;hand on his cheek
+手势|手掌托脸|cheek resting on palm|cheek on palm;palm supporting cheek;resting cheek on palm;cheek resting in palm;resting her cheek on the palm of her hand;cheek supported by palm;cheek supported by the palm;cupping cheek in palm;resting cheek in palm;supporting cheek with palm
+手势|用手支着脸颊|cheek resting on hand|resting cheek on hand;hand supporting cheek;resting face on hand;face resting on hand;supporting cheek with one hand;resting cheek on one hand;cheek supported by one hand;resting her cheek on one hand;resting his cheek on one hand
+手势|手托下巴|hand under chin|hand resting under chin;hand gently resting under chin;hand beneath chin
+动作|托腮|resting chin on hand|chin resting on hand;chin on hand;hand supporting chin
+手势|拳头托腮|chin resting on fist|chin on fist;resting chin on fist
+手势|双手在画外|hands out of frame|hands outside the frame;both hands out of frame
+手势|伸出食指|extended index finger|index finger extended;index finger outstretched
+手势|指向左侧|pointing left|pointing to the left;pointing toward image left;pointing towards the left;pointing toward the left;pointing to image left;index finger pointing left
+手势|指向右侧|pointing right|pointing to the right;pointing toward image right;pointing towards the right;pointing toward the right;pointing to image right;index finger pointing right
+动作|阅读书籍|reading a book|reading book;reading an open book;reading from an open book;reading from a book
+动作|弹钢琴|playing piano|playing the piano
+动作|弹吉他|playing guitar|playing the guitar
+动作|奔跑|running|in a running pose
+构图|头肩特写|head and shoulders close-up|tight head and shoulders close-up;close-up of head and shoulders;head and shoulder close up;head and shoulders shot;head and shoulders portrait;head and shoulders;head & shoulders close up;close up of the head and shoulders;close shot of head and shoulders;head and shoulders framing
+构图|面部特写|facial close-up|face close up;close up of the face;close up on face;closeup of face;tight close up of the face;tight close up of face
+构图|大特写|extreme close-up|extreme closeup;very tight close up
+构图|特写|close-up|closeup;close up shot
+构图|腰部以上|waist-up|waist up shot;waist up portrait;from the waist up
+构图|胸部以上|chest-up shot|chest up;from chest up;bust shot
+构图|上半身|upper body|upper body shot;upper body portrait
+构图|全身|full body|full body shot;full length portrait;full body view
+构图|中近景|medium close-up|medium closeup;medium close up shot
+构图|中景|medium shot|mid shot
+构图|平视|eye level|eye level composition;eye level angle;eye level shot;at eye level;eye level view;eye level camera;shot at eye level;camera at eye level;eye level framing
+构图|居中|centered composition|centred composition;central composition;center composition
+构图|人物居中|subject centered|centered subject;character centered;centered character;subject in the center;subject in center;subject centred;character in the center;centrally positioned subject
+构图|面部居中|centered face|face centered;face centred;face in the center
+构图|人物居左|subject on the left|subject on left;left aligned subject;character on the left;character occupies left side of frame;subject positioned on the left
+构图|人物居右|subject on the right|subject on right;right aligned subject;character on the right;character occupies right side of frame;subject positioned on the right
+构图|四分之三侧面|three-quarter view|three quarters view;3/4 view;three quarter angle;three quarter face view
+构图|侧面|profile|side profile;profile view;side view of face
+构图|对称|symmetrical composition|symmetric composition;symmetrical framing
+构图|浅景深|shallow depth of field|shallow dof;shallow focus
+构图|背景虚化|blurry background|blurred background;background blur;out of focus background;background out of focus;defocused background;softly blurred background;background blurred;background is out of focus;soft background blur;background softly blurred
+构图|前景虚化|blurred foreground|blurry foreground;foreground blur
+构图|背景光斑|bokeh|background bokeh;bokeh background
+构图|主体清晰|sharp subject|subject in focus;subject in sharp focus;sharp focus on subject
+构图|主体占大部分画面|subject fills most of the frame|occupies most of frame;fills most of the frame;subject occupies most of the frame
+光影|暖色逆光照明|warm backlight|warm light from behind;warm lighting from behind;warm backlighting
+光影|柔和正面光|soft frontal lighting|frontal soft light;soft frontal light;soft front lighting;soft light from the front;frontal soft lighting;soft light illuminating the face from the front;soft light coming from the front
+光影|正面光|front lighting|frontal lighting;frontal light;front light
+光影|柔光|soft lighting|soft light;gentle lighting
+光影|柔和日光|soft sunlight|gentle sunlight
+光影|暖光|warm lighting|warm light;warm illumination
+光影|冷光|cool lighting|cool light;cold lighting
+光影|侧光|side lighting|side light;side lit
+光影|逆光|backlighting|backlight;backlit;back lighting;light from behind;light coming from behind;lit from behind
+光影|右后方逆光|backlight from rear right|backlighting from the right rear;backlight from behind on the right;backlit from the right;backlighting from the back right
+光影|左后方逆光|backlight from rear left|backlighting from the left rear;backlight from behind on the left;backlit from the left;backlighting from the back left
+光影|轮廓光|rim lighting|rim light;edge lighting;rim lit
+光影|发丝轮廓光|rim-lit hair|rim light on hair;rim lighting on hair;rim light on the hair
+光影|柔和阴影|soft shadows|soft shadow;gentle shadows
+光影|柔和渐变阴影|smooth shadow gradients|smooth gradient shadows;soft shadow gradients
+光影|星光反射|starlight reflections|reflected starlight;reflections of starlight
+光影|月光反射|moonlight reflections|reflected moonlight;reflections of moonlight
+光影|暖阳|warm sunlight|warm sunshine
+光影|自然光|natural light|natural lighting
+光影|窗光|window light|light from the window;light through the window
+光影|电影布光|cinematic lighting|cinematic light
+光影|体积光|volumetric lighting|volumetric light
+细节|渐变着色|gradient shading|graduated shading;shading with gradients
+细节|细线条|fine linework|fine lines;fine line art;thin linework;delicate linework;fine line drawing
+细节|清晰线稿|clean line art|clean lineart;clean linework
+细节|光滑着色|smooth shading|smoothly shaded
+细节|柔和着色|soft shading|softly shaded
+风格|日系动漫|anime style|japanese anime style;japanese anime;anime;anime art;anime illustration;japanese anime illustration;anime style illustration;anime art style
+风格|赛璐璐着色|cel shading|cel shaded;cell shading;cel shaded style
+风格|水彩|watercolor|watercolor painting;watercolour painting;watercolor style;watercolour;watercolour style
+风格|数字插画|digital illustration|digital illustration style
+风格|写实照片|realistic photography|photorealistic photography
+色彩|高饱和|vibrant colors|high saturation;high saturation colors;highly saturated colors;high color saturation;saturated colors;highly saturated palette
+色彩|低饱和|muted colors|low saturation;low saturation colors;low color saturation;desaturated colors
+色彩|鲜艳配色|vibrant colors|vivid colors;vibrant color palette;vivid color palette
+色彩|粉蓝色调|pink and blue palette|pink blue palette;pink and blue color palette
+色彩|暖色调|warm tones|warm color palette;warm colors;warm palette
+色彩|冷色调|cool tones|cool color palette;cool colors;cool palette
+色彩|深蓝色调|deep blue palette|deep blue tones;dark blue palette
+色彩|柔和粉彩|pastel colors|pastel palette;pastel color palette;soft pastel colors
+时节|星空|starry sky|star filled sky;sky full of stars;sky filled with stars
+时节|星夜|starry night sky|star filled night sky;night sky filled with stars
+时节|夜空|night sky|nighttime sky
+时节|星星|stars|twinkling stars
+时节|新月|crescent moon|crescent
+时节|满月|full moon
+时节|夜间|nighttime|at night;night time
+自然|水面|water surface|surface of the water
+自然|水域|water
+自然|远处丘陵|distant hills|hills in the distance
+自然|远方山脉|distant mountains|mountains in the distance
+自然|星云|nebula
+自然|水中倒影|water reflection|water reflections;reflections in the water;reflections on water
+自然|树影轮廓|tree silhouettes|silhouettes of trees
+建筑|古典庭院|classical courtyard|classical style courtyard
+建筑|拱门|archway|archways;arches;arch
+建筑|石柱|stone columns|stone pillars
+建筑|石拱门|stone arches|stone archways
+建筑|古典柱廊|classical colonnade|classical columned architecture
+建筑|古代遗迹|ancient ruins
+建筑|阳台|balcony
+建筑|庭院|courtyard
+建筑|落地窗|floor-to-ceiling windows|floor to ceiling window
+室内|玻璃陈列柜|glass display case|glass display cabinet;glass showcase
+室内|窗边|by the window|beside a window;next to the window
+室内|木桌|wooden table
+室内|书架|bookshelf|bookshelves
+室内场景|咖啡馆|cafe|coffee shop;café
+场景|街道|street
+场景|海岸沙滩|beach|sandy beach
+场景|都市轮廓|city skyline
+场景|城市街景|city street|urban street
+场景|湖畔|lakeside
+场景|树林|forest
+场景|庭院花园|garden courtyard
+花木|樱花|cherry blossoms|sakura blossoms;cherry blossom
+细节|飘落的樱花瓣|falling cherry blossom petals|falling cherry blossoms;cherry blossoms falling
+烘焙|面包店|bakery|bake shop;bakery shop
+烘焙|草莓挞|strawberry tart
+烘焙|牛角包|croissant
+烘焙|面包|bread
+烘焙|蛋糕|cake
+烘焙|糕点|pastry|pastries
+烘焙|松饼蛋糕|muffin
+烘焙|烤面包卷|bread roll
+烘焙|甜甜圈|doughnuts|donuts
+烘焙|玻璃展示柜|glass pastry display case|pastry display case;glass bakery display case
+物品|托盘|tray
+物品|夹子|tongs
+物品|书本|book
+物品|摊开的书|open book
+物品|咖啡杯|coffee cup|cup of coffee
+物品|茶具|tea set
+物品|雨伞|umbrella
+物品|相机|camera
+物品|花束|bouquet|bouquet of flowers
+细节|面部可见|face|character's face;subject's face
+细节|脸颊可见|cheek|cheeks
+细节|手部可见|hand|hands
+细节|颈部可见|neck|partial neck
+细节|肩部可见|shoulder|shoulders
+细节|上臂可见|upper arm|upper arms
+细节|手臂可见|arm|arms
+细节|腿部可见|leg|legs
+细节|下巴可见|chin
+细节|眼睛可见|eyes
+细节|嘴部可见|mouth
+细节|鼻子可见|nose
+细节|手指可见|fingers
+细节|脚部可见|feet
+细节|躯干可见|torso
+细节|腰部可见|waist
+细节|左手|left hand
+细节|右手|right hand
+细节|食指|index finger
+时节|夜晚|night
+时节|黄昏|dusk
+时节|清晨|early morning
+时节|白天|daytime
+时节|正午|noon
+时节|日出|sunrise
+时节|月亮|moon
+时节|蓝天|blue sky
+时节|白云|white clouds
+时节|多云天空|cloudy sky
+时节|下雨|rain|rainfall;raining
+时节|下雪|falling snow|snowing;snowfall
+时节|小雨|light rain|drizzle
+时节|晨雾|morning mist
+时节|春季|spring
+时节|夏季|summer
+时节|秋季|autumn
+时节|冬季|winter
+自然|群山|mountains
+自然|雪山远景|snow-capped mountains|snowy mountains
+自然|远方山峰|distant peaks
+自然|湖泊|lake
+自然|海洋|ocean
+自然|海面|sea surface
+自然|波浪|waves|ocean waves
+自然|河流|river
+自然|天空|sky
+自然|云朵|clouds
+自然|石头|rocks
+自然|瀑布|waterfall
+自然|远处树木|distant trees
+自然|地平线|horizon
+花木|花朵|flowers
+花木|绿色植物|green plants
+花木|树木|trees
+花木|花瓣|petals
+花木|樱花树|cherry tree|cherry blossom tree
+花木|玫瑰|roses
+花木|树叶|leaves
+场景|街灯|street lights|streetlights
+场景|雨夜街头|rainy street at night|rainy night street
+场景|都市夜景|cityscape at night|night cityscape
+场景|城市建筑|city buildings
+场景|木栈道|wooden boardwalk
+场景|公园长椅|park bench
+场景|铁轨|railway tracks|train tracks
+场景|城市公园|city park
+场景|步行道路|path
+建筑|栏杆|railing
+建筑|窗户|window
+建筑|大窗|large window
+建筑|木质地面|wooden floor
+建筑|玻璃窗|glass window
+建筑|木制房屋|wooden house
+建筑|木质建筑|wooden architecture
+建筑|石墙|stone wall
+建筑|石阶|stone steps
+建筑|石桥|stone bridge
+建筑|建筑物|building
+建筑|日式建筑|japanese architecture
+建筑|古典建筑|classical architecture
+室内|桌子|table
+室内|椅子|chair
+室内|货架|shelf|shelves
+室内|柜台|counter
+室内|桌面|tabletop
+室内|挂灯|pendant light
+室内|枝形吊灯|chandelier
+室内|台灯|desk lamp
+室内|壁灯|wall lamp
+室内|木制家具|wooden furniture
+室内场景|面包店内|bakery interior|inside a bakery;interior of a bakery
+室内场景|咖啡馆内|cafe interior|inside a cafe;interior of a cafe
+室内场景|温馨咖啡馆|cozy cafe|cosy cafe
+室内场景|图书馆|library
+室内场景|音乐厅|concert hall
+室内场景|明亮室内|bright interior
+物品|玻璃杯|drinking glass
+物品|马克杯|mug
+物品|杯子|cup
+物品|茶杯|teacup|tea cup
+物品|茶壶|teapot
+物品|盘子|plate
+物品|钢笔|fountain pen
+物品|画架|easel
+物品|白纸|white paper
+物品|画笔|paintbrush
+物品|背包|backpack
+物品|耳机|headphones
+物品|灯笼|lantern
+物品|花瓶|vase
+物品|气球|balloon
+餐饮|咖啡|coffee
+餐饮|茶|tea
+餐饮|拉花|latte art
+餐饮|蒸汽|steam
+烘焙|各式糕点|assorted pastries|various pastries;variety of pastries
+烘焙|各式面包|assorted breads|various breads
+烘焙|面包展示柜|bread display case
+烘焙|草莓蛋糕|strawberry cake
+烘焙|奶油蛋糕|cream cake
+烘焙|巧克力蛋糕|chocolate cake
+乐器|钢琴|piano
+乐器|三角钢琴|grand piano
+乐器|黑色三角钢琴|black grand piano
+乐器|琴键|piano keys|piano keyboard
+乐器|乐谱|sheet music
+乐器|小提琴|violin
+乐器|吉他|guitar
+动作|演奏小提琴|playing violin|playing the violin
+动作|双手弹琴|playing piano with both hands|playing the piano with both hands
+手势|双手放在琴键上|both hands on piano keys|hands on the piano keys;both hands on the piano keys
+手势|双手捧书|holding a book with both hands|holding book with both hands;holding a book in both hands;both hands holding a book;both hands holding the book
+手势|双手捧杯|holding a cup with both hands|holding a cup in both hands
+手势|手持雨伞|holding an umbrella|holding umbrella
+手势|手持书本|holding a book|holding book
+手势|手持咖啡|holding a coffee cup|holding coffee cup
+手势|手持托盘|holding a tray|holding tray
+手势|手持面包夹|holding tongs|holding bread tongs
+手势|指向糕点|pointing at pastries|pointing at the pastries
+手势|指向面包|pointing at bread|pointing at the bread
+手势|指向牛角包|pointing at a croissant|pointing at the croissant
+手势|手伸向前方|reaching forward
+动作|行走|walking|walking forward
+动作|站姿|standing|standing still
+动作|坐着|sitting
+动作|跳跃|jumping
+动作|写字|writing
+动作|画画|painting a picture
+动作|奔向镜头|running towards viewer|running toward the camera;running towards the camera
+姿态|坐在桌前|sitting at a table|seated at a table;sitting at the table
+姿态|坐在窗边|sitting by the window|seated by the window
+姿态|靠着栏杆|leaning against railing|leaning on a railing;leaning on the railing
+姿态|背对观众|back facing viewer|facing away from the viewer
+光影|柔和窗光|soft window light|soft window lighting
+光影|温暖逆光|warm backlighting|warm backlight
+光影|柔和月光|soft moonlight
+光影|阳光透窗|sunlight through the window|sunlight streaming through the window
+光影|霓虹灯光|neon lighting
+光影|霓虹倒影|neon reflections
+光影|玻璃反射|glass reflections|reflections on glass
+光影|斑驳光影|dappled light
+光影|明亮高光|bright highlights
+光影|脸颊高光|cheek highlights
+光影|日落光线|sunset lighting|sunset light
+色彩|金黄色调|golden tones
+色彩|蓝紫配色|blue and purple palette|blue purple palette
+色彩|柔和配色|soft colors|soft color palette
+色彩|低饱和配色|muted colors|muted palette
+细节|赛璐璐阴影|cel-shaded shadows
+细节|硬边阴影|hard-edged shadows
+细节|细腻纹理|detailed textures
+细节|柔和笔触|soft brushwork|soft brush strokes;soft brushstrokes
+风格|厚涂风格|painterly style|painterly illustration
+风格|油画风格|oil painting style
+风格|写实风格|realistic style
+风格|半写实风格|semi-realistic style|semi realistic illustration
+风格|动漫上色|anime coloring
+风格|电影质感|cinematic style
+手势|前景手托盘|foreground hand holding a tray|foreground hand holding tray;foreground hand carrying a tray;another hand holding the tray;viewer’s hand holding a tray;a hand from the foreground holding a tray;tray held by a foreground hand;the viewer's hand holding a tray
+手势|前景手托住盘子|foreground hand supporting the tray|tray supported by a foreground hand;foreground hand supporting a tray
+手势|前景手拿杯子|foreground hand holding a cup|foreground hand holding cup;viewer’s hand holding a cup
+手势|手指指向展示柜|pointing at the display case|pointing at a display case;pointing at display case
+手势|画面左侧手指向左|hand on the left pointing left|hand on image left pointing left
+手势|画面右侧手指向右|hand on the right pointing right|hand on image right pointing right
+手势|单手扶住托盘边缘|hand touching tray rim|hand touching the tray rim;hand resting on the edge of the tray
+手势|指尖触碰玻璃|fingertips touching glass|fingertips touching the glass
+物品位置|托盘上放着夹子|tongs on the tray|tongs resting on a tray;tongs on a tray;tongs on tray;tongs lying on the tray;tongs placed on the tray
+物品位置|前景托盘|tray in the foreground|foreground tray
+物品位置|右下方的托盘|tray in the lower right|tray at bottom right;tray in the bottom right
+物品位置|左下方的托盘|tray in the lower left|tray at bottom left;tray in the bottom left
+物品位置|右侧栏杆上的茶具|tea set on the right railing|tea set on right railing
+物品位置|桌上摊开的书|open book on the table|open book on table;open book on a table
+物品位置|放在桌上的咖啡杯|coffee cup on the table|coffee cup on table;a cup of coffee on the table
+手势|从右下角伸入的手|hand entering from the bottom right|hand entering from bottom right;hand entering from the lower right;foreground hand from the lower right
+场景|舞厅|ballroom
+室内场景|大型舞厅|grand ballroom
+室内场景|舞池|dance floor
+室内场景|宴会厅|banquet hall
+建筑|巴洛克风格|baroque style
+室内|金色枝形吊灯|golden chandelier
+光影|舞台灯光|stage lighting
+光影|暖色微光|warm glow
+其他主体|人群|crowd
+其他主体|背景人群|background crowd
+其他主体|观众席上的观众|seated audience
+其他主体|一对舞伴|dancing couple
+姿态|面对面站立|standing face to face
+姿态|背靠背站立|standing back to back
+姿态|并肩站立|standing side by side
+姿态|并排坐着|sitting side by side
+动作|并肩行走|walking side by side
+动作|双手合拢|hands together
+动作|挽着手臂|arm in arm
+视线|看向另一人|looking at another
+视线|互相注视|looking at each other
+构图|面对面|face to face
+构图|背靠背|back to back
+构图|中景层次|midground|middle ground
+构图|前景清晰|foreground sharp
+构图|背景柔和模糊|background softly blurred
+# 物件、朝向和局部画风
+构图|静物组合特写|close-up of assorted objects
+构图|俯视镜头|overhead view|overhead;overhead shot
+构图|画面铺满物件|objects filling the frame
+物品|篮子|basket
+物品|编织篮|woven basket
+物品|水果篮|fruit basket
+物品|瓷盘|porcelain plate
+物品|白瓷盘|white porcelain plate
+物品|白盘|white plate
+物品|木托盘|wooden tray
+物品|瓷杯|porcelain cup
+物品|茶杯|teacup|tea cup
+物品|茶壶|teapot
+物品|叠放的书|stack of books
+物品|精装书|hardcover book
+物品|玻璃花瓶|glass vase
+烘焙|奶油草莓蛋糕|strawberry cream cake|strawberry shortcake
+烘焙|草莓夹层蛋糕|strawberry layer cake
+烘焙|草莓巧克力蛋糕|strawberry chocolate cake
+烘焙|草莓慕斯蛋糕|strawberry mousse cake
+烘焙|巧克力慕斯蛋糕|chocolate mousse cake
+烘焙|巧克力夹层蛋糕|chocolate layer cake
+烘焙|圆形巧克力蛋糕|round chocolate cake
+烘焙|圆形蛋糕|round cake
+烘焙|切片蛋糕|slice of cake|cake slice
+烘焙|草莓蛋糕切片|slice of strawberry cake|strawberry cake slice
+烘焙|巧克力蛋糕切片|slice of chocolate cake|chocolate cake slice
+烘焙|小蛋糕|small cake
+烘焙|奶油夹层蛋糕|cream layer cake
+烘焙|水果蛋糕|fruit cake
+烘焙|水果挞|fruit tart
+烘焙|金黄酥点|golden pastry
+烘焙|华夫饼|waffle
+烘焙|曲奇饼|cookie
+烘焙|巧克力曲奇|chocolate chip cookie
+烘焙|甜品|dessert
+烘焙|各式甜点|assorted desserts
+餐饮|巧克力|chocolate
+餐饮|奶油|cream
+餐饮|鲜奶油|whipped cream
+餐饮|红色浆果|red berries
+餐饮|覆盆子|raspberry
+餐饮|一篮草莓|basket of strawberries
+餐饮|一碗草莓|bowl of strawberries
+餐饮|一杯茶|cup of tea
+餐饮|一杯咖啡|cup of coffee
+花木|白玫瑰|white rose
+光影|暖黄光|warm yellow light
+光影|均匀照明|even lighting
+光影|左侧来光|light from the left|light from left;light coming from the left
+光影|右侧来光|light from the right|light from right;light coming from the right
+光影|左侧柔光|soft light from the left|soft light from left
+光影|右侧柔光|soft light from the right|soft light from right
+光影|左侧阳光|sunlight from the left|sunlight from left
+光影|右侧阳光|sunlight from the right|sunlight from right
+光影|漫射柔光|soft diffused light|soft diffuse light;soft diffused lighting
+色彩|暖色调|warm tones|warm tone;warm color palette
+色彩|冷色调|cool tones|cool tone;cool color palette
+风格|绘画插图|illustration
+风格|精细线稿|fine linework
+动作|双方手相牵|both people holding hands
+姿态|双方均站立且相向|both people standing face to face
+动作|左侧的人向右伸臂|person on the left extending arm to the right|person on the left extends arm to the right
+动作|右侧的人向左伸臂|person on the right extending arm to the left|person on the right extends arm to the left
+动作|左侧的人向右伸手|person on the left reaching to the right
+动作|右侧的人向左伸手|person on the right reaching to the left
+姿态|两人身体相向|bodies facing each other
+烘焙|圆形草莓蛋糕|round strawberry cake|strawberry round cake
+烘焙|奶油漩涡蛋糕|cream swirl cake
+烘焙|金黄色方形蛋糕|golden square cake
+烘焙|金黄色圆形蛋糕|golden round cake
+烘焙|奶油顶蛋糕|cake topped with cream
+烘焙|草莓装饰蛋糕|cake topped with strawberries
+烘焙|奶油泡芙|cream puff
+烘焙|肉桂卷|cinnamon roll
+餐饮|一篮水果|basket of fruit
+餐饮|一盘草莓|plate of strawberries
+建筑|石制柱子|stone pillar
+建筑|石制遗迹|stone ruins
+建筑|拱形窗|arched window
+建筑|落地窗|floor-to-ceiling window
+烘焙|金黄色蛋糕|golden cake
+色彩|蓝绿色调|blue-green tones|blue-green tone
+色彩|金黄色调|golden tones|golden tone
+色彩|柔和色调|soft color palette|soft colors
+色彩|低饱和色调|muted color palette
+光影|柔和月光|soft moonlight
+光影|强烈明暗对比|strong contrast between light and shadow
+光影|温暖日光|warm sunlight
