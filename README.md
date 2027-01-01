@@ -1,5 +1,7 @@
 # 绘境 Huijing
 
+**[下载 Windows x64 版](https://github.com/bakshi7562-afk/HuiJing/releases/download/v1.0.6/Huijing-1.0.6-Windows-x64.zip)** · [查看 v1.0.6 发布说明](https://github.com/bakshi7562-afk/HuiJing/releases/tag/v1.0.6)
+
 **把同一个场景交给不同的角色。** 绘境是一款面向 Windows 的中文 ComfyUI 桌面工具，支持提示词管理、参考图解析、角色 LoRA 换角和分区细化。
 
 [首次配置](docs/SETUP.md) · [换角与细化指南](src/Guide10.txt) · [1.0.6 更新与实测](docs/CHANGELOG.md) · [从源码构建](#从源码构建)
